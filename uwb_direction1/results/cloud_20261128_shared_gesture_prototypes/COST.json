@@ -1,0 +1,110 @@
+{
+  "stages": {
+    "pilot": {
+      "wall": 0.6683357399888337,
+      "cpu": 0.659939483
+    },
+    "production": {
+      "wall": 3.291413757018745,
+      "cpu": 3.242129628
+    },
+    "replay": {
+      "wall": 3.224738571094349,
+      "cpu": 3.1772200479999997
+    },
+    "audit": {
+      "wall": 0.8212472852319479,
+      "cpu": 0.8135624640000003
+    },
+    "score": {
+      "wall": 0.3134450330398977,
+      "cpu": 0.312565
+    }
+  },
+  "archived_embeddings": "../cloud_20261128_bit_error_dependence/COST.json",
+  "timing_scope": "Local child wall and CPU seconds. Storage transfer excluded. Frozen supervised backbone costs are historical.",
+  "production": {
+    "time1": {
+      "train": 4700,
+      "fit_cpu": 0.092025162,
+      "diagnostic_cpu": 0.352017233,
+      "infer_cpu": 0.011976932000000051
+    },
+    "time2": {
+      "train": 4700,
+      "fit_cpu": 0.10399863300000001,
+      "diagnostic_cpu": 0.3600113249999999,
+      "infer_cpu": 0.004005817999999994
+    },
+    "time3": {
+      "train": 4500,
+      "fit_cpu": 0.08407871900000008,
+      "diagnostic_cpu": 0.33993822399999996,
+      "infer_cpu": 0.0040102699999999825
+    },
+    "time4": {
+      "train": 4500,
+      "fit_cpu": 0.08172707999999984,
+      "diagnostic_cpu": 0.3558078910000002,
+      "infer_cpu": 0.008002416000000068
+    },
+    "time5": {
+      "train": 4600,
+      "fit_cpu": 0.0999848430000001,
+      "diagnostic_cpu": 0.3519806700000001,
+      "infer_cpu": 0.008004973999999887
+    },
+    "time6": {
+      "train": 4600,
+      "fit_cpu": 0.0880104639999999,
+      "diagnostic_cpu": 0.34399304100000005,
+      "infer_cpu": 0.004002262000000201
+    }
+  },
+  "replay": {
+    "time1": {
+      "train": 4700,
+      "fit_cpu": 0.07996087199999999,
+      "diagnostic_cpu": 0.375768554,
+      "infer_cpu": 0.007852827999999978
+    },
+    "time2": {
+      "train": 4700,
+      "fit_cpu": 0.092141582,
+      "diagnostic_cpu": 0.38384977100000006,
+      "infer_cpu": 0.0
+    },
+    "time3": {
+      "train": 4500,
+      "fit_cpu": 0.07601866200000007,
+      "diagnostic_cpu": 0.36799792200000003,
+      "infer_cpu": 0.00801118299999981
+    },
+    "time4": {
+      "train": 4500,
+      "fit_cpu": 0.07599841299999999,
+      "diagnostic_cpu": 0.34400770700000005,
+      "infer_cpu": 0.007996091999999955
+    },
+    "time5": {
+      "train": 4600,
+      "fit_cpu": 0.07600590299999999,
+      "diagnostic_cpu": 0.3524542099999999,
+      "infer_cpu": 0.004009294999999913
+    },
+    "time6": {
+      "train": 4600,
+      "fit_cpu": 0.0919986439999998,
+      "diagnostic_cpu": 0.3480143899999999,
+      "infer_cpu": 0.008031531000000314
+    }
+  },
+  "pilot": {
+    "time1": {
+      "train": 940,
+      "fit_cpu": 0.07199571900000001,
+      "diagnostic_cpu": 0.24000388199999995,
+      "infer_cpu": 0.0
+    }
+  }
+}
