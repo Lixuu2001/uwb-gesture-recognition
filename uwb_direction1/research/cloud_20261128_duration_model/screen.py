@@ -127,12 +127,20 @@ def main(stage):
     true,sham = [float(np.mean([r[k] for r in people])) for k in ("match_error","sham_error")]
     coverage = min(q[2]["coverage"] for r in people for q in r["halves"])
     complete = all(not q[k]["missing"] for r in people for q in r["halves"] for k in (1,2))
-    by_person = np.array([[np.mean([q[k]["gain"] for q in r["halves"]],axis=0) for k in (1,2)] for r in people],dtype=float)
-    effect = by_person.mean(0)
-    wins = (by_person>0).sum(0)
-    passing = true<=1 and sham-true>=0.5 and coverage>=0.70 and complete and (effect>=.02).all() and (wins>=3).all()
+    effect, wins = [], []
+    for k in (1,2):
+        rows = [q[k] for r in people for q in r["halves"]]
+        if any(row["missing"] for row in rows):
+            effect.append(None)
+            wins.append(None)
+            continue
+        people_gain = np.array([row["gain"] for row in rows]).reshape(4,2,2).mean(1)
+        effect.append(people_gain.mean(0).tolist())
+        wins.append((people_gain>0).sum(0).tolist())
+    passing = (complete and true<=1 and sham-true>=0.5 and coverage>=0.70
+               and np.all(np.array(effect)>=.02) and np.all(np.array(wins)>=3))
     result = dict(records=len(ids),people=people,boundary_mae=true,mismatched_mae=sham,minimum_trim_coverage=coverage,
-                  all_cells_present=complete,gain_by_k=effect.tolist(),positive_people_by_k=wins.tolist(),passed=bool(passing))
+                  all_cells_present=complete,gain_by_k=effect,positive_people_by_k=wins,passed=bool(passing))
     np.savez_compressed(dest/"materials.npz",**states)
     (dest/"RESULT.json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
 
