@@ -62,10 +62,10 @@ def distances(q, x, groups, audit):
     return segment(np.roll(b, -1, axis=1)), segment(b), nearest
 
 
-def run(stage):
+def run(stage, audit_output="audit"):
     pilot = stage == "pilot"
     audit = stage == "audit"
-    out = ROOT / stage
+    out = ROOT / (audit_output if audit else stage)
     out.mkdir(exist_ok=False)
     assert sha(IDS) == "d932f8910326ebf9c114c36e90026e5bf1cf8fdc71233816c9b389dabe3bdc50"
     manifest = json.loads((PROJECT/"results/cloud_20261128_bit_error_dependence/BLIND_AUDIT.json").read_text())
@@ -124,7 +124,7 @@ def run(stage):
                     assert set(a.files) == set(b.files) == set(arrays)
                     for k,v in arrays.items():
                         np.testing.assert_array_equal(a[k], b[k])
-                        if k in ARMS:
+                        if name.startswith("blind") and k in ARMS:
                             np.testing.assert_allclose(a[k],v,rtol=0,atol=1e-10)
                             np.testing.assert_array_equal(a[k].argmax(1),v.argmax(1))
                         else:
@@ -138,4 +138,6 @@ def run(stage):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("stage", choices=("pilot", "production", "replay", "audit"))
-    run(parser.parse_args().stage)
+    parser.add_argument("--audit-output", choices=("audit", "audit_retry"), default="audit")
+    args = parser.parse_args()
+    run(args.stage, args.audit_output)

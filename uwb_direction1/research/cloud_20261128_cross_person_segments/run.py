@@ -26,6 +26,7 @@ def main():
             subprocess.run([sys.executable,Path(__file__).with_name("study.py"),stage],env=env,
                            stdout=log, stderr=log, check=True, timeout=600-(begin-start))
         stats[stage] = dict(wall=time.monotonic()-begin, cpu=cpu()-before)
+        write(ROOT/f"{stage}.cost.json", stats[stage])
         if stage == "pilot":
             projection = {key:3*6900/96*v+60 for key,v in stats[stage].items()}
             admitted = max(projection.values()) < 600
