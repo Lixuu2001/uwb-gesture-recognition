@@ -1,0 +1,150 @@
+{
+  "pilot": {
+    "wall": 0.7455316451378167,
+    "cpu": 0.6510099999999999
+  },
+  "production": {
+    "approx_wall_from_log_timestamps": 5.693740129470825,
+    "measured_fit_infer_cpu": 4.994074358
+  },
+  "replay": {
+    "approx_wall_from_log_timestamps": 5.683754920959473,
+    "measured_fit_infer_cpu": 5.048249827999999
+  },
+  "first_audit_wall_upper_from_creation_second": 3.1058545112609863,
+  "audit_retry": {
+    "wall": 8.542466562939808,
+    "cpu": 8.500337
+  },
+  "initial_run_wall_upper_seconds": 16.105854511260986,
+  "combined_active_compute_wall_upper_seconds": 24.648321074200794,
+  "score": {
+    "wall": 0.5304331730585545,
+    "cpu": 0.529887
+  },
+  "per_fold": {
+    "pilot": {
+      "1": {
+        "n": 96,
+        "library": 3500,
+        "fit_cpu": 0.04012079699999993,
+        "infer_cpu": 0.056781627
+      }
+    },
+    "production": {
+      "1": {
+        "n": 1200,
+        "library": 4700,
+        "fit_cpu": 0.044800183999999965,
+        "infer_cpu": 0.8765306449999999
+      },
+      "2": {
+        "n": 1000,
+        "library": 4700,
+        "fit_cpu": 0.01848586199999991,
+        "infer_cpu": 0.697952546
+      },
+      "3": {
+        "n": 1200,
+        "library": 4500,
+        "fit_cpu": 0.02197044700000017,
+        "infer_cpu": 0.8247537839999999
+      },
+      "4": {
+        "n": 1200,
+        "library": 4500,
+        "fit_cpu": 0.009801608000000073,
+        "infer_cpu": 0.8569683989999999
+      },
+      "5": {
+        "n": 1200,
+        "library": 4600,
+        "fit_cpu": 0.009631415999999948,
+        "infer_cpu": 0.8354432009999999
+      },
+      "6": {
+        "n": 1100,
+        "library": 4600,
+        "fit_cpu": 0.013583305000000045,
+        "infer_cpu": 0.7841529610000002
+      }
+    },
+    "replay": {
+      "1": {
+        "n": 1200,
+        "library": 4700,
+        "fit_cpu": 0.018496661000000025,
+        "infer_cpu": 0.898498669
+      },
+      "2": {
+        "n": 1000,
+        "library": 4700,
+        "fit_cpu": 0.011306403000000076,
+        "infer_cpu": 0.7262238320000001
+      },
+      "3": {
+        "n": 1200,
+        "library": 4500,
+        "fit_cpu": 0.03387735600000008,
+        "infer_cpu": 0.8538660330000001
+      },
+      "4": {
+        "n": 1200,
+        "library": 4500,
+        "fit_cpu": 0.009876107999999828,
+        "infer_cpu": 0.8230475799999999
+      },
+      "5": {
+        "n": 1200,
+        "library": 4600,
+        "fit_cpu": 0.01751950400000002,
+        "infer_cpu": 0.8532292539999999
+      },
+      "6": {
+        "n": 1100,
+        "library": 4600,
+        "fit_cpu": 0.012406323000000441,
+        "infer_cpu": 0.7899021049999995
+      }
+    },
+    "audit_retry": {
+      "1": {
+        "n": 1200,
+        "library": 4700,
+        "fit_cpu": 0.047605801,
+        "infer_cpu": 1.361941254
+      },
+      "2": {
+        "n": 1000,
+        "library": 4700,
+        "fit_cpu": 0.041141112000000035,
+        "infer_cpu": 1.800632309
+      },
+      "3": {
+        "n": 1200,
+        "library": 4500,
+        "fit_cpu": 0.00961373299999968,
+        "infer_cpu": 1.1683499460000002
+      },
+      "4": {
+        "n": 1200,
+        "library": 4500,
+        "fit_cpu": 0.015875292000000485,
+        "infer_cpu": 1.1635465060000003
+      },
+      "5": {
+        "n": 1200,
+        "library": 4600,
+        "fit_cpu": 0.011112852000000117,
+        "infer_cpu": 1.1383378120000005
+      },
+      "6": {
+        "n": 1100,
+        "library": 4600,
+        "fit_cpu": 0.008949373000000094,
+        "infer_cpu": 1.0587423120000006
+      }
+    }
+  },
+  "scope": "First-stage subprocess totals were not persisted following audit failure. Production/replay wall is from log creation times and CPU covers measured fit and inference. Original failure included in the initial-run wall bound. Drive transfer and archived backbone reported separately."
+}
