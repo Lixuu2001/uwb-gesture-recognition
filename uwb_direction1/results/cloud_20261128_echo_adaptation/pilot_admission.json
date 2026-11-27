@@ -1,0 +1,33 @@
+{
+  "admitted": true,
+  "n": 192,
+  "train_users": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "delay_bins": 8,
+  "median_residual_input_energy_ratio": 0.03985416332787913,
+  "max_energy_discrepancy_relative_input": 2.2919812408950714e-09,
+  "seconds_per_step_wall_cpu": {
+    "clean": [
+      1.4814253391232342,
+      0.7070674030000004
+    ],
+    "coherent": [
+      0.6261556430254132,
+      0.6239902129999999
+    ],
+    "incoherent": [
+      0.562777663115412,
+      0.5629203930000002
+    ]
+  },
+  "total_sixfold_batches_per_arm": 434,
+  "projected_wall_cpu_seconds": [
+    3476.806956133805,
+    2465.9593677180005
+  ],
+  "cap": 7200
+}
