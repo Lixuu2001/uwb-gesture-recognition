@@ -1,0 +1,973 @@
+{
+  "rows": [
+    {
+      "held": 1,
+      "n": 1200,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "absent": [],
+      "amplitude": {
+        "accuracy": 0.9233333333333333,
+        "class_recall": [
+          0.97,
+          0.95,
+          0.92,
+          0.94,
+          0.96,
+          0.94,
+          1.0,
+          0.96,
+          0.85,
+          0.72,
+          0.87,
+          1.0
+        ],
+        "present_macro": 0.9233333333333333
+      },
+      "difference": {
+        "accuracy": 0.8391666666666666,
+        "class_recall": [
+          0.94,
+          0.93,
+          0.8,
+          0.89,
+          0.84,
+          0.9,
+          0.93,
+          0.8,
+          0.65,
+          0.55,
+          0.84,
+          1.0
+        ],
+        "present_macro": 0.8391666666666667
+      },
+      "mass": {
+        "accuracy": 0.8341666666666666,
+        "class_recall": [
+          0.9,
+          0.99,
+          0.79,
+          0.71,
+          0.78,
+          0.86,
+          0.87,
+          0.79,
+          0.81,
+          0.7,
+          0.81,
+          1.0
+        ],
+        "present_macro": 0.8341666666666666
+      },
+      "cumulative": {
+        "accuracy": 0.86,
+        "class_recall": [
+          0.94,
+          0.99,
+          0.81,
+          0.78,
+          0.81,
+          0.93,
+          0.93,
+          0.77,
+          0.86,
+          0.64,
+          0.86,
+          1.0
+        ],
+        "present_macro": 0.86
+      },
+      "supervised": {
+        "accuracy": 0.9466666666666667,
+        "class_recall": [
+          0.98,
+          1.0,
+          0.94,
+          0.98,
+          0.95,
+          0.97,
+          0.99,
+          0.94,
+          0.94,
+          0.7,
+          0.97,
+          1.0
+        ],
+        "present_macro": 0.9466666666666667
+      },
+      "gap64": {
+        "accuracy": 0.9841666666666666,
+        "class_recall": [
+          1.0,
+          1.0,
+          0.99,
+          0.94,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.92,
+          0.97,
+          0.99,
+          1.0
+        ],
+        "class_support": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "metric_definition": "macro recall averaged over classes with nonzero true support; absent-class recalls null, never zero-filled or silently called twelve-class macro",
+        "missing_classes": [],
+        "n": 1200,
+        "present_class_macro_recall": 0.9841666666666667
+      }
+    },
+    {
+      "held": 2,
+      "n": 1000,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "absent": [
+        10,
+        11
+      ],
+      "amplitude": {
+        "accuracy": 0.899,
+        "class_recall": [
+          0.99,
+          1.0,
+          0.98,
+          0.92,
+          0.62,
+          0.86,
+          0.96,
+          0.96,
+          0.95,
+          0.75,
+          null,
+          null
+        ],
+        "present_macro": 0.8989999999999998
+      },
+      "difference": {
+        "accuracy": 0.813,
+        "class_recall": [
+          0.97,
+          0.96,
+          0.97,
+          0.95,
+          0.62,
+          0.68,
+          0.75,
+          0.67,
+          0.87,
+          0.69,
+          null,
+          null
+        ],
+        "present_macro": 0.813
+      },
+      "mass": {
+        "accuracy": 0.853,
+        "class_recall": [
+          0.97,
+          1.0,
+          0.94,
+          0.92,
+          0.67,
+          0.65,
+          0.87,
+          0.8,
+          0.93,
+          0.78,
+          null,
+          null
+        ],
+        "present_macro": 0.853
+      },
+      "cumulative": {
+        "accuracy": 0.864,
+        "class_recall": [
+          0.98,
+          0.99,
+          0.97,
+          0.93,
+          0.74,
+          0.63,
+          0.85,
+          0.8,
+          0.95,
+          0.8,
+          null,
+          null
+        ],
+        "present_macro": 0.8640000000000001
+      },
+      "supervised": {
+        "accuracy": 0.913,
+        "class_recall": [
+          0.99,
+          1.0,
+          0.98,
+          0.97,
+          0.7,
+          0.88,
+          1.0,
+          0.91,
+          0.95,
+          0.75,
+          null,
+          null
+        ],
+        "present_macro": 0.9129999999999999
+      },
+      "gap64": {
+        "accuracy": 0.987,
+        "class_recall": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.98,
+          0.94,
+          1.0,
+          1.0,
+          1.0,
+          0.95,
+          null,
+          null
+        ],
+        "class_support": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          0,
+          0
+        ],
+        "metric_definition": "macro recall averaged over classes with nonzero true support; absent-class recalls null, never zero-filled or silently called twelve-class macro",
+        "missing_classes": [
+          10,
+          11
+        ],
+        "n": 1000,
+        "present_class_macro_recall": 0.9869999999999999
+      }
+    },
+    {
+      "held": 3,
+      "n": 1200,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "absent": [],
+      "amplitude": {
+        "accuracy": 0.8358333333333333,
+        "class_recall": [
+          0.99,
+          0.9,
+          0.93,
+          0.96,
+          0.51,
+          0.92,
+          0.89,
+          0.94,
+          0.96,
+          0.04,
+          0.99,
+          1.0
+        ],
+        "present_macro": 0.8358333333333333
+      },
+      "difference": {
+        "accuracy": 0.7691666666666667,
+        "class_recall": [
+          0.91,
+          0.77,
+          0.88,
+          0.98,
+          0.44,
+          0.86,
+          0.72,
+          0.74,
+          0.88,
+          0.07,
+          0.98,
+          1.0
+        ],
+        "present_macro": 0.7691666666666667
+      },
+      "mass": {
+        "accuracy": 0.7816666666666666,
+        "class_recall": [
+          0.91,
+          0.76,
+          0.92,
+          0.9,
+          0.59,
+          0.95,
+          0.75,
+          0.73,
+          0.9,
+          0.02,
+          0.95,
+          1.0
+        ],
+        "present_macro": 0.7816666666666666
+      },
+      "cumulative": {
+        "accuracy": 0.7825,
+        "class_recall": [
+          0.92,
+          0.86,
+          0.91,
+          0.87,
+          0.53,
+          0.91,
+          0.7,
+          0.78,
+          0.93,
+          0.07,
+          0.91,
+          1.0
+        ],
+        "present_macro": 0.7825000000000001
+      },
+      "supervised": {
+        "accuracy": 0.8483333333333334,
+        "class_recall": [
+          0.98,
+          0.8,
+          0.97,
+          0.96,
+          0.79,
+          0.92,
+          0.9,
+          0.9,
+          0.96,
+          0.03,
+          0.98,
+          0.99
+        ],
+        "present_macro": 0.8483333333333333
+      },
+      "gap64": {
+        "accuracy": 0.9,
+        "class_recall": [
+          1.0,
+          1.0,
+          0.98,
+          0.99,
+          1.0,
+          0.97,
+          1.0,
+          0.87,
+          1.0,
+          0.0,
+          1.0,
+          0.99
+        ],
+        "class_support": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "metric_definition": "macro recall averaged over classes with nonzero true support; absent-class recalls null, never zero-filled or silently called twelve-class macro",
+        "missing_classes": [],
+        "n": 1200,
+        "present_class_macro_recall": 0.8999999999999999
+      }
+    },
+    {
+      "held": 4,
+      "n": 1200,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "absent": [],
+      "amplitude": {
+        "accuracy": 0.7375,
+        "class_recall": [
+          0.98,
+          0.97,
+          0.94,
+          0.96,
+          0.19,
+          0.99,
+          0.98,
+          0.64,
+          0.5,
+          0.26,
+          0.44,
+          1.0
+        ],
+        "present_macro": 0.7374999999999999
+      },
+      "difference": {
+        "accuracy": 0.725,
+        "class_recall": [
+          0.93,
+          0.96,
+          0.81,
+          0.88,
+          0.47,
+          0.72,
+          0.78,
+          0.51,
+          0.68,
+          0.45,
+          0.51,
+          1.0
+        ],
+        "present_macro": 0.725
+      },
+      "mass": {
+        "accuracy": 0.7441666666666666,
+        "class_recall": [
+          0.93,
+          0.98,
+          0.84,
+          0.89,
+          0.36,
+          0.92,
+          0.83,
+          0.63,
+          0.5,
+          0.42,
+          0.63,
+          1.0
+        ],
+        "present_macro": 0.7441666666666666
+      },
+      "cumulative": {
+        "accuracy": 0.7966666666666666,
+        "class_recall": [
+          0.97,
+          0.99,
+          0.9,
+          0.91,
+          0.31,
+          0.94,
+          0.87,
+          0.81,
+          0.57,
+          0.56,
+          0.73,
+          1.0
+        ],
+        "present_macro": 0.7966666666666667
+      },
+      "supervised": {
+        "accuracy": 0.8575,
+        "class_recall": [
+          0.93,
+          0.96,
+          0.92,
+          0.97,
+          0.64,
+          0.98,
+          0.92,
+          0.88,
+          0.77,
+          0.79,
+          0.53,
+          1.0
+        ],
+        "present_macro": 0.8575
+      },
+      "gap64": {
+        "accuracy": 0.9425,
+        "class_recall": [
+          1.0,
+          1.0,
+          0.93,
+          0.99,
+          0.94,
+          1.0,
+          1.0,
+          0.98,
+          0.8,
+          1.0,
+          0.67,
+          1.0
+        ],
+        "class_support": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "metric_definition": "macro recall averaged over classes with nonzero true support; absent-class recalls null, never zero-filled or silently called twelve-class macro",
+        "missing_classes": [],
+        "n": 1200,
+        "present_class_macro_recall": 0.9425
+      }
+    },
+    {
+      "held": 5,
+      "n": 1200,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "absent": [],
+      "amplitude": {
+        "accuracy": 0.9175,
+        "class_recall": [
+          0.99,
+          1.0,
+          0.94,
+          0.99,
+          0.93,
+          0.8,
+          0.92,
+          0.83,
+          0.68,
+          0.93,
+          1.0,
+          1.0
+        ],
+        "present_macro": 0.9175
+      },
+      "difference": {
+        "accuracy": 0.835,
+        "class_recall": [
+          0.95,
+          0.87,
+          0.78,
+          0.9,
+          0.76,
+          0.63,
+          0.84,
+          0.73,
+          0.67,
+          0.98,
+          0.92,
+          0.99
+        ],
+        "present_macro": 0.835
+      },
+      "mass": {
+        "accuracy": 0.8475,
+        "class_recall": [
+          0.97,
+          0.83,
+          0.93,
+          0.95,
+          0.69,
+          0.74,
+          0.87,
+          0.72,
+          0.72,
+          0.87,
+          0.89,
+          0.99
+        ],
+        "present_macro": 0.8475
+      },
+      "cumulative": {
+        "accuracy": 0.8641666666666666,
+        "class_recall": [
+          0.98,
+          0.88,
+          0.95,
+          0.97,
+          0.69,
+          0.82,
+          0.81,
+          0.75,
+          0.72,
+          0.94,
+          0.86,
+          1.0
+        ],
+        "present_macro": 0.8641666666666666
+      },
+      "supervised": {
+        "accuracy": 0.9266666666666666,
+        "class_recall": [
+          0.96,
+          0.99,
+          0.93,
+          0.98,
+          0.86,
+          0.69,
+          0.91,
+          0.93,
+          0.93,
+          0.95,
+          0.99,
+          1.0
+        ],
+        "present_macro": 0.9266666666666666
+      },
+      "gap64": {
+        "accuracy": 0.96,
+        "class_recall": [
+          1.0,
+          1.0,
+          1.0,
+          0.98,
+          0.98,
+          0.96,
+          0.94,
+          1.0,
+          0.69,
+          0.98,
+          1.0,
+          0.99
+        ],
+        "class_support": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "metric_definition": "macro recall averaged over classes with nonzero true support; absent-class recalls null, never zero-filled or silently called twelve-class macro",
+        "missing_classes": [],
+        "n": 1200,
+        "present_class_macro_recall": 0.96
+      }
+    },
+    {
+      "held": 6,
+      "n": 1100,
+      "support": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "absent": [
+        3
+      ],
+      "amplitude": {
+        "accuracy": 0.2972727272727273,
+        "class_recall": [
+          0.98,
+          0.86,
+          0.04,
+          null,
+          0.1,
+          0.0,
+          0.0,
+          0.24,
+          0.05,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "present_macro": 0.2972727272727273
+      },
+      "difference": {
+        "accuracy": 0.56,
+        "class_recall": [
+          0.9,
+          0.99,
+          0.83,
+          null,
+          0.4,
+          0.46,
+          0.36,
+          0.43,
+          0.16,
+          0.03,
+          0.6,
+          1.0
+        ],
+        "present_macro": 0.56
+      },
+      "mass": {
+        "accuracy": 0.46636363636363637,
+        "class_recall": [
+          0.96,
+          1.0,
+          0.55,
+          null,
+          0.63,
+          0.31,
+          0.1,
+          0.33,
+          0.07,
+          0.04,
+          0.14,
+          1.0
+        ],
+        "present_macro": 0.46636363636363637
+      },
+      "cumulative": {
+        "accuracy": 0.4009090909090909,
+        "class_recall": [
+          0.91,
+          1.0,
+          0.4,
+          null,
+          0.5,
+          0.16,
+          0.07,
+          0.17,
+          0.05,
+          0.05,
+          0.1,
+          1.0
+        ],
+        "present_macro": 0.40090909090909094
+      },
+      "supervised": {
+        "accuracy": 0.2827272727272727,
+        "class_recall": [
+          0.87,
+          0.86,
+          0.15,
+          null,
+          0.0,
+          0.0,
+          0.04,
+          0.06,
+          0.12,
+          0.01,
+          0.0,
+          1.0
+        ],
+        "present_macro": 0.2827272727272727
+      },
+      "gap64": {
+        "accuracy": 0.8463636363636363,
+        "class_recall": [
+          1.0,
+          1.0,
+          0.81,
+          null,
+          0.93,
+          0.9,
+          0.7,
+          0.94,
+          0.45,
+          0.6,
+          0.99,
+          0.99
+        ],
+        "class_support": [
+          100,
+          100,
+          100,
+          0,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "metric_definition": "macro recall averaged over classes with nonzero true support; absent-class recalls null, never zero-filled or silently called twelve-class macro",
+        "missing_classes": [
+          3
+        ],
+        "n": 1100,
+        "present_class_macro_recall": 0.8463636363636364
+      }
+    }
+  ],
+  "equal_user_accuracy": {
+    "amplitude": 0.7684065656565657,
+    "difference": 0.7568888888888888,
+    "mass": 0.7544772727272728,
+    "cumulative": 0.7613737373737374,
+    "supervised": 0.7958156565656566,
+    "gap64": 0.9366717171717172
+  },
+  "worst_accuracy": {
+    "amplitude": 0.2972727272727273,
+    "difference": 0.56,
+    "mass": 0.46636363636363637,
+    "cumulative": 0.4009090909090909,
+    "supervised": 0.2827272727272727,
+    "gap64": 0.8463636363636363
+  },
+  "paired": {
+    "amplitude": {
+      "deltas_pp": [
+        -6.333333333333336,
+        -3.500000000000003,
+        -5.333333333333334,
+        5.916666666666659,
+        -5.333333333333334,
+        10.363636363636358
+      ],
+      "mean_pp": -0.7032828282828317,
+      "wins": 2,
+      "ties": 0,
+      "worst_pp": -6.333333333333336,
+      "pass_gate": false
+    },
+    "difference": {
+      "deltas_pp": [
+        2.083333333333337,
+        5.100000000000005,
+        1.3333333333333308,
+        7.166666666666666,
+        2.9166666666666674,
+        -15.909090909090917
+      ],
+      "mean_pp": 0.448484848484848,
+      "wins": 5,
+      "ties": 0,
+      "worst_pp": -15.909090909090917,
+      "pass_gate": false
+    },
+    "mass": {
+      "deltas_pp": [
+        2.5833333333333375,
+        1.100000000000001,
+        0.08333333333333526,
+        5.249999999999999,
+        1.6666666666666607,
+        -6.5454545454545485
+      ],
+      "mean_pp": 0.6896464646464642,
+      "wins": 5,
+      "ties": 0,
+      "worst_pp": -6.5454545454545485,
+      "pass_gate": false
+    },
+    "supervised": {
+      "deltas_pp": [
+        -8.666666666666668,
+        -4.900000000000004,
+        -6.583333333333341,
+        -6.083333333333341,
+        -6.25,
+        11.818181818181817
+      ],
+      "mean_pp": -3.444191919191923,
+      "wins": 1,
+      "ties": 0,
+      "worst_pp": -8.666666666666668,
+      "pass_gate": false
+    },
+    "gap64": {
+      "deltas_pp": [
+        -12.416666666666664,
+        -12.3,
+        -11.750000000000005,
+        -14.583333333333337,
+        -9.583333333333332,
+        -44.54545454545455
+      ],
+      "mean_pp": -17.52979797979798,
+      "wins": 0,
+      "ties": 0,
+      "worst_pp": -44.54545454545455,
+      "pass_gate": false
+    }
+  },
+  "gate": false,
+  "reference_sha256": "09b3b0f3bac0280e4b4e6e295b336febf311d06e399303ddcac3793587b950f3"
+}
