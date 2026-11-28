@@ -78,8 +78,8 @@ def pack():
     archive=dest/'uwb_inspector_cases2to5_v1.tgz'
     members={}
     with tarfile.open(archive,'w:gz',compresslevel=2) as tar:
-        for path in [ROOT/'audit.json',ROOT/'origin.txt',*sorted(ROOT.glob('case*_held*/*')),
-                     *(HERE/n for n in ('PROTOCOL.md','worker.py','campaign.py','freeze.py','release.py'))]:
+        for path in [ROOT/'audit.json',ROOT/'origin.txt',ROOT/'signal_check.json',*sorted(ROOT.glob('case*_held*/*')),
+                     *(HERE/n for n in ('PROTOCOL.md','worker.py','campaign.py','freeze.py','release.py','SIGNAL_CHECK.md','signal_check.py','RELATED_WORK.md'))]:
             name=str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else 'source/'+path.name
             if path.name=='replay.npz': continue  # same bytes as archived production, bound by audit
             members[name]=sha(path)
