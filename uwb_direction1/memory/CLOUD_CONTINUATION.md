@@ -1,3 +1,7 @@
+## 2026-11-28 — Synthetic range-delay pretraining closed after full six-person recognition
+
+The locally trained encoder identified 560/560 fresh ordered synthetic examples. On 6,900 real held clips its GAP-fused accuracy was 93.7412%, compared with 94.0162% at identical random initialization and 93.8432% with GAP ridge alone. The registered gate failed. Blind numerical replay and owner-private raw readback completed. Source-only post-release checks found shared zero lag in 79.34% of real blocks versus 12.56% synthetic. The MantisPlus checkpoint remains unavailable in this environment. Next investigate whether fast-time spectral coloration transfers across disjoint gestures within a person. [Full report](../results/cloud_20261128_synthetic_delay/RUN_REPORT.md)
+
 ## 2026-11-28 — Training-record influence transfers for squared loss, recognition configuration closed
 
 Source-only exact case deletion had an adjusted correlation of 0.1389 across two recipient people, positive in 6/6 training pairs. Guided removal lowered proxy loss by 0.01985 relative to keeping all examples. On 6,900 held clips the guided GAP readout reached 93.8407%, versus 93.8432% with all records, 2 wins / 3 ties / 1 loss. Both stages passed reproduction and private byte checks. No new validated recognition contribution. Synthetic time-series pretraining is the next lead. Direct MantisPlus weight retrieval returned HTTP 403. [Full report](../results/cloud_20261128_recipient_influence/RUN_REPORT.md)
