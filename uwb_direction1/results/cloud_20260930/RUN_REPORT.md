@@ -1,3 +1,7 @@
+## 2026-11-28 — Additional four original gesture vocabularies completed
+
+Across all four additional vocabularies and six development people, the fixed module moved mean OSCR from 62.06% to 64.49% (+2.44 pp). 5/6 person means and 4/4 vocabulary means improved. Unknown false acceptance changed by -14.05 pp and correctly accepted known gestures by -0.51 pp. The configuration met the prespecified transport criteria. Keep the demonstrated operating range and the limits of the radar-domain originality claim on record. The next research step is a matched, radar-specific two-score comparator such as JEDAN. First verify its algorithm and data requirements; register a separate experiment before training. [Full report](../cloud_20261128_inspector_transport/RUN_REPORT.md)
+
 ## 2026-11-28 — Stronger original host, same attached rejection module
 
 On the full-source, case-1 Inspector, the echo gate moved equal-person open-set classification rate (OSCR) from 67.21% to 69.23% (+2.02 percentage points, 5/6 people improved). Unknown false acceptance moved from 65.34% to 54.81%. Correctly accepted known gestures moved from 72.69% to 72.54%. The configuration met the preregistered spending rule. Native known top-1 reached 73.94%. Lock the existing gate and test its transport to the other four published known/unknown class partitions using identical original hosts per comparison. Treat any repeated-person evidence as developmental. [Paired results and controls](../cloud_20261128_full_source_inspector/RUN_REPORT.md)
