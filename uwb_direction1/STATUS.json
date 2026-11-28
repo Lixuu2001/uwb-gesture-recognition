@@ -3,7 +3,7 @@
   "timezone_client": "Asia/Shanghai",
   "repository": "Lixuu2001/uwb-gesture-recognition",
   "branch": "codex/uwb-direction1-cloud-20260930",
-  "state": "raw_range_covariance_six_person_recognition_and_lag_control_closed",
+  "state": "separated_range_band_sparse_prediction_source_gate_failed",
   "original_source_remote_commit": "c735e9454ba3d5168d931eb0158f2bb0fcf12808",
   "original_source_manifest_file_count": 789,
   "original_source_accessible_on_github": true,
@@ -32,7 +32,7 @@
   "cloud_continuation_automation_enabled": true,
   "cloud_continuation_frequency": "hourly",
   "direct_dot_handoff": false,
-  "latest_report": "results/cloud_20261128_range_covariance/RUN_REPORT.md",
+  "latest_report": "results/cloud_20261128_separated_bands/RUN_REPORT.md",
   "latest_test_joint_kernel": [
     0.9380795454545455,
     0.9377121212121213
@@ -63,7 +63,7 @@
   "signal_results_path": "/workspace/uwb-circular-runs-20260930",
   "background_training_observed_unix": 1794272490.943695,
   "background_training_pid": null,
-  "background_training_status_note": "Range-covariance source screen, six-person recognition, fresh replay, private raw readback, joint score and stronger source lag control complete. No training running.",
+  "background_training_status_note": "Separated-band sparse transfer completed on four source users with fresh replay and verified owner-private raw archive. Configuration closed. No recognition training running.",
   "signal_protocol_commit": "d9f80720f46f83e61c3b2da68dedbdd3d422f6f7",
   "signal_protocol_sha256": "3c5b74ea244899c53677f397995bb50d25daa268d94f846400696e59b4d71476",
   "signal_checkpoint_observed": {
@@ -133,7 +133,7 @@
   "moment_guided_private_backup_file_id": "101EUg3JZQ6dfT_zh5lVOK6H_MUha9xlb",
   "moment_guided_private_backup_verified": true,
   "moment_guided_private_backup_sha256": "e6e05f1c00051533cfc87d52d721adfb9d96201affdc9b5a4de32556c083814d",
-  "next_candidate": "Check sparse radar waveform reconstruction precedents and project history. Assess whether a source-only separated-band prediction diagnostic can distinguish multiple atoms from one-template and matched linear controls before registering any run.",
+  "next_candidate": "Review exact training-example deletion in a source-only ridge classifier. Test whether its effect on one evaluation person transfers to another beyond example loss and leverage. Use fixed features independent of both recipients.",
   "last_completed_update_utc": "2026-11-09T03:01:22.887556+00:00",
   "latest_environment_preflight": {
     "observed_at_utc": "2026-11-02T11:06:42.648917+00:00",

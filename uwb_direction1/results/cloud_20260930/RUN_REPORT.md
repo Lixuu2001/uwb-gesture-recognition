@@ -1,3 +1,7 @@
+## 2026-11-28 — Separated range-band sparse prediction closed
+
+On 880 real clips from four training people, three-exemplar OMP reached 35.8145 normalized waveform error. One exemplar reached 15.0420, rank-three regression 1.6567 and zero prediction 1.0000. All four people lost against these three controls. The paired dictionary beat within-gesture target exchange for 3/4 people. The source gate failed. Independent replay and private readback completed. No new recognition score. The next lead is transfer of exact training-example deletion effects between source people. [Full report](../cloud_20261128_separated_bands/RUN_REPORT.md)
+
 ## 2026-11-28 — Range-bin covariance closed after six-person recognition and lag control
 
 Intact CSP plus frozen GAP reached 94.1359% on 6,900 development clips. The matched power-only control reached 94.1828%, time-shifted bins 94.1109%, GAP ridge 93.8432% and native GAP64 93.6672%. The registered incremental gate failed. A positive four-source screen was explained by a stronger control preserving powers and lag correlations (intact minus control −0.0416 bits, 1/4 wins). Production, independent replay and private readbacks completed. The next lead concerns sparse waveform prediction across separated range bands. [Full report](../cloud_20261128_range_covariance/RUN_REPORT.md)
