@@ -1,0 +1,506 @@
+{
+  "arms": [
+    "native",
+    "strict",
+    "matched",
+    "selective",
+    "always"
+  ],
+  "rows": [
+    {
+      "person": 1,
+      "n": 600,
+      "dropped": 0,
+      "support": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "arms": {
+        "native": {
+          "correct_known": 0.628,
+          "wrong_known": 0.116,
+          "unknown_false": 0.04,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "strict": {
+          "correct_known": 0.268,
+          "wrong_known": 0.024,
+          "unknown_false": 0.0,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "matched": {
+          "correct_known": 0.44,
+          "wrong_known": 0.048,
+          "unknown_false": 0.0,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "selective": {
+          "correct_known": 0.516,
+          "wrong_known": 0.064,
+          "unknown_false": 0.0033333333333333335,
+          "idle_false": 0.0,
+          "request_rate": 0.20833333333333334,
+          "asks": 125,
+          "correct_per_request": 0.496,
+          "wrong_per_request": 0.088
+        },
+        "always": {
+          "correct_known": 0.46,
+          "wrong_known": 0.048,
+          "unknown_false": 0.0033333333333333335,
+          "idle_false": 0.0,
+          "request_rate": 0.33,
+          "asks": 198,
+          "correct_per_request": 0.5808080808080808,
+          "wrong_per_request": 0.06565656565656566
+        }
+      }
+    },
+    {
+      "person": 2,
+      "n": 500,
+      "dropped": 0,
+      "support": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        0,
+        0
+      ],
+      "arms": {
+        "native": {
+          "correct_known": 0.9,
+          "wrong_known": 0.09,
+          "unknown_false": 0.35333333333333333,
+          "idle_false": null,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "strict": {
+          "correct_known": 0.57,
+          "wrong_known": 0.015,
+          "unknown_false": 0.0,
+          "idle_false": null,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "matched": {
+          "correct_known": 0.88,
+          "wrong_known": 0.075,
+          "unknown_false": 0.08333333333333333,
+          "idle_false": null,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "selective": {
+          "correct_known": 0.865,
+          "wrong_known": 0.03,
+          "unknown_false": 0.19,
+          "idle_false": null,
+          "request_rate": 0.374,
+          "asks": 187,
+          "correct_per_request": 0.3155080213903743,
+          "wrong_per_request": 0.32085561497326204
+        },
+        "always": {
+          "correct_known": 0.815,
+          "wrong_known": 0.02,
+          "unknown_false": 0.19,
+          "idle_false": null,
+          "request_rate": 0.608,
+          "asks": 304,
+          "correct_per_request": 0.5361842105263158,
+          "wrong_per_request": 0.20065789473684212
+        }
+      }
+    },
+    {
+      "person": 3,
+      "n": 600,
+      "dropped": 0,
+      "support": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "arms": {
+        "native": {
+          "correct_known": 0.736,
+          "wrong_known": 0.248,
+          "unknown_false": 0.5766666666666667,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "strict": {
+          "correct_known": 0.572,
+          "wrong_known": 0.068,
+          "unknown_false": 0.0,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "matched": {
+          "correct_known": 0.688,
+          "wrong_known": 0.14,
+          "unknown_false": 0.016666666666666666,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "selective": {
+          "correct_known": 0.716,
+          "wrong_known": 0.116,
+          "unknown_false": 0.24333333333333335,
+          "idle_false": 0.0,
+          "request_rate": 0.43166666666666664,
+          "asks": 259,
+          "correct_per_request": 0.138996138996139,
+          "wrong_per_request": 0.3281853281853282
+        },
+        "always": {
+          "correct_known": 0.628,
+          "wrong_known": 0.056,
+          "unknown_false": 0.24333333333333335,
+          "idle_false": 0.0,
+          "request_rate": 0.6983333333333334,
+          "asks": 419,
+          "correct_per_request": 0.3747016706443914,
+          "wrong_per_request": 0.20763723150357996
+        }
+      }
+    },
+    {
+      "person": 4,
+      "n": 600,
+      "dropped": 0,
+      "support": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "arms": {
+        "native": {
+          "correct_known": 0.744,
+          "wrong_known": 0.208,
+          "unknown_false": 0.42333333333333334,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "strict": {
+          "correct_known": 0.256,
+          "wrong_known": 0.0,
+          "unknown_false": 0.0,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "matched": {
+          "correct_known": 0.408,
+          "wrong_known": 0.0,
+          "unknown_false": 0.0,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "selective": {
+          "correct_known": 0.652,
+          "wrong_known": 0.06,
+          "unknown_false": 0.25333333333333335,
+          "idle_false": 0.0,
+          "request_rate": 0.5016666666666667,
+          "asks": 301,
+          "correct_per_request": 0.3289036544850498,
+          "wrong_per_request": 0.3023255813953488
+        },
+        "always": {
+          "correct_known": 0.648,
+          "wrong_known": 0.06,
+          "unknown_false": 0.25333333333333335,
+          "idle_false": 0.0,
+          "request_rate": 0.6083333333333333,
+          "asks": 365,
+          "correct_per_request": 0.4438356164383562,
+          "wrong_per_request": 0.2493150684931507
+        }
+      }
+    },
+    {
+      "person": 5,
+      "n": 600,
+      "dropped": 0,
+      "support": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "arms": {
+        "native": {
+          "correct_known": 0.636,
+          "wrong_known": 0.272,
+          "unknown_false": 0.69,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "strict": {
+          "correct_known": 0.6,
+          "wrong_known": 0.12,
+          "unknown_false": 0.04,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "matched": {
+          "correct_known": 0.624,
+          "wrong_known": 0.212,
+          "unknown_false": 0.11,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "selective": {
+          "correct_known": 0.62,
+          "wrong_known": 0.184,
+          "unknown_false": 0.43333333333333335,
+          "idle_false": 0.0,
+          "request_rate": 0.4033333333333333,
+          "asks": 242,
+          "correct_per_request": 0.02066115702479339,
+          "wrong_per_request": 0.5537190082644629
+        },
+        "always": {
+          "correct_known": 0.504,
+          "wrong_known": 0.112,
+          "unknown_false": 0.42333333333333334,
+          "idle_false": 0.0,
+          "request_rate": 0.7233333333333334,
+          "asks": 434,
+          "correct_per_request": 0.2903225806451613,
+          "wrong_per_request": 0.35714285714285715
+        }
+      }
+    },
+    {
+      "person": 6,
+      "n": 550,
+      "dropped": 0,
+      "support": [
+        50,
+        50,
+        50,
+        0,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "arms": {
+        "native": {
+          "correct_known": 0.676,
+          "wrong_known": 0.196,
+          "unknown_false": 0.144,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "strict": {
+          "correct_known": 0.272,
+          "wrong_known": 0.016,
+          "unknown_false": 0.0,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "matched": {
+          "correct_known": 0.312,
+          "wrong_known": 0.048,
+          "unknown_false": 0.0,
+          "idle_false": 0.0,
+          "request_rate": 0.0,
+          "asks": 0,
+          "correct_per_request": null,
+          "wrong_per_request": null
+        },
+        "selective": {
+          "correct_known": 0.572,
+          "wrong_known": 0.048,
+          "unknown_false": 0.032,
+          "idle_false": 0.0,
+          "request_rate": 0.33090909090909093,
+          "asks": 182,
+          "correct_per_request": 0.41208791208791207,
+          "wrong_per_request": 0.08791208791208792
+        },
+        "always": {
+          "correct_known": 0.516,
+          "wrong_known": 0.036,
+          "unknown_false": 0.032,
+          "idle_false": 0.0,
+          "request_rate": 0.4618181818181818,
+          "asks": 254,
+          "correct_per_request": 0.5078740157480315,
+          "wrong_per_request": 0.06692913385826772
+        }
+      }
+    }
+  ],
+  "means": {
+    "native": {
+      "correct_known": 0.7200000000000001,
+      "wrong_known": 0.18833333333333335,
+      "unknown_false": 0.3712222222222222,
+      "idle_false": 0.0,
+      "request_rate": 0.0,
+      "asks": 0,
+      "correct_per_request": null,
+      "wrong_per_request": null
+    },
+    "strict": {
+      "correct_known": 0.42300000000000004,
+      "wrong_known": 0.0405,
+      "unknown_false": 0.006666666666666667,
+      "idle_false": 0.0,
+      "request_rate": 0.0,
+      "asks": 0,
+      "correct_per_request": null,
+      "wrong_per_request": null
+    },
+    "matched": {
+      "correct_known": 0.5586666666666666,
+      "wrong_known": 0.08716666666666667,
+      "unknown_false": 0.034999999999999996,
+      "idle_false": 0.0,
+      "request_rate": 0.0,
+      "asks": 0,
+      "correct_per_request": null,
+      "wrong_per_request": null
+    },
+    "selective": {
+      "correct_known": 0.6568333333333334,
+      "wrong_known": 0.08366666666666667,
+      "unknown_false": 0.19255555555555556,
+      "idle_false": 0.0,
+      "request_rate": 0.37498484848484853,
+      "asks": 1296,
+      "correct_per_request": 0.28535948066404476,
+      "wrong_per_request": 0.28016627012174833
+    },
+    "always": {
+      "correct_known": 0.5951666666666667,
+      "wrong_known": 0.055333333333333325,
+      "unknown_false": 0.19088888888888889,
+      "idle_false": 0.0,
+      "request_rate": 0.5716363636363636,
+      "asks": 1974,
+      "correct_per_request": 0.45562102913505614,
+      "wrong_per_request": 0.19122312523187723
+    }
+  },
+  "differences": {
+    "correct_known": 0.09816666666666674,
+    "wrong_known": -0.003500000000000003,
+    "unknown_false": 0.15755555555555556,
+    "idle_false": 0.0
+  },
+  "wins": 4,
+  "checks": {
+    "correct": true,
+    "wins": true,
+    "risk": false,
+    "burden": false,
+    "recovered": true
+  },
+  "passed": false,
+  "score_cpu_seconds": 0.022783285000000042,
+  "score_wall_seconds": 0.02279472886584699
+}
