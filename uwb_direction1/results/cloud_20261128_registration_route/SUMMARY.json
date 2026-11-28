@@ -1,0 +1,998 @@
+{
+  "rows": [
+    {
+      "held": 1,
+      "assignment": "A",
+      "support_by_class": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "base_only": {
+          "base_correct": 0.675,
+          "new_correct": 0.0,
+          "residual_far": 0.033333333333333326,
+          "utility": 0.5472222222222222,
+          "base_as_new": 0.0
+        },
+        "joint": {
+          "base_correct": 0.755,
+          "new_correct": 0.25666666666666665,
+          "residual_far": 0.8433333333333333,
+          "utility": 0.3894444444444445,
+          "base_as_new": 0.011666666666666667
+        },
+        "base_first": {
+          "base_correct": 0.675,
+          "new_correct": 0.25666666666666665,
+          "residual_far": 0.31000000000000005,
+          "utility": 0.5405555555555556,
+          "base_as_new": 0.02666666666666667
+        },
+        "new_first": {
+          "base_correct": 0.58,
+          "new_correct": 0.35,
+          "residual_far": 0.31000000000000005,
+          "utility": 0.5399999999999999,
+          "base_as_new": 0.14333333333333334
+        },
+        "prototype_base_first": {
+          "base_correct": 0.7633333333333333,
+          "new_correct": 0.08,
+          "residual_far": 0.8433333333333333,
+          "utility": 0.3333333333333333,
+          "base_as_new": 0.0
+        }
+      },
+      "new_routing": {
+        "total": 300,
+        "reached": 264,
+        "correct": 77,
+        "ceiling": 0.88,
+        "conditional": 0.2916666666666667
+      },
+      "native_sets": {
+        "base": {
+          "true_in_set": 0.8583333333333333,
+          "singleton": 0.49833333333333335,
+          "empty": 0.11666666666666667
+        },
+        "new": {
+          "true_in_set": 0.36333333333333334,
+          "singleton": 0.26,
+          "empty": 0.35
+        },
+        "residual": {
+          "true_in_set": 0.0,
+          "singleton": 0.22666666666666666,
+          "empty": 0.15666666666666668
+        }
+      }
+    },
+    {
+      "held": 1,
+      "assignment": "B",
+      "support_by_class": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "base_only": {
+          "base_correct": 0.675,
+          "new_correct": 0.0,
+          "residual_far": 0.12,
+          "utility": 0.5183333333333334,
+          "base_as_new": 0.0
+        },
+        "joint": {
+          "base_correct": 0.7083333333333334,
+          "new_correct": 0.7166666666666667,
+          "residual_far": 0.7066666666666667,
+          "utility": 0.5727777777777777,
+          "base_as_new": 0.075
+        },
+        "base_first": {
+          "base_correct": 0.675,
+          "new_correct": 0.91,
+          "residual_far": 0.6233333333333333,
+          "utility": 0.6538888888888889,
+          "base_as_new": 0.09166666666666666
+        },
+        "new_first": {
+          "base_correct": 0.4066666666666667,
+          "new_correct": 0.9433333333333334,
+          "residual_far": 0.6233333333333333,
+          "utility": 0.5755555555555556,
+          "base_as_new": 0.4716666666666667
+        },
+        "prototype_base_first": {
+          "base_correct": 0.7633333333333333,
+          "new_correct": 0.13333333333333333,
+          "residual_far": 0.7066666666666667,
+          "utility": 0.39666666666666667,
+          "base_as_new": 0.0033333333333333335
+        }
+      },
+      "new_routing": {
+        "total": 300,
+        "reached": 290,
+        "correct": 273,
+        "ceiling": 0.9666666666666667,
+        "conditional": 0.9413793103448276
+      },
+      "native_sets": {
+        "base": {
+          "true_in_set": 0.8583333333333333,
+          "singleton": 0.3983333333333333,
+          "empty": 0.11333333333333333
+        },
+        "new": {
+          "true_in_set": 0.9566666666666667,
+          "singleton": 0.14333333333333334,
+          "empty": 0.023333333333333334
+        },
+        "residual": {
+          "true_in_set": 0.0,
+          "singleton": 0.22666666666666666,
+          "empty": 0.29333333333333333
+        }
+      }
+    },
+    {
+      "held": 2,
+      "assignment": "A",
+      "support_by_class": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "arms": {
+        "base_only": {
+          "base_correct": 0.876,
+          "new_correct": 0.0,
+          "residual_far": 0.385,
+          "utility": 0.49700000000000005,
+          "base_as_new": 0.0
+        },
+        "joint": {
+          "base_correct": 0.9,
+          "new_correct": 0.62,
+          "residual_far": 0.95,
+          "utility": 0.5233333333333333,
+          "base_as_new": 0.0
+        },
+        "base_first": {
+          "base_correct": 0.876,
+          "new_correct": 0.30666666666666664,
+          "residual_far": 0.43000000000000005,
+          "utility": 0.5842222222222221,
+          "base_as_new": 0.0
+        },
+        "new_first": {
+          "base_correct": 0.828,
+          "new_correct": 0.6766666666666666,
+          "residual_far": 0.43000000000000005,
+          "utility": 0.6915555555555555,
+          "base_as_new": 0.056
+        },
+        "prototype_base_first": {
+          "base_correct": 0.9,
+          "new_correct": 0.43666666666666665,
+          "residual_far": 0.95,
+          "utility": 0.46222222222222226,
+          "base_as_new": 0.0
+        }
+      },
+      "new_routing": {
+        "total": 300,
+        "reached": 153,
+        "correct": 92,
+        "ceiling": 0.51,
+        "conditional": 0.6013071895424836
+      },
+      "native_sets": {
+        "base": {
+          "true_in_set": 0.99,
+          "singleton": 0.37,
+          "empty": 0.002
+        },
+        "new": {
+          "true_in_set": 0.6833333333333333,
+          "singleton": 0.44333333333333336,
+          "empty": 0.23
+        },
+        "residual": {
+          "true_in_set": 0.0,
+          "singleton": 0.32,
+          "empty": 0.05
+        }
+      }
+    },
+    {
+      "held": 2,
+      "assignment": "B",
+      "support_by_class": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "arms": {
+        "base_only": {
+          "base_correct": 0.876,
+          "new_correct": 0.0,
+          "residual_far": 0.49,
+          "utility": 0.462,
+          "base_as_new": 0.0
+        },
+        "joint": {
+          "base_correct": 0.898,
+          "new_correct": 0.275,
+          "residual_far": 0.32333333333333336,
+          "utility": 0.6165555555555556,
+          "base_as_new": 0.004
+        },
+        "base_first": {
+          "base_correct": 0.876,
+          "new_correct": 0.475,
+          "residual_far": 0.49,
+          "utility": 0.6203333333333333,
+          "base_as_new": 0.002
+        },
+        "new_first": {
+          "base_correct": 0.634,
+          "new_correct": 0.82,
+          "residual_far": 0.49,
+          "utility": 0.6546666666666666,
+          "base_as_new": 0.262
+        },
+        "prototype_base_first": {
+          "base_correct": 0.9,
+          "new_correct": 0.02,
+          "residual_far": 0.32333333333333336,
+          "utility": 0.5322222222222223,
+          "base_as_new": 0.0
+        }
+      },
+      "new_routing": {
+        "total": 200,
+        "reached": 123,
+        "correct": 95,
+        "ceiling": 0.615,
+        "conditional": 0.7723577235772358
+      },
+      "native_sets": {
+        "base": {
+          "true_in_set": 0.99,
+          "singleton": 0.34,
+          "empty": 0.002
+        },
+        "new": {
+          "true_in_set": 0.83,
+          "singleton": 0.135,
+          "empty": 0.03
+        },
+        "residual": {
+          "true_in_set": 0.0,
+          "singleton": 0.19,
+          "empty": 0.6766666666666666
+        }
+      }
+    },
+    {
+      "held": 3,
+      "assignment": "A",
+      "support_by_class": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "base_only": {
+          "base_correct": 0.7216666666666667,
+          "new_correct": 0.0,
+          "residual_far": 0.9066666666666666,
+          "utility": 0.27166666666666667,
+          "base_as_new": 0.0
+        },
+        "joint": {
+          "base_correct": 0.7083333333333334,
+          "new_correct": 0.42333333333333334,
+          "residual_far": 1.0,
+          "utility": 0.3772222222222223,
+          "base_as_new": 0.06666666666666667
+        },
+        "base_first": {
+          "base_correct": 0.7216666666666667,
+          "new_correct": 0.21333333333333335,
+          "residual_far": 1.0,
+          "utility": 0.3116666666666667,
+          "base_as_new": 0.011666666666666667
+        },
+        "new_first": {
+          "base_correct": 0.3233333333333333,
+          "new_correct": 0.67,
+          "residual_far": 1.0,
+          "utility": 0.33111111111111113,
+          "base_as_new": 0.67
+        },
+        "prototype_base_first": {
+          "base_correct": 0.7116666666666667,
+          "new_correct": 0.043333333333333335,
+          "residual_far": 1.0,
+          "utility": 0.25166666666666665,
+          "base_as_new": 0.0
+        }
+      },
+      "new_routing": {
+        "total": 300,
+        "reached": 87,
+        "correct": 64,
+        "ceiling": 0.29,
+        "conditional": 0.735632183908046
+      },
+      "native_sets": {
+        "base": {
+          "true_in_set": 0.98,
+          "singleton": 0.18666666666666668,
+          "empty": 0.0
+        },
+        "new": {
+          "true_in_set": 0.89,
+          "singleton": 0.07,
+          "empty": 0.006666666666666667
+        },
+        "residual": {
+          "true_in_set": 0.0,
+          "singleton": 0.0,
+          "empty": 0.0
+        }
+      }
+    },
+    {
+      "held": 3,
+      "assignment": "B",
+      "support_by_class": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "base_only": {
+          "base_correct": 0.7216666666666667,
+          "new_correct": 0.0,
+          "residual_far": 0.71,
+          "utility": 0.33722222222222226,
+          "base_as_new": 0.0
+        },
+        "joint": {
+          "base_correct": 0.6433333333333333,
+          "new_correct": 0.14333333333333334,
+          "residual_far": 0.94,
+          "utility": 0.2822222222222222,
+          "base_as_new": 0.13
+        },
+        "base_first": {
+          "base_correct": 0.7216666666666667,
+          "new_correct": 0.05,
+          "residual_far": 0.9333333333333333,
+          "utility": 0.27944444444444444,
+          "base_as_new": 0.013333333333333334
+        },
+        "new_first": {
+          "base_correct": 0.185,
+          "new_correct": 0.7366666666666667,
+          "residual_far": 0.9333333333333333,
+          "utility": 0.32944444444444443,
+          "base_as_new": 0.815
+        },
+        "prototype_base_first": {
+          "base_correct": 0.7116666666666667,
+          "new_correct": 0.0,
+          "residual_far": 0.94,
+          "utility": 0.25722222222222224,
+          "base_as_new": 0.0
+        }
+      },
+      "new_routing": {
+        "total": 300,
+        "reached": 28,
+        "correct": 15,
+        "ceiling": 0.09333333333333334,
+        "conditional": 0.5357142857142857
+      },
+      "native_sets": {
+        "base": {
+          "true_in_set": 0.98,
+          "singleton": 0.18,
+          "empty": 0.0
+        },
+        "new": {
+          "true_in_set": 0.9166666666666666,
+          "singleton": 0.0,
+          "empty": 0.0
+        },
+        "residual": {
+          "true_in_set": 0.0,
+          "singleton": 0.09333333333333334,
+          "empty": 0.06
+        }
+      }
+    },
+    {
+      "held": 4,
+      "assignment": "A",
+      "support_by_class": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "base_only": {
+          "base_correct": 0.66,
+          "new_correct": 0.0,
+          "residual_far": 0.2433333333333333,
+          "utility": 0.47222222222222227,
+          "base_as_new": 0.0
+        },
+        "joint": {
+          "base_correct": 0.7183333333333334,
+          "new_correct": 0.7833333333333333,
+          "residual_far": 1.0,
+          "utility": 0.5005555555555555,
+          "base_as_new": 0.19666666666666666
+        },
+        "base_first": {
+          "base_correct": 0.66,
+          "new_correct": 0.72,
+          "residual_far": 0.9433333333333334,
+          "utility": 0.47888888888888886,
+          "base_as_new": 0.10833333333333334
+        },
+        "new_first": {
+          "base_correct": 0.22666666666666666,
+          "new_correct": 0.8533333333333334,
+          "residual_far": 0.9433333333333334,
+          "utility": 0.3788888888888889,
+          "base_as_new": 0.69
+        },
+        "prototype_base_first": {
+          "base_correct": 0.7766666666666666,
+          "new_correct": 0.5266666666666666,
+          "residual_far": 1.0,
+          "utility": 0.4344444444444444,
+          "base_as_new": 0.0033333333333333335
+        }
+      },
+      "new_routing": {
+        "total": 300,
+        "reached": 244,
+        "correct": 216,
+        "ceiling": 0.8133333333333334,
+        "conditional": 0.8852459016393442
+      },
+      "native_sets": {
+        "base": {
+          "true_in_set": 0.98,
+          "singleton": 0.2733333333333333,
+          "empty": 0.0
+        },
+        "new": {
+          "true_in_set": 0.9066666666666666,
+          "singleton": 0.056666666666666664,
+          "empty": 0.006666666666666667
+        },
+        "residual": {
+          "true_in_set": 0.0,
+          "singleton": 0.0,
+          "empty": 0.0
+        }
+      }
+    },
+    {
+      "held": 4,
+      "assignment": "B",
+      "support_by_class": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "base_only": {
+          "base_correct": 0.66,
+          "new_correct": 0.0,
+          "residual_far": 0.18666666666666665,
+          "utility": 0.4911111111111111,
+          "base_as_new": 0.0
+        },
+        "joint": {
+          "base_correct": 0.6133333333333333,
+          "new_correct": 0.26,
+          "residual_far": 0.7466666666666666,
+          "utility": 0.3755555555555556,
+          "base_as_new": 0.26166666666666666
+        },
+        "base_first": {
+          "base_correct": 0.66,
+          "new_correct": 0.48,
+          "residual_far": 0.6566666666666667,
+          "utility": 0.49444444444444446,
+          "base_as_new": 0.18833333333333332
+        },
+        "new_first": {
+          "base_correct": 0.24666666666666667,
+          "new_correct": 0.5366666666666666,
+          "residual_far": 0.6566666666666667,
+          "utility": 0.3755555555555556,
+          "base_as_new": 0.7516666666666667
+        },
+        "prototype_base_first": {
+          "base_correct": 0.7766666666666666,
+          "new_correct": 0.0,
+          "residual_far": 0.7466666666666666,
+          "utility": 0.3433333333333333,
+          "base_as_new": 0.0016666666666666668
+        }
+      },
+      "new_routing": {
+        "total": 300,
+        "reached": 227,
+        "correct": 144,
+        "ceiling": 0.7566666666666667,
+        "conditional": 0.6343612334801763
+      },
+      "native_sets": {
+        "base": {
+          "true_in_set": 0.98,
+          "singleton": 0.22666666666666666,
+          "empty": 0.0016666666666666668
+        },
+        "new": {
+          "true_in_set": 0.7766666666666666,
+          "singleton": 0.0,
+          "empty": 0.0
+        },
+        "residual": {
+          "true_in_set": 0.0,
+          "singleton": 0.34,
+          "empty": 0.25333333333333335
+        }
+      }
+    },
+    {
+      "held": 5,
+      "assignment": "A",
+      "support_by_class": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "base_only": {
+          "base_correct": 0.7616666666666667,
+          "new_correct": 0.0,
+          "residual_far": 0.5900000000000001,
+          "utility": 0.39055555555555554,
+          "base_as_new": 0.0
+        },
+        "joint": {
+          "base_correct": 0.675,
+          "new_correct": 0.82,
+          "residual_far": 1.0,
+          "utility": 0.49833333333333335,
+          "base_as_new": 0.15833333333333333
+        },
+        "base_first": {
+          "base_correct": 0.7616666666666667,
+          "new_correct": 0.5166666666666667,
+          "residual_far": 1.0,
+          "utility": 0.4261111111111111,
+          "base_as_new": 0.085
+        },
+        "new_first": {
+          "base_correct": 0.18666666666666668,
+          "new_correct": 0.8766666666666667,
+          "residual_far": 1.0,
+          "utility": 0.3544444444444445,
+          "base_as_new": 0.8133333333333334
+        },
+        "prototype_base_first": {
+          "base_correct": 0.75,
+          "new_correct": 0.01,
+          "residual_far": 1.0,
+          "utility": 0.25333333333333335,
+          "base_as_new": 0.0
+        }
+      },
+      "new_routing": {
+        "total": 300,
+        "reached": 181,
+        "correct": 155,
+        "ceiling": 0.6033333333333334,
+        "conditional": 0.856353591160221
+      },
+      "native_sets": {
+        "base": {
+          "true_in_set": 0.9883333333333333,
+          "singleton": 0.165,
+          "empty": 0.0
+        },
+        "new": {
+          "true_in_set": 1.0,
+          "singleton": 0.01,
+          "empty": 0.0
+        },
+        "residual": {
+          "true_in_set": 0.0,
+          "singleton": 0.0,
+          "empty": 0.0
+        }
+      }
+    },
+    {
+      "held": 5,
+      "assignment": "B",
+      "support_by_class": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "base_only": {
+          "base_correct": 0.7616666666666667,
+          "new_correct": 0.0,
+          "residual_far": 0.3966666666666666,
+          "utility": 0.45500000000000007,
+          "base_as_new": 0.0
+        },
+        "joint": {
+          "base_correct": 0.7166666666666667,
+          "new_correct": 0.6166666666666667,
+          "residual_far": 0.9933333333333333,
+          "utility": 0.4466666666666667,
+          "base_as_new": 0.13666666666666666
+        },
+        "base_first": {
+          "base_correct": 0.7616666666666667,
+          "new_correct": 0.30666666666666664,
+          "residual_far": 0.9733333333333334,
+          "utility": 0.365,
+          "base_as_new": 0.085
+        },
+        "new_first": {
+          "base_correct": 0.2833333333333333,
+          "new_correct": 0.76,
+          "residual_far": 0.9733333333333334,
+          "utility": 0.3566666666666667,
+          "base_as_new": 0.7166666666666667
+        },
+        "prototype_base_first": {
+          "base_correct": 0.75,
+          "new_correct": 0.0,
+          "residual_far": 0.9933333333333333,
+          "utility": 0.25222222222222224,
+          "base_as_new": 0.0
+        }
+      },
+      "new_routing": {
+        "total": 300,
+        "reached": 123,
+        "correct": 92,
+        "ceiling": 0.41,
+        "conditional": 0.7479674796747967
+      },
+      "native_sets": {
+        "base": {
+          "true_in_set": 0.9883333333333333,
+          "singleton": 0.16833333333333333,
+          "empty": 0.0
+        },
+        "new": {
+          "true_in_set": 0.9566666666666667,
+          "singleton": 0.013333333333333334,
+          "empty": 0.023333333333333334
+        },
+        "residual": {
+          "true_in_set": 0.0,
+          "singleton": 0.01,
+          "empty": 0.006666666666666667
+        }
+      }
+    },
+    {
+      "held": 6,
+      "assignment": "A",
+      "support_by_class": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "base_only": {
+          "base_correct": 0.5833333333333334,
+          "new_correct": 0.0,
+          "residual_far": 0.30333333333333334,
+          "utility": 0.4266666666666667,
+          "base_as_new": 0.0
+        },
+        "joint": {
+          "base_correct": 0.5716666666666667,
+          "new_correct": 0.31,
+          "residual_far": 0.9933333333333333,
+          "utility": 0.2961111111111111,
+          "base_as_new": 0.12833333333333333
+        },
+        "base_first": {
+          "base_correct": 0.5833333333333334,
+          "new_correct": 0.33,
+          "residual_far": 0.7933333333333333,
+          "utility": 0.37333333333333335,
+          "base_as_new": 0.095
+        },
+        "new_first": {
+          "base_correct": 0.38333333333333336,
+          "new_correct": 0.495,
+          "residual_far": 0.7933333333333333,
+          "utility": 0.36166666666666664,
+          "base_as_new": 0.5466666666666666
+        },
+        "prototype_base_first": {
+          "base_correct": 0.595,
+          "new_correct": 0.165,
+          "residual_far": 0.9933333333333333,
+          "utility": 0.2555555555555556,
+          "base_as_new": 0.02666666666666667
+        }
+      },
+      "new_routing": {
+        "total": 200,
+        "reached": 146,
+        "correct": 66,
+        "ceiling": 0.73,
+        "conditional": 0.4520547945205479
+      },
+      "native_sets": {
+        "base": {
+          "true_in_set": 0.8066666666666666,
+          "singleton": 0.3383333333333333,
+          "empty": 0.008333333333333333
+        },
+        "new": {
+          "true_in_set": 0.545,
+          "singleton": 0.32,
+          "empty": 0.175
+        },
+        "residual": {
+          "true_in_set": 0.0,
+          "singleton": 0.06333333333333334,
+          "empty": 0.006666666666666667
+        }
+      }
+    },
+    {
+      "held": 6,
+      "assignment": "B",
+      "support_by_class": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "base_only": {
+          "base_correct": 0.5833333333333334,
+          "new_correct": 0.0,
+          "residual_far": 0.27,
+          "utility": 0.4377777777777778,
+          "base_as_new": 0.0
+        },
+        "joint": {
+          "base_correct": 0.5716666666666667,
+          "new_correct": 0.06666666666666667,
+          "residual_far": 0.65,
+          "utility": 0.32944444444444443,
+          "base_as_new": 0.08166666666666667
+        },
+        "base_first": {
+          "base_correct": 0.5833333333333334,
+          "new_correct": 0.12333333333333334,
+          "residual_far": 0.36,
+          "utility": 0.4488888888888889,
+          "base_as_new": 0.055
+        },
+        "new_first": {
+          "base_correct": 0.39666666666666667,
+          "new_correct": 0.30333333333333334,
+          "residual_far": 0.36,
+          "utility": 0.4466666666666666,
+          "base_as_new": 0.42833333333333334
+        },
+        "prototype_base_first": {
+          "base_correct": 0.595,
+          "new_correct": 0.0,
+          "residual_far": 0.65,
+          "utility": 0.315,
+          "base_as_new": 0.0016666666666666668
+        }
+      },
+      "new_routing": {
+        "total": 300,
+        "reached": 209,
+        "correct": 37,
+        "ceiling": 0.6966666666666667,
+        "conditional": 0.17703349282296652
+      },
+      "native_sets": {
+        "base": {
+          "true_in_set": 0.8066666666666666,
+          "singleton": 0.37166666666666665,
+          "empty": 0.03333333333333333
+        },
+        "new": {
+          "true_in_set": 0.37,
+          "singleton": 0.03333333333333333,
+          "empty": 0.016666666666666666
+        },
+        "residual": {
+          "true_in_set": 0.0,
+          "singleton": 0.185,
+          "empty": 0.35
+        }
+      }
+    }
+  ],
+  "means": {
+    "base_only": {
+      "base_correct": 0.7129444444444445,
+      "new_correct": 0.0,
+      "residual_far": 0.38625,
+      "utility": 0.44223148148148156,
+      "base_as_new": 0.0
+    },
+    "joint": {
+      "base_correct": 0.7066388888888889,
+      "new_correct": 0.44097222222222227,
+      "residual_far": 0.8455555555555557,
+      "utility": 0.4340185185185185,
+      "base_as_new": 0.10422222222222222
+    },
+    "base_first": {
+      "base_correct": 0.7129444444444445,
+      "new_correct": 0.3906944444444444,
+      "residual_far": 0.7094444444444444,
+      "utility": 0.4647314814814815,
+      "base_as_new": 0.0635
+    },
+    "new_first": {
+      "base_correct": 0.3900277777777778,
+      "new_correct": 0.6684722222222222,
+      "residual_far": 0.7094444444444444,
+      "utility": 0.4496851851851851,
+      "base_as_new": 0.5303888888888889
+    },
+    "prototype_base_first": {
+      "base_correct": 0.7494444444444445,
+      "new_correct": 0.11791666666666666,
+      "residual_far": 0.8455555555555557,
+      "utility": 0.3406018518518519,
+      "base_as_new": 0.0030555555555555557
+    }
+  },
+  "person_deltas": [
+    0.11611111111111111,
+    0.032333333333333214,
+    -0.03416666666666668,
+    0.048611111111111105,
+    -0.07694444444444448,
+    0.09833333333333336
+  ],
+  "gate": true
+}

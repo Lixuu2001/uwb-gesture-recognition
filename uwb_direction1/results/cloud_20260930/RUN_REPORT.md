@@ -1,3 +1,7 @@
+## 2026-11-28 — Five-shot enrollment after base rejection
+
+The five-shot module recovered 39.07% of the newly registered clips. Correct base release was 71.29%. Residual-unknown false acceptance was 70.94%, compared with 84.56% under native joint prototypes and 38.62% with registration off. Three-group utility changed by +3.07 percentage points versus joint prototypes, with 4/6 participant means improved. The frozen criteria passed. Expand the fixed comparison to independently specified base vocabularies after checking frozen model availability. [Report](../cloud_20261128_registration_route/RUN_REPORT.md)
+
 ## 2026-11-28 — Trained X4 radar detector comparator
 
 With the original case-1 Inspector fixed, OSCR averaged 69.23% with the echo-distance attachment and 71.96% with the trained X4 transfer of JEDAN (-2.73 pp for echo, 0/6 people). Echo minus JEDAN attachment was +15.95 pp in unknown false acceptance and +1.25 pp in correctly accepted known gestures. The echo module missed its registered comparative criteria. Retain this comparison at its tested scope. Move the next experiment to a different capability of the original host: small-sample registration after an unknown decision. Check joint prototype routing and conformal registration already in the repository; compare specifically against the existing routing rule with separate old-class, newly registered and residual-unknown outcomes. Do not tune these thresholds on case 1. [Report](../cloud_20261128_jedan_transfer/RUN_REPORT.md)
