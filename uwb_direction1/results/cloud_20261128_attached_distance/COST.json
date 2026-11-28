@@ -1,0 +1,100 @@
+{
+  "production": [
+    {
+      "phase": "production",
+      "held": 1,
+      "initialize_train_or_load": 26.162096792832017,
+      "wall": 37.85092988284305,
+      "cpu": 66.061133966
+    },
+    {
+      "phase": "production",
+      "held": 2,
+      "initialize_train_or_load": 32.23427037894726,
+      "wall": 44.180145140970126,
+      "cpu": 75.776793798
+    },
+    {
+      "phase": "production",
+      "held": 3,
+      "initialize_train_or_load": 29.17865774105303,
+      "wall": 44.01473037013784,
+      "cpu": 76.47715215399998
+    },
+    {
+      "phase": "production",
+      "held": 4,
+      "initialize_train_or_load": 26.284942243015394,
+      "wall": 37.31850088899955,
+      "cpu": 64.879836496
+    },
+    {
+      "phase": "production",
+      "held": 5,
+      "initialize_train_or_load": 28.388468732126057,
+      "wall": 43.00156297697686,
+      "cpu": 75.21378944499997
+    },
+    {
+      "phase": "production",
+      "held": 6,
+      "initialize_train_or_load": 27.415891038021073,
+      "wall": 39.592603316064924,
+      "cpu": 69.07359678699999
+    }
+  ],
+  "replay": [
+    {
+      "phase": "replay",
+      "held": 1,
+      "initialize_train_or_load": 0.10569502483122051,
+      "wall": 13.785848299972713,
+      "cpu": 25.066528223
+    },
+    {
+      "phase": "replay",
+      "held": 2,
+      "initialize_train_or_load": 0.08283655485138297,
+      "wall": 12.883483920944855,
+      "cpu": 24.045321725
+    },
+    {
+      "phase": "replay",
+      "held": 3,
+      "initialize_train_or_load": 0.09585834294557571,
+      "wall": 12.543739815009758,
+      "cpu": 23.075009404999996
+    },
+    {
+      "phase": "replay",
+      "held": 4,
+      "initialize_train_or_load": 0.07935339701361954,
+      "wall": 20.479316097917035,
+      "cpu": 34.893877293
+    },
+    {
+      "phase": "replay",
+      "held": 5,
+      "initialize_train_or_load": 0.11413868214003742,
+      "wall": 15.590905664023012,
+      "cpu": 27.859874218
+    },
+    {
+      "phase": "replay",
+      "held": 6,
+      "initialize_train_or_load": 0.10606542811729014,
+      "wall": 14.309151790104806,
+      "cpu": 25.496900347999997
+    }
+  ],
+  "two_cached_hosts": {
+    "production": {
+      "wall": 6.857237037969753,
+      "cpu": 6.824915
+    },
+    "replay": {
+      "wall": 8.504535129060969,
+      "cpu": 8.500775
+    }
+  }
+}

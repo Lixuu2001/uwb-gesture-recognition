@@ -1,3 +1,7 @@
+## 2026-11-28 — Attach the distance signal to the original decision
+
+The user clarified that a new criterion should augment the existing system. The fitted module now takes the original predicted class and confidence plus a training-echo distance. A six-user original Inspector integration run increased OSCR by 2.55 pp and reduced unknown false acceptance by 6.34 pp at a cost of 0.41 pp correctly accepted known gestures. Its short-training budget limits generalization. The original OSNN host gained 4.23 OSCR points; the frozen fixed-tail host had no coverage-point benefit. Evaluate a stronger original Inspector without searching the fusion rule on these users. [Paired report and implementation](../cloud_20261128_attached_distance/RUN_REPORT.md)
+
 ## 2026-11-28 — User broadens success to open-set and cross-person utility
 
 Prioritize measurable user-relevant gains under open-set or subject shift, including rejection and the cost to known gestures. Closed-set native top-1 improvement is optional. Six-person LOSO × five class splits completed. Absolute nearest distance reached 79.09% OSCR versus 77.09% for the distance ratio; unknown false acceptance fell 20.77 pp with 1.81 pp fewer known gestures correctly accepted. The preregistered second-person rule failed. Check transfer to a strong known-class-only encoder. [Study and controls](../cloud_20261128_open_person_support/RUN_REPORT.md)
