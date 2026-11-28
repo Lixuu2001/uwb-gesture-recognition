@@ -3,7 +3,7 @@ import hashlib
 import sys
 import tarfile
 import numpy as np
-from experiment import ARMS, HERE, DIR, TRAINED, IDS, sha, read, write, previous
+from prefix_worker import ARMS, HERE, DIR, TRAINED, IDS, sha, read, write, previous
 
 ARCHIVE=DIR/'uwb_early_open_case2_v1.tgz'
 
@@ -53,7 +53,7 @@ def seal():
     cpu=sum(read(DIR/f'cost{h}.json')['wall_cpu'][1] for h in range(1,7))
     assert cpu+read(DIR/'pilot.json')['wall_cpu'][1]<=1800 and read(DIR/'campaign.json')['wall_seconds']<=1800
     write(DIR/'audit.json',dict(cpu_seconds=cpu,members={p.name:sha(p) for p in files},
-               code={n:sha(HERE/n) for n in ['PROTOCOL.md','experiment.py','evaluate.py','pilot.py']}))
+               code={n:sha(HERE/n) for n in ['PROTOCOL.md','prefix_worker.py','evaluate.py','pilot.py']}))
     with tarfile.open(ARCHIVE,'x:gz') as tar:
         for p in files+[DIR/'audit.json']: tar.add(p,arcname=p.name)
 
