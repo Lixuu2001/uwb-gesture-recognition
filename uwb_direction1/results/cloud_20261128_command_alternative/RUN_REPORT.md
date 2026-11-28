@@ -44,6 +44,8 @@ Entries are percentages of all clips with the indicated true intent. A correctly
 | Additional unknown false commands (pp) | +0.31 | +0.27 |
 | Prespecified scenario gate | Pass | Pass |
 
+With a common true-confirmation rate α and false-confirmation rate β, the user-equal gains over the same deferral decisions are 8.64 × α pp in correctly issued known gestures and 3.11 × β pp in unknown false commands for case 2. Across cases 3–5 the corresponding coefficients are 11.34 and 2.66. The registered mean utility thresholds therefore require α of at least 23.14% and β of at most 32.14% in case 2, or α of at least 17.64% and β of at most 37.55% for the other vocabularies. These are algebraic consequences of the observed counts under constant response probabilities. Actual responses may depend on user, gesture and classifier error.
+
 At each trigger all three yes/no controls offer one active known-class name. Under the fixed false-yes assumption any such suggestion to an unknown movement has the same erroneous confirmation probability. The deferral comparator suppresses the same clips and requires no actual yes/no exchange. Comparisons between confirmations match both the trigger and the number of proposed interactions. [All group counts, class supports, idle outcomes and decision rates](SUMMARY.json)
 
 | Held person | Case 2 prompts | Case 2 proposal gain (pp) | Case 2 workload % | Other vocabularies proposal gain (pp) | Other workload % |
