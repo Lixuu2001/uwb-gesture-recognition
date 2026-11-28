@@ -1,3 +1,7 @@
+## 2026-11-28 — Spectral coloration, distance attenuation and intensity-tail tests
+
+The primary tail features reached 94.7679% six-person equal-mean accuracy. The matched moment-based Gamma survival arm reached 94.6030% and the unextended GAP ridge reached 93.8432%. The prespecified gate failed. Spectral suppression failed gesture retention; inverse-square attenuation reduced within-cell error on covered cells but failed person-level coverage. All three were independently replayed and read back from private archives. [Results and linked source screens](../cloud_20261128_intensity_tails/RUN_REPORT.md)
+
 ## 2026-11-28 — Synthetic range-delay pretraining closed after full six-person recognition
 
 The locally trained encoder identified 560/560 fresh ordered synthetic examples. On 6,900 real held clips its GAP-fused accuracy was 93.7412%, compared with 94.0162% at identical random initialization and 93.8432% with GAP ridge alone. The registered gate failed. Blind numerical replay and owner-private raw readback completed. Source-only post-release checks found shared zero lag in 79.34% of real blocks versus 12.56% synthetic. The MantisPlus checkpoint remains unavailable in this environment. Next investigate whether fast-time spectral coloration transfers across disjoint gestures within a person. [Full report](../cloud_20261128_synthetic_delay/RUN_REPORT.md)
