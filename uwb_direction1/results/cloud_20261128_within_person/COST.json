@@ -1,0 +1,134 @@
+{
+  "stages": {
+    "pilot": {
+      "wall": 0.5698668439872563,
+      "cpu": 0.5227285269999999
+    },
+    "production": {
+      "wall": 0.7690142579376698,
+      "cpu": 0.7231987539999999
+    },
+    "replay": {
+      "wall": 0.7188051459379494,
+      "cpu": 0.6932998320000001
+    },
+    "audit": {
+      "wall": 0.41846763505600393,
+      "cpu": 0.416175623
+    },
+    "score": {
+      "wall": 0.47687996993772686,
+      "cpu": 0.476234
+    }
+  },
+  "per_fold": {
+    "production": {
+      "folds": [
+        {
+          "between_feature_variance_fraction": 0.0033979224243407984,
+          "between_crosscov_frobenius": 0.022131298850653115,
+          "fit_wall": 0.057392344111576676,
+          "fit_cpu": 0.056006948,
+          "infer_wall": 0.003236887976527214,
+          "infer_cpu": 0.004000129000000019
+        },
+        {
+          "between_feature_variance_fraction": 0.0026386140255203255,
+          "between_crosscov_frobenius": 0.02111013345928699,
+          "fit_wall": 0.05068108206614852,
+          "fit_cpu": 0.05201208299999999,
+          "infer_wall": 0.002987534971907735,
+          "infer_cpu": 0.0040030119999999725
+        },
+        {
+          "between_feature_variance_fraction": 0.006438883219082284,
+          "between_crosscov_frobenius": 0.04675333644003114,
+          "fit_wall": 0.061039987951517105,
+          "fit_cpu": 0.060011537000000004,
+          "infer_wall": 0.0035071189049631357,
+          "infer_cpu": 0.0
+        },
+        {
+          "between_feature_variance_fraction": 0.0054212850439634445,
+          "between_crosscov_frobenius": 0.043440484150427006,
+          "fit_wall": 0.049052331829443574,
+          "fit_cpu": 0.04801531099999995,
+          "infer_wall": 0.0032334509305655956,
+          "infer_cpu": 0.0
+        },
+        {
+          "between_feature_variance_fraction": 0.0034951386214188474,
+          "between_crosscov_frobenius": 0.03148143522013333,
+          "fit_wall": 0.04564239690080285,
+          "fit_cpu": 0.048081394,
+          "infer_wall": 0.003069138154387474,
+          "infer_cpu": 0.003927860999999977
+        },
+        {
+          "between_feature_variance_fraction": 0.005022087436674441,
+          "between_crosscov_frobenius": 0.04113748367297624,
+          "fit_wall": 0.05792907904833555,
+          "fit_cpu": 0.056007200000000035,
+          "infer_wall": 0.002759711118414998,
+          "infer_cpu": 0.0
+        }
+      ],
+      "wall": 0.42370471893809736,
+      "cpu": 0.41383808099999997
+    },
+    "replay": {
+      "folds": [
+        {
+          "between_feature_variance_fraction": 0.0033979224243407984,
+          "between_crosscov_frobenius": 0.022131298850653115,
+          "fit_wall": 0.058081277180463076,
+          "fit_cpu": 0.05662210499999998,
+          "infer_wall": 0.00357857090421021,
+          "infer_cpu": 0.0033796090000000056
+        },
+        {
+          "between_feature_variance_fraction": 0.0026386140255203255,
+          "between_crosscov_frobenius": 0.02111013345928699,
+          "fit_wall": 0.045757476007565856,
+          "fit_cpu": 0.04400713100000003,
+          "infer_wall": 0.0023869050201028585,
+          "infer_cpu": 0.004003466999999983
+        },
+        {
+          "between_feature_variance_fraction": 0.006438883219082284,
+          "between_crosscov_frobenius": 0.04675333644003114,
+          "fit_wall": 0.05048514297232032,
+          "fit_cpu": 0.05197137299999999,
+          "infer_wall": 0.003389500081539154,
+          "infer_cpu": 0.0
+        },
+        {
+          "between_feature_variance_fraction": 0.0054212850439634445,
+          "between_crosscov_frobenius": 0.043440484150427006,
+          "fit_wall": 0.04428786993958056,
+          "fit_cpu": 0.04399784200000001,
+          "infer_wall": 0.00333892903290689,
+          "infer_cpu": 0.004000380000000026
+        },
+        {
+          "between_feature_variance_fraction": 0.0034951386214188474,
+          "between_crosscov_frobenius": 0.03148143522013333,
+          "fit_wall": 0.04997629509307444,
+          "fit_cpu": 0.052005352000000005,
+          "infer_wall": 0.003131585894152522,
+          "infer_cpu": 0.004014163000000015
+        },
+        {
+          "between_feature_variance_fraction": 0.005022087436674441,
+          "between_crosscov_frobenius": 0.04113748367297624,
+          "fit_wall": 0.04667015001177788,
+          "fit_cpu": 0.047989928000000015,
+          "infer_wall": 0.0030788930598646402,
+          "infer_cpu": 0.004006061999999977
+        }
+      ],
+      "wall": 0.38162449887022376,
+      "cpu": 0.38400019099999994
+    }
+  }
+}
