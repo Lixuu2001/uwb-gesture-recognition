@@ -1,3 +1,7 @@
+## 2026-11-28 — Local reference recognition and cross-person conjunctions
+
+The same-frame local range reference achieved 93.9944% vs 94.1114% with a time-averaged local reference and 93.9899% with a frame-wide reference. Four-source-person worst-person rule selection reached 64.89% vs 66.93% for single conditions alone. Both configurations closed. [Reports and next candidate](../cloud_20261128_local_reference/RUN_REPORT.md)
+
 ## 2026-11-28 — Repeat retrieval and full six-person time–range projection comparison
 
 Six-person joint time–range projections reached 94.1538% vs 94.0525% for matched marginal-product projections (+0.1013 pp, four wins and two ties). Four-way cross-radar repeat identification reached 31.40% vs 28.81% with shifted training pairs. Both configurations closed under their registered criteria. [Results and continuation](../cloud_20261128_projected_echo/RUN_REPORT.md)
