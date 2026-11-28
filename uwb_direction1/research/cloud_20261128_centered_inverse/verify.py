@@ -5,7 +5,7 @@ import numpy as np
 from experiment import CACHE, CONTROLS, FEATURES, HEADS, IDS, RAW, ROOT, clock, inverse, design, sha, write
 
 
-def direct(y):
+def direct_features(y):
     alpha=.9
     h=alpha**np.arange(90)
     out={name:np.empty((3,3,7,2)) for name in FEATURES}
@@ -60,7 +60,7 @@ def audit():
         checked=np.flatnonzero(users==3)[::199]
         for row in checked:
             y=raw[ids[row]].astype(np.float64)
-            for k,val in direct(y).items():
+            for k,val in direct_features(y).items():
                 np.testing.assert_allclose(val,bank[k][row],rtol=1e-10,atol=2e-12)
         for h in range(1,7):
             te=np.flatnonzero(users==h)
