@@ -109,9 +109,16 @@ def run(phase):
     activity = normalize(profiles)
     end_extract = clock()
     shifted = np.arange(len(ids))
+    source_index = Path('/workspace/uwb-motif-private/production/source_ids.npz')
+    assert sha(source_index) == 'd932f8910326ebf9c114c36e90026e5bf1cf8fdc71233816c9b389dabe3bdc50'
+    with np.load(source_index) as z:
+        source = np.isin(z['users'], [3, 4, 5, 6])
+        source_ids, source_people, source_labels = (z[k][source] for k in ('ids', 'users', 'labels'))
     for group in groups:
         order = group[np.argsort(ids[group])]
-        assert ids[order[-1]] // 100 == ids[order[0]] // 100
+        all_ids = source_ids[(source_people == people[order[0]]) & (source_labels == labels[order[0]])]
+        assert len(all_ids) == 100 and np.all(np.diff(all_ids) == 1)
+        assert np.isin(ids[order], all_ids).all()
         shifted[order] = np.roll(order, -1)
     np.testing.assert_array_equal(people[shifted], people)
     np.testing.assert_array_equal(labels[shifted], labels)
