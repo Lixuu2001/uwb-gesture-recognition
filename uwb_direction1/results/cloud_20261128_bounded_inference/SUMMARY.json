@@ -1,0 +1,388 @@
+{
+  "rows": [
+    {
+      "person": 1,
+      "n": 1200,
+      "strata": {
+        "known_active": {
+          "n": 500,
+          "skipped": 5
+        },
+        "unknown": {
+          "n": 600,
+          "skipped": 336
+        },
+        "idle": {
+          "n": 100,
+          "skipped": 0
+        }
+      },
+      "skipped": 341,
+      "skip_rate": 0.2841666666666667,
+      "idle_shortcuts": 100,
+      "cpu_seconds": {
+        "full": 13.859168895500002,
+        "idle": 13.254642365500002,
+        "bound": 10.285380101999998
+      },
+      "wall_seconds": {
+        "full": 13.880515962955542,
+        "idle": 13.274257752927952,
+        "bound": 10.31144324154593
+      },
+      "cpu_ms": {
+        "full": 11.549307412916667,
+        "idle": 11.045535304583336,
+        "bound": 8.571150084999998
+      },
+      "wall_ms": {
+        "full": 11.567096635796284,
+        "idle": 11.061881460773293,
+        "bound": 8.592869367954941
+      },
+      "saving_vs_faster": 0.22401677703719736,
+      "saving_vs_full": 0.2578645819563101,
+      "wall_saving_vs_faster": 0.22320001363002784,
+      "command_mismatches": {
+        "full": [
+          0,
+          0
+        ],
+        "idle": [
+          0,
+          0
+        ],
+        "bound": [
+          0,
+          0
+        ]
+      },
+      "finite": true,
+      "replay_equal": true,
+      "min_upper_minus_full": 0.5722625372318895,
+      "upper_violations": 0
+    },
+    {
+      "person": 2,
+      "n": 1000,
+      "strata": {
+        "known_active": {
+          "n": 400,
+          "skipped": 0
+        },
+        "unknown": {
+          "n": 600,
+          "skipped": 13
+        },
+        "idle": {
+          "n": 0,
+          "skipped": 0
+        }
+      },
+      "skipped": 13,
+      "skip_rate": 0.013,
+      "idle_shortcuts": 0,
+      "cpu_seconds": {
+        "full": 11.004780557500006,
+        "idle": 11.764839397000003,
+        "bound": 11.569482461499994
+      },
+      "wall_seconds": {
+        "full": 11.00688619457651,
+        "idle": 11.776378037058748,
+        "bound": 11.585788201424293
+      },
+      "cpu_ms": {
+        "full": 11.004780557500006,
+        "idle": 11.764839397000003,
+        "bound": 11.569482461499994
+      },
+      "wall_ms": {
+        "full": 11.00688619457651,
+        "idle": 11.776378037058748,
+        "bound": 11.585788201424293
+      },
+      "saving_vs_faster": -0.051314235758670446,
+      "saving_vs_full": -0.051314235758670446,
+      "wall_saving_vs_faster": -0.052594530061828904,
+      "command_mismatches": {
+        "full": [
+          0,
+          0
+        ],
+        "idle": [
+          0,
+          0
+        ],
+        "bound": [
+          0,
+          0
+        ]
+      },
+      "finite": true,
+      "replay_equal": true,
+      "min_upper_minus_full": 0.4096676531445027,
+      "upper_violations": 0
+    },
+    {
+      "person": 3,
+      "n": 1200,
+      "strata": {
+        "known_active": {
+          "n": 500,
+          "skipped": 0
+        },
+        "unknown": {
+          "n": 600,
+          "skipped": 0
+        },
+        "idle": {
+          "n": 100,
+          "skipped": 0
+        }
+      },
+      "skipped": 0,
+      "skip_rate": 0.0,
+      "idle_shortcuts": 99,
+      "cpu_seconds": {
+        "full": 13.016540167000002,
+        "idle": 14.019839400500004,
+        "bound": 13.660188115499992
+      },
+      "wall_seconds": {
+        "full": 13.028867284418084,
+        "idle": 14.031664576381445,
+        "bound": 13.683800634928048
+      },
+      "cpu_ms": {
+        "full": 10.847116805833336,
+        "idle": 11.68319950041667,
+        "bound": 11.383490096249993
+      },
+      "wall_ms": {
+        "full": 10.857389403681736,
+        "idle": 11.693053813651204,
+        "bound": 11.403167195773372
+      },
+      "saving_vs_faster": -0.04944846635450695,
+      "saving_vs_full": -0.04944846635450695,
+      "wall_saving_vs_faster": -0.05026786567188646,
+      "command_mismatches": {
+        "full": [
+          0,
+          0
+        ],
+        "idle": [
+          0,
+          0
+        ],
+        "bound": [
+          0,
+          0
+        ]
+      },
+      "finite": true,
+      "replay_equal": true,
+      "min_upper_minus_full": 0.13055270500602845,
+      "upper_violations": 0
+    },
+    {
+      "person": 4,
+      "n": 1200,
+      "strata": {
+        "known_active": {
+          "n": 500,
+          "skipped": 0
+        },
+        "unknown": {
+          "n": 600,
+          "skipped": 0
+        },
+        "idle": {
+          "n": 100,
+          "skipped": 0
+        }
+      },
+      "skipped": 0,
+      "skip_rate": 0.0,
+      "idle_shortcuts": 100,
+      "cpu_seconds": {
+        "full": 14.576397801500008,
+        "idle": 14.490199928500004,
+        "bound": 14.414079764500002
+      },
+      "wall_seconds": {
+        "full": 14.5995691124117,
+        "idle": 14.501174351433292,
+        "bound": 14.415529037010856
+      },
+      "cpu_ms": {
+        "full": 12.146998167916674,
+        "idle": 12.075166607083336,
+        "bound": 12.011733137083334
+      },
+      "wall_ms": {
+        "full": 12.166307593676416,
+        "idle": 12.084311959527744,
+        "bound": 12.012940864175713
+      },
+      "saving_vs_faster": 0.005253216958745033,
+      "saving_vs_full": 0.011135675577082726,
+      "wall_saving_vs_faster": 0.005906095075256523,
+      "command_mismatches": {
+        "full": [
+          0,
+          0
+        ],
+        "idle": [
+          0,
+          0
+        ],
+        "bound": [
+          0,
+          0
+        ]
+      },
+      "finite": true,
+      "replay_equal": true,
+      "min_upper_minus_full": 0.21325181862656883,
+      "upper_violations": 0
+    },
+    {
+      "person": 5,
+      "n": 1200,
+      "strata": {
+        "known_active": {
+          "n": 500,
+          "skipped": 0
+        },
+        "unknown": {
+          "n": 600,
+          "skipped": 0
+        },
+        "idle": {
+          "n": 100,
+          "skipped": 0
+        }
+      },
+      "skipped": 0,
+      "skip_rate": 0.0,
+      "idle_shortcuts": 99,
+      "cpu_seconds": {
+        "full": 13.009881564500006,
+        "idle": 13.93048345850002,
+        "bound": 13.509522503999989
+      },
+      "wall_seconds": {
+        "full": 13.00857758964412,
+        "idle": 13.955502541968599,
+        "bound": 13.532733683940023
+      },
+      "cpu_ms": {
+        "full": 10.841567970416673,
+        "idle": 11.608736215416684,
+        "bound": 11.257935419999992
+      },
+      "wall_ms": {
+        "full": 10.840481324703433,
+        "idle": 11.6295854516405,
+        "bound": 11.27727806995002
+      },
+      "saving_vs_faster": -0.03840472620929547,
+      "saving_vs_full": -0.03840472620929547,
+      "wall_saving_vs_faster": -0.04029311357708898,
+      "command_mismatches": {
+        "full": [
+          0,
+          0
+        ],
+        "idle": [
+          0,
+          0
+        ],
+        "bound": [
+          0,
+          0
+        ]
+      },
+      "finite": true,
+      "replay_equal": true,
+      "min_upper_minus_full": 0.154517953820263,
+      "upper_violations": 0
+    },
+    {
+      "person": 6,
+      "n": 1100,
+      "strata": {
+        "known_active": {
+          "n": 500,
+          "skipped": 2
+        },
+        "unknown": {
+          "n": 500,
+          "skipped": 178
+        },
+        "idle": {
+          "n": 100,
+          "skipped": 1
+        }
+      },
+      "skipped": 181,
+      "skip_rate": 0.16454545454545455,
+      "idle_shortcuts": 102,
+      "cpu_seconds": {
+        "full": 13.433088099000003,
+        "idle": 13.318119485500006,
+        "bound": 11.435780426000008
+      },
+      "wall_seconds": {
+        "full": 13.44579993095249,
+        "idle": 13.321183699532412,
+        "bound": 11.442139680497348
+      },
+      "cpu_ms": {
+        "full": 12.211898271818184,
+        "idle": 12.10738135045455,
+        "bound": 10.396164023636372
+      },
+      "wall_ms": {
+        "full": 12.223454482684081,
+        "idle": 12.11016699957492,
+        "bound": 10.401945164088499
+      },
+      "saving_vs_faster": 0.14133670009113364,
+      "saving_vs_full": 0.14868566767969604,
+      "wall_saving_vs_faster": 0.14105683559494941,
+      "command_mismatches": {
+        "full": [
+          0,
+          0
+        ],
+        "idle": [
+          0,
+          0
+        ],
+        "bound": [
+          0,
+          0
+        ]
+      },
+      "finite": true,
+      "replay_equal": true,
+      "min_upper_minus_full": 0.13358304221615924,
+      "upper_violations": 0
+    }
+  ],
+  "mean_saving": 0.03857321096076719,
+  "wins": 3,
+  "mean_skip": 0.0769520202020202,
+  "checks": {
+    "commands": true,
+    "bounds": true,
+    "replay": true,
+    "cost": false,
+    "wins": false,
+    "skip": false
+  },
+  "passed": false
+}
