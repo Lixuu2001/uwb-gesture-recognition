@@ -2,10 +2,12 @@
 import struct
 import zlib
 import numpy as np
-from experiment import ROOT,RAW,IDS,inputs,clock,write
+from worker_import import producer
+from review import RAW,IDS,clock,write
+ROOT=producer.ROOT
 
 def main():
-    inputs()
+    producer.inputs()
     raw=np.load(RAW,mmap_mode='r')
     with np.load(IDS) as f:ids,users=f['ids'],f['users']
     assert len(set(ids))==len(ids)==6900 and set(users)==set(range(1,7))

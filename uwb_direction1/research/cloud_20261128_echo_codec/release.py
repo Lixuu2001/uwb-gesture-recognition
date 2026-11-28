@@ -2,8 +2,11 @@
 import hashlib
 import tarfile
 import numpy as np
-from experiment import ARCHIVE,HERE,ROOT,RAW,IDS,TRAINED,HISTORY,Host,jedan,MODES,STAGES,read,write,sha,clock
-from codec import encode,decode
+from worker_import import producer
+from codec import MODES,encode,decode
+from review import RAW,IDS,TRAINED,Host,jedan,read,write,sha,clock
+ARCHIVE,HERE,ROOT=producer.ARCHIVE,producer.HERE,producer.ROOT
+HISTORY,STAGES=producer.HISTORY,producer.STAGES
 from audit_codec import unpack_batch
 
 ARMS=('raw',)+MODES
