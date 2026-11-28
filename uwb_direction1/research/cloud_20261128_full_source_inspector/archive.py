@@ -9,8 +9,8 @@ from experiment import ROOT, sha, write
 def main():
     result=ROOT/'archive'
     result.mkdir(exist_ok=False)
-    files=[ROOT/'audit.json',ROOT/'PILOT.json']
-    for src in ['PROTOCOL.md','COMPARATORS.md','experiment.py','comparators.py','verify.py','archive.py']:
+    files=[ROOT/'audit.json',ROOT/'PILOT.json',ROOT/'latency.json']
+    for src in ['PROTOCOL.md','COMPARATORS.md','experiment.py','comparators.py','verify.py','latency.py','archive.py']:
         files.append(Path(__file__).with_name(src))
     for h in range(1,7):
         files += [ROOT/f'host{h}.pt',ROOT/f'gate{h}.npz',ROOT/f'train{h}.json',

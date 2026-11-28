@@ -14,13 +14,19 @@ def read(path):
 
 def audit():
     fingerprints={}
-    archive_paths=[]
+    with np.load(IDS) as src:
+        people=src['users']
+        source_ids=src['ids']
+        np.testing.assert_array_equal(np.unique(people),np.arange(1,7))
+        assert len(np.unique(source_ids))==len(source_ids)
     previous_roles=PROJECT/'results/cloud_20261128_attached_distance'
     old_receipt=read(previous_roles/'PRIVATE_READBACK.json')
     with np.load(FEATURES) as f:
         features=f['center'].reshape(len(f['ids']),126)
     for h in range(1,7):
         ids,tr,ca,te,_=split(h)
+        np.testing.assert_array_equal(np.unique(people[tr]), sorted(set(range(1,7))-{h,h%6+1}))
+        assert np.all(people[ca]==h%6+1) and np.all(people[te]==h)
         fp=ROOT/'production'/f'held{h}.npz'
         replay=ROOT/'replay'/fp.name
         cb=ROOT/'comparators'/fp.name
