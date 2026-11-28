@@ -1,0 +1,85 @@
+{
+  "inputs": {
+    "maps": "4f24468c8d8671fbb6aa18275daf61af9feb20549382eae8f33e4e82ee58430f",
+    "ids": "d932f8910326ebf9c114c36e90026e5bf1cf8fdc71233816c9b389dabe3bdc50",
+    "raw": "3004e7a2aa44cb4ffd763a6ef3bf30c85d2b7dc0499140c195c48fa3ed6ce519"
+  },
+  "file_hashes": {
+    "fold1.npz": "e420477c8ffdaab29911677e25635617f971331fcb30815722133bae4efbe9f3",
+    "fold2.npz": "872c402dae9dcdd7670db4726937f2bec9ed6be786a3951c0ffc0f13670277e4",
+    "fold3.npz": "d1b3863484e719a96cfdcf01261c174e718936046df527c4e156a849a111b179",
+    "fold4.npz": "9d9cf305b7cdf06a473978f813602d66041eff54de022e6d941a3ee6975de460",
+    "fold5.npz": "05f1fb3aad2c2a18acdb071c042a0b8cad71b28eb116a7cf42f99dea08f87487",
+    "fold6.npz": "a0dd2177a70669b4a5e23ce66b4ed5b9c02757c3f497bc658f753b175c4a815d",
+    "pilot.npz": "ada2f330d10bb75ff6ea73763a3dd42f52e317dc85c4ce722640990dfc9b44af",
+    "pilot.json": "733f6565af31b27e818ec17074994801567af02e246073b7b30f6b7599734af3"
+  },
+  "costs": [
+    {
+      "person": 1,
+      "sequences": 68,
+      "windows": 2448,
+      "calibration_frames": 14240,
+      "wall_cpu": [
+        25.85692731384188,
+        25.788160713
+      ]
+    },
+    {
+      "person": 2,
+      "sequences": 56,
+      "windows": 2016,
+      "calibration_frames": 14240,
+      "wall_cpu": [
+        19.676574419951066,
+        19.629306964
+      ]
+    },
+    {
+      "person": 3,
+      "sequences": 68,
+      "windows": 2448,
+      "calibration_frames": 13528,
+      "wall_cpu": [
+        24.98341572796926,
+        24.91168765799999
+      ]
+    },
+    {
+      "person": 4,
+      "sequences": 68,
+      "windows": 2448,
+      "calibration_frames": 13528,
+      "wall_cpu": [
+        23.408838568953797,
+        23.261672354000012
+      ]
+    },
+    {
+      "person": 5,
+      "sequences": 68,
+      "windows": 2448,
+      "calibration_frames": 13528,
+      "wall_cpu": [
+        22.555898999096826,
+        22.479140790000002
+      ]
+    },
+    {
+      "person": 6,
+      "sequences": 64,
+      "windows": 2304,
+      "calibration_frames": 13528,
+      "wall_cpu": [
+        21.453630805946887,
+        21.40543190800001
+      ]
+    }
+  ],
+  "total_wall_cpu": [
+    140.90320527995937,
+    140.435530908
+  ],
+  "protocol": "9198513fa19bfda8ed711ced98529cbd2bb7f03468073fea1005c43335562748",
+  "worker": "e4bcdf7396294c706a523b5762dd7333950e3184fcea95312cd0dd5f4dffcb8c"
+}
