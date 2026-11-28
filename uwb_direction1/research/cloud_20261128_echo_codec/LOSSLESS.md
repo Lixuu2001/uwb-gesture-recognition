@@ -1,0 +1,3 @@
+# Exact-transmission size references
+
+Before the joint fidelity release, add two byte-only baselines that preserve the input exactly: zlib level 6 on little-endian float32 per clip, and byte-plane shuffle followed by the same zlib. Serialize each with the same eight-byte shape/version/mode header. Verify every decompression and inverse shuffle byte-for-byte. Compare actual total payloads against the four-bit packets and float32. Byte shuffling and DEFLATE are established techniques; these are descriptive, unequal-rate lossless references. Time actual compression/decompression, and count clips exactly representable by a float16 cast-roundtrip. No predictor, operating criterion, model, or held labels enter these references.
