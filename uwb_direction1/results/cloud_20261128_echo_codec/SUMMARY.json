@@ -1,0 +1,1255 @@
+{
+  "rows": [
+    {
+      "h": 1,
+      "n": 1200,
+      "known_n": 500,
+      "idle_n": 100,
+      "unknown_n": 600,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "native_active": 404,
+      "raw_receiver_wall_cpu": [
+        15.906214706832543,
+        15.86900062800002
+      ],
+      "arms": {
+        "raw": {
+          "agreement": 1.0,
+          "semantic_agreement": 1.0,
+          "active_agreement": 1.0,
+          "correct_known": 0.62,
+          "unknown_false": 0.043333333333333335,
+          "idle_false": 0.0,
+          "correct_known_n": 310,
+          "unknown_false_n": 26,
+          "active_to_silence": 0,
+          "silence_to_active": 0,
+          "changed_active_name": 0,
+          "changed": 0
+        },
+        "linear": {
+          "agreement": 0.9775,
+          "semantic_agreement": 0.9775,
+          "active_agreement": 0.9752475247524752,
+          "correct_known": 0.632,
+          "unknown_false": 0.051666666666666666,
+          "idle_false": 0.0,
+          "correct_known_n": 316,
+          "unknown_false_n": 31,
+          "active_to_silence": 6,
+          "silence_to_active": 17,
+          "changed_active_name": 4,
+          "changed": 27,
+          "error_energy": 6.947001639373914,
+          "signal_energy": 444.90026140350426,
+          "snr_db": 18.06465259559683,
+          "bytes": 32085600,
+          "predictive_frames": 0,
+          "stage_wall_cpu": {
+            "encode": [
+              0.8695059097371995,
+              0.8642048439999832
+            ],
+            "decode": [
+              0.4663695180788636,
+              0.4675869739999765
+            ],
+            "decoder_check": [
+              1.1899561148602515,
+              1.1941315710000109
+            ],
+            "compressed_receiver": [
+              15.744887711945921,
+              15.729787394000041
+            ]
+          }
+        },
+        "mulaw": {
+          "agreement": 0.9925,
+          "semantic_agreement": 0.9925,
+          "active_agreement": 0.9851485148514851,
+          "correct_known": 0.616,
+          "unknown_false": 0.045,
+          "idle_false": 0.0,
+          "correct_known_n": 308,
+          "unknown_false_n": 27,
+          "active_to_silence": 3,
+          "silence_to_active": 3,
+          "changed_active_name": 3,
+          "changed": 9,
+          "error_energy": 7.2117035981310655,
+          "signal_energy": 444.90026140350426,
+          "snr_db": 17.902247920574354,
+          "bytes": 32085600,
+          "predictive_frames": 0,
+          "stage_wall_cpu": {
+            "encode": [
+              1.2967093223705888,
+              1.284060702999974
+            ],
+            "decode": [
+              0.3875966446939856,
+              0.3999029649999981
+            ],
+            "decoder_check": [
+              1.8105997743550688,
+              1.8114399140000241
+            ],
+            "compressed_receiver": [
+              16.133763892343268,
+              16.141184975999984
+            ]
+          }
+        },
+        "dpcm": {
+          "agreement": 0.9683333333333334,
+          "semantic_agreement": 0.9683333333333334,
+          "active_agreement": 0.9381188118811881,
+          "correct_known": 0.634,
+          "unknown_false": 0.035,
+          "idle_false": 0.0,
+          "correct_known_n": 317,
+          "unknown_false_n": 21,
+          "active_to_silence": 19,
+          "silence_to_active": 13,
+          "changed_active_name": 6,
+          "changed": 38,
+          "error_energy": 15.31930619156432,
+          "signal_energy": 444.90026140350426,
+          "snr_db": 14.630235642918537,
+          "bytes": 32085600,
+          "predictive_frames": 324000,
+          "stage_wall_cpu": {
+            "encode": [
+              0.942659800639376,
+              0.9362740929999784
+            ],
+            "decode": [
+              0.5640811438206583,
+              0.583207832000002
+            ],
+            "decoder_check": [
+              1.4640096619259566,
+              1.440051656999981
+            ],
+            "compressed_receiver": [
+              14.788349634036422,
+              14.76165813599999
+            ]
+          }
+        },
+        "adaptive": {
+          "agreement": 0.9766666666666667,
+          "semantic_agreement": 0.9766666666666667,
+          "active_agreement": 0.9653465346534653,
+          "correct_known": 0.626,
+          "unknown_false": 0.045,
+          "idle_false": 0.0,
+          "correct_known_n": 313,
+          "unknown_false_n": 27,
+          "active_to_silence": 10,
+          "silence_to_active": 14,
+          "changed_active_name": 4,
+          "changed": 28,
+          "error_energy": 6.027355395936842,
+          "signal_energy": 444.90026140350426,
+          "snr_db": 18.68135861032827,
+          "bytes": 32085600,
+          "predictive_frames": 120505,
+          "stage_wall_cpu": {
+            "encode": [
+              1.9423847207799554,
+              1.9267145259999694
+            ],
+            "decode": [
+              0.546979927457869,
+              0.5429513280000133
+            ],
+            "decoder_check": [
+              1.2649870845489204,
+              1.2698675460000137
+            ],
+            "compressed_receiver": [
+              15.1120678500738,
+              15.107678999999997
+            ]
+          }
+        }
+      }
+    },
+    {
+      "h": 2,
+      "n": 1000,
+      "known_n": 400,
+      "idle_n": 0,
+      "unknown_n": 600,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "native_active": 607,
+      "raw_receiver_wall_cpu": [
+        11.820791718084365,
+        11.789312301999978
+      ],
+      "arms": {
+        "raw": {
+          "agreement": 1.0,
+          "semantic_agreement": 1.0,
+          "active_agreement": 1.0,
+          "correct_known": 0.895,
+          "unknown_false": 0.35,
+          "idle_false": null,
+          "correct_known_n": 358,
+          "unknown_false_n": 210,
+          "active_to_silence": 0,
+          "silence_to_active": 0,
+          "changed_active_name": 0,
+          "changed": 0
+        },
+        "linear": {
+          "agreement": 0.966,
+          "semantic_agreement": 0.966,
+          "active_agreement": 0.9604612850082372,
+          "correct_known": 0.8675,
+          "unknown_false": 0.35,
+          "idle_false": null,
+          "correct_known_n": 347,
+          "unknown_false_n": 210,
+          "active_to_silence": 10,
+          "silence_to_active": 10,
+          "changed_active_name": 14,
+          "changed": 34,
+          "error_energy": 9.508798305665108,
+          "signal_energy": 641.3464544791163,
+          "snr_db": 18.28967062665644,
+          "bytes": 26738000,
+          "predictive_frames": 0,
+          "stage_wall_cpu": {
+            "encode": [
+              0.6361193438060582,
+              0.6352078670000001
+            ],
+            "decode": [
+              0.37557959742844105,
+              0.3738928000000157
+            ],
+            "decoder_check": [
+              0.8853599498979747,
+              0.8957170690000127
+            ],
+            "compressed_receiver": [
+              11.133772582514212,
+              11.094717524999982
+            ]
+          }
+        },
+        "mulaw": {
+          "agreement": 0.991,
+          "semantic_agreement": 0.991,
+          "active_agreement": 0.9884678747940692,
+          "correct_known": 0.89,
+          "unknown_false": 0.345,
+          "idle_false": null,
+          "correct_known_n": 356,
+          "unknown_false_n": 207,
+          "active_to_silence": 5,
+          "silence_to_active": 2,
+          "changed_active_name": 2,
+          "changed": 9,
+          "error_energy": 10.35916545013732,
+          "signal_energy": 641.3464544791163,
+          "snr_db": 17.917679287891527,
+          "bytes": 26738000,
+          "predictive_frames": 0,
+          "stage_wall_cpu": {
+            "encode": [
+              0.8782912134192884,
+              0.8837608899999747
+            ],
+            "decode": [
+              0.28549947030842304,
+              0.2806074570000048
+            ],
+            "decoder_check": [
+              1.2406732782255858,
+              1.242374425999989
+            ],
+            "compressed_receiver": [
+              10.742249647388235,
+              10.711622651000004
+            ]
+          }
+        },
+        "dpcm": {
+          "agreement": 0.973,
+          "semantic_agreement": 0.973,
+          "active_agreement": 0.9703459637561779,
+          "correct_known": 0.895,
+          "unknown_false": 0.3416666666666667,
+          "idle_false": null,
+          "correct_known_n": 358,
+          "unknown_false_n": 205,
+          "active_to_silence": 13,
+          "silence_to_active": 9,
+          "changed_active_name": 5,
+          "changed": 27,
+          "error_energy": 21.426445774343524,
+          "signal_energy": 641.3464544791163,
+          "snr_db": 14.761425620854542,
+          "bytes": 26738000,
+          "predictive_frames": 270000,
+          "stage_wall_cpu": {
+            "encode": [
+              0.6431358584668487,
+              0.6401586739999914
+            ],
+            "decode": [
+              0.3922133296728134,
+              0.39143909900001006
+            ],
+            "decoder_check": [
+              0.9998769126832485,
+              1.008642324000002
+            ],
+            "compressed_receiver": [
+              10.543875337345526,
+              10.53850429599999
+            ]
+          }
+        },
+        "adaptive": {
+          "agreement": 0.969,
+          "semantic_agreement": 0.969,
+          "active_agreement": 0.9588138385502472,
+          "correct_known": 0.8625,
+          "unknown_false": 0.3466666666666667,
+          "idle_false": null,
+          "correct_known_n": 345,
+          "unknown_false_n": 208,
+          "active_to_silence": 11,
+          "silence_to_active": 6,
+          "changed_active_name": 14,
+          "changed": 31,
+          "error_energy": 8.438281884507372,
+          "signal_energy": 641.3464544791163,
+          "snr_db": 18.808386691087456,
+          "bytes": 26738000,
+          "predictive_frames": 108668,
+          "stage_wall_cpu": {
+            "encode": [
+              1.3456124265212566,
+              1.3397785119999863
+            ],
+            "decode": [
+              0.422551192343235,
+              0.4279122510000244
+            ],
+            "decoder_check": [
+              0.9296889889519662,
+              0.9185340950000018
+            ],
+            "compressed_receiver": [
+              10.483352038776502,
+              10.469901397000015
+            ]
+          }
+        }
+      }
+    },
+    {
+      "h": 3,
+      "n": 1200,
+      "known_n": 500,
+      "idle_n": 100,
+      "unknown_n": 600,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "native_active": 836,
+      "raw_receiver_wall_cpu": [
+        13.501328404294327,
+        13.478751318000022
+      ],
+      "arms": {
+        "raw": {
+          "agreement": 1.0,
+          "semantic_agreement": 1.0,
+          "active_agreement": 1.0,
+          "correct_known": 0.744,
+          "unknown_false": 0.57,
+          "idle_false": 0.0,
+          "correct_known_n": 372,
+          "unknown_false_n": 342,
+          "active_to_silence": 0,
+          "silence_to_active": 0,
+          "changed_active_name": 0,
+          "changed": 0
+        },
+        "linear": {
+          "agreement": 0.9558333333333333,
+          "semantic_agreement": 0.9558333333333333,
+          "active_agreement": 0.9569377990430622,
+          "correct_known": 0.746,
+          "unknown_false": 0.575,
+          "idle_false": 0.0,
+          "correct_known_n": 373,
+          "unknown_false_n": 345,
+          "active_to_silence": 14,
+          "silence_to_active": 17,
+          "changed_active_name": 22,
+          "changed": 53,
+          "error_energy": 4.988476268672046,
+          "signal_energy": 327.13922191052484,
+          "snr_db": 18.167647058701817,
+          "bytes": 32085600,
+          "predictive_frames": 0,
+          "stage_wall_cpu": {
+            "encode": [
+              0.741462042555213,
+              0.7312600040000214
+            ],
+            "decode": [
+              0.403888457454741,
+              0.41409417499997847
+            ],
+            "decoder_check": [
+              1.0600727235432714,
+              1.061352551999995
+            ],
+            "compressed_receiver": [
+              13.238764078589156,
+              13.219619121000031
+            ]
+          }
+        },
+        "mulaw": {
+          "agreement": 0.9916666666666667,
+          "semantic_agreement": 0.9916666666666667,
+          "active_agreement": 0.9940191387559809,
+          "correct_known": 0.742,
+          "unknown_false": 0.5733333333333334,
+          "idle_false": 0.0,
+          "correct_known_n": 371,
+          "unknown_false_n": 344,
+          "active_to_silence": 4,
+          "silence_to_active": 5,
+          "changed_active_name": 1,
+          "changed": 10,
+          "error_energy": 5.316866472596759,
+          "signal_energy": 327.13922191052484,
+          "snr_db": 17.890768627801204,
+          "bytes": 32085600,
+          "predictive_frames": 0,
+          "stage_wall_cpu": {
+            "encode": [
+              1.0864584664814174,
+              1.101235716999966
+            ],
+            "decode": [
+              0.3328112014569342,
+              0.33581211500000574
+            ],
+            "decoder_check": [
+              1.6212595915421844,
+              1.6105761820000364
+            ],
+            "compressed_receiver": [
+              14.113473896635696,
+              14.093944056999977
+            ]
+          }
+        },
+        "dpcm": {
+          "agreement": 0.9583333333333334,
+          "semantic_agreement": 0.9583333333333334,
+          "active_agreement": 0.9617224880382775,
+          "correct_known": 0.722,
+          "unknown_false": 0.585,
+          "idle_false": 0.0,
+          "correct_known_n": 361,
+          "unknown_false_n": 351,
+          "active_to_silence": 14,
+          "silence_to_active": 18,
+          "changed_active_name": 18,
+          "changed": 50,
+          "error_energy": 9.304327657143196,
+          "signal_energy": 327.13922191052484,
+          "snr_db": 15.460476204761068,
+          "bytes": 32085600,
+          "predictive_frames": 324000,
+          "stage_wall_cpu": {
+            "encode": [
+              0.7887659519910812,
+              0.7961081339999625
+            ],
+            "decode": [
+              0.4680660383310169,
+              0.47279351800001734
+            ],
+            "decoder_check": [
+              1.324131472967565,
+              1.3305752429999878
+            ],
+            "compressed_receiver": [
+              13.188930544769391,
+              13.160139621999978
+            ]
+          }
+        },
+        "adaptive": {
+          "agreement": 0.9483333333333334,
+          "semantic_agreement": 0.9483333333333334,
+          "active_agreement": 0.9545454545454546,
+          "correct_known": 0.756,
+          "unknown_false": 0.5933333333333334,
+          "idle_false": 0.0,
+          "correct_known_n": 378,
+          "unknown_false_n": 356,
+          "active_to_silence": 10,
+          "silence_to_active": 24,
+          "changed_active_name": 28,
+          "changed": 62,
+          "error_energy": 3.9936556330280797,
+          "signal_energy": 327.13922191052484,
+          "snr_db": 19.133620028074013,
+          "bytes": 32085600,
+          "predictive_frames": 154003,
+          "stage_wall_cpu": {
+            "encode": [
+              1.6853106326889247,
+              1.667993195999994
+            ],
+            "decode": [
+              0.47299470962025225,
+              0.5034219299999814
+            ],
+            "decoder_check": [
+              1.1731001117732376,
+              1.1438339819999985
+            ],
+            "compressed_receiver": [
+              13.440645379479975,
+              13.424403543000032
+            ]
+          }
+        }
+      }
+    },
+    {
+      "h": 4,
+      "n": 1200,
+      "known_n": 500,
+      "idle_n": 100,
+      "unknown_n": 600,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "native_active": 751,
+      "raw_receiver_wall_cpu": [
+        17.276374153792858,
+        17.189364154999982
+      ],
+      "arms": {
+        "raw": {
+          "agreement": 1.0,
+          "semantic_agreement": 1.0,
+          "active_agreement": 1.0,
+          "correct_known": 0.758,
+          "unknown_false": 0.4533333333333333,
+          "idle_false": 0.0,
+          "correct_known_n": 379,
+          "unknown_false_n": 272,
+          "active_to_silence": 0,
+          "silence_to_active": 0,
+          "changed_active_name": 0,
+          "changed": 0
+        },
+        "linear": {
+          "agreement": 0.9316666666666666,
+          "semantic_agreement": 0.9316666666666666,
+          "active_agreement": 0.9494007989347537,
+          "correct_known": 0.734,
+          "unknown_false": 0.49833333333333335,
+          "idle_false": 0.0,
+          "correct_known_n": 367,
+          "unknown_false_n": 299,
+          "active_to_silence": 14,
+          "silence_to_active": 44,
+          "changed_active_name": 24,
+          "changed": 82,
+          "error_energy": 13.769291790492534,
+          "signal_energy": 918.0596574275186,
+          "snr_db": 18.2395930014091,
+          "bytes": 32085600,
+          "predictive_frames": 0,
+          "stage_wall_cpu": {
+            "encode": [
+              0.820363427978009,
+              0.833048520000018
+            ],
+            "decode": [
+              0.34874321869574487,
+              0.336033004999976
+            ],
+            "decoder_check": [
+              1.1333196149207652,
+              1.1425781799999877
+            ],
+            "compressed_receiver": [
+              14.425244034966454,
+              14.38897117300004
+            ]
+          }
+        },
+        "mulaw": {
+          "agreement": 0.9825,
+          "semantic_agreement": 0.9825,
+          "active_agreement": 0.9880159786950732,
+          "correct_known": 0.762,
+          "unknown_false": 0.4666666666666667,
+          "idle_false": 0.0,
+          "correct_known_n": 381,
+          "unknown_false_n": 280,
+          "active_to_silence": 3,
+          "silence_to_active": 12,
+          "changed_active_name": 6,
+          "changed": 21,
+          "error_energy": 14.805305922636185,
+          "signal_energy": 918.0596574275186,
+          "snr_db": 17.924535178151498,
+          "bytes": 32085600,
+          "predictive_frames": 0,
+          "stage_wall_cpu": {
+            "encode": [
+              1.2441994750406593,
+              1.2395271979999958
+            ],
+            "decode": [
+              0.35898681334219873,
+              0.35458455599996874
+            ],
+            "decoder_check": [
+              1.715415742713958,
+              1.7199850080000063
+            ],
+            "compressed_receiver": [
+              14.384175484068692,
+              14.344125332000033
+            ]
+          }
+        },
+        "dpcm": {
+          "agreement": 0.9633333333333334,
+          "semantic_agreement": 0.9633333333333334,
+          "active_agreement": 0.9653794940079894,
+          "correct_known": 0.75,
+          "unknown_false": 0.4666666666666667,
+          "idle_false": 0.0,
+          "correct_known_n": 375,
+          "unknown_false_n": 280,
+          "active_to_silence": 9,
+          "silence_to_active": 18,
+          "changed_active_name": 17,
+          "changed": 44,
+          "error_energy": 32.365209004819135,
+          "signal_energy": 918.0596574275186,
+          "snr_db": 14.527924875710589,
+          "bytes": 32085600,
+          "predictive_frames": 324000,
+          "stage_wall_cpu": {
+            "encode": [
+              0.8389986937399954,
+              0.83007298099999
+            ],
+            "decode": [
+              0.4788464065641165,
+              0.47542051299996313
+            ],
+            "decoder_check": [
+              1.3038735832087696,
+              1.280070850000004
+            ],
+            "compressed_receiver": [
+              14.675266521517187,
+              14.650776813000016
+            ]
+          }
+        },
+        "adaptive": {
+          "agreement": 0.9375,
+          "semantic_agreement": 0.9375,
+          "active_agreement": 0.9547270306258322,
+          "correct_known": 0.738,
+          "unknown_false": 0.49833333333333335,
+          "idle_false": 0.0,
+          "correct_known_n": 369,
+          "unknown_false_n": 299,
+          "active_to_silence": 11,
+          "silence_to_active": 41,
+          "changed_active_name": 23,
+          "changed": 75,
+          "error_energy": 12.186877384631295,
+          "signal_energy": 918.0596574275186,
+          "snr_db": 18.769784618747423,
+          "bytes": 32085600,
+          "predictive_frames": 130180,
+          "stage_wall_cpu": {
+            "encode": [
+              1.8060849122703075,
+              1.807048525999991
+            ],
+            "decode": [
+              0.5290062131825835,
+              0.5270459279999944
+            ],
+            "decoder_check": [
+              1.1610360345803201,
+              1.1674810919999894
+            ],
+            "compressed_receiver": [
+              14.356169167906046,
+              14.300787229000015
+            ]
+          }
+        }
+      }
+    },
+    {
+      "h": 5,
+      "n": 1200,
+      "known_n": 500,
+      "idle_n": 100,
+      "unknown_n": 600,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "native_active": 868,
+      "raw_receiver_wall_cpu": [
+        12.156380344647914,
+        12.149832044
+      ],
+      "arms": {
+        "raw": {
+          "agreement": 1.0,
+          "semantic_agreement": 1.0,
+          "active_agreement": 1.0,
+          "correct_known": 0.648,
+          "unknown_false": 0.6866666666666666,
+          "idle_false": 0.0,
+          "correct_known_n": 324,
+          "unknown_false_n": 412,
+          "active_to_silence": 0,
+          "silence_to_active": 0,
+          "changed_active_name": 0,
+          "changed": 0
+        },
+        "linear": {
+          "agreement": 0.9566666666666667,
+          "semantic_agreement": 0.9566666666666667,
+          "active_agreement": 0.9527649769585254,
+          "correct_known": 0.68,
+          "unknown_false": 0.6766666666666666,
+          "idle_false": 0.0,
+          "correct_known_n": 340,
+          "unknown_false_n": 406,
+          "active_to_silence": 18,
+          "silence_to_active": 11,
+          "changed_active_name": 23,
+          "changed": 52,
+          "error_energy": 11.712775795743875,
+          "signal_energy": 799.1317290112474,
+          "snr_db": 18.339585442284402,
+          "bytes": 32085600,
+          "predictive_frames": 0,
+          "stage_wall_cpu": {
+            "encode": [
+              0.6761747898999602,
+              0.6794992660000183
+            ],
+            "decode": [
+              0.3331801837775856,
+              0.3284415089999859
+            ],
+            "decoder_check": [
+              0.9137200657278299,
+              0.8974830830000142
+            ],
+            "compressed_receiver": [
+              12.060027739964426,
+              12.048120847999993
+            ]
+          }
+        },
+        "mulaw": {
+          "agreement": 0.985,
+          "semantic_agreement": 0.985,
+          "active_agreement": 0.988479262672811,
+          "correct_known": 0.654,
+          "unknown_false": 0.6883333333333334,
+          "idle_false": 0.0,
+          "correct_known_n": 327,
+          "unknown_false_n": 413,
+          "active_to_silence": 4,
+          "silence_to_active": 8,
+          "changed_active_name": 6,
+          "changed": 18,
+          "error_energy": 12.908083970853982,
+          "signal_energy": 799.1317290112474,
+          "snr_db": 17.917565924384686,
+          "bytes": 32085600,
+          "predictive_frames": 0,
+          "stage_wall_cpu": {
+            "encode": [
+              0.9538687604945153,
+              0.9439338709999934
+            ],
+            "decode": [
+              0.3200738576706499,
+              0.32789948500000854
+            ],
+            "decoder_check": [
+              1.4956401812378317,
+              1.5007846959999789
+            ],
+            "compressed_receiver": [
+              12.559856054605916,
+              12.533304274000029
+            ]
+          }
+        },
+        "dpcm": {
+          "agreement": 0.9658333333333333,
+          "semantic_agreement": 0.9658333333333333,
+          "active_agreement": 0.9746543778801844,
+          "correct_known": 0.646,
+          "unknown_false": 0.705,
+          "idle_false": 0.0,
+          "correct_known_n": 323,
+          "unknown_false_n": 423,
+          "active_to_silence": 5,
+          "silence_to_active": 19,
+          "changed_active_name": 17,
+          "changed": 41,
+          "error_energy": 24.63822103379851,
+          "signal_energy": 799.1317290112474,
+          "snr_db": 15.110090273563344,
+          "bytes": 32085600,
+          "predictive_frames": 324000,
+          "stage_wall_cpu": {
+            "encode": [
+              0.7133549619466066,
+              0.7117835350000092
+            ],
+            "decode": [
+              0.4327230374328792,
+              0.4377768750000035
+            ],
+            "decoder_check": [
+              1.1577044853474945,
+              1.1539140889999917
+            ],
+            "compressed_receiver": [
+              11.959317369852215,
+              11.955233258999996
+            ]
+          }
+        },
+        "adaptive": {
+          "agreement": 0.9683333333333334,
+          "semantic_agreement": 0.9683333333333334,
+          "active_agreement": 0.9631336405529954,
+          "correct_known": 0.674,
+          "unknown_false": 0.6783333333333333,
+          "idle_false": 0.0,
+          "correct_known_n": 337,
+          "unknown_false_n": 407,
+          "active_to_silence": 13,
+          "silence_to_active": 6,
+          "changed_active_name": 19,
+          "changed": 38,
+          "error_energy": 10.177763979933118,
+          "signal_energy": 799.1317290112474,
+          "snr_db": 18.949659989296023,
+          "bytes": 32085600,
+          "predictive_frames": 129684,
+          "stage_wall_cpu": {
+            "encode": [
+              1.5317868674173951,
+              1.5300975550000233
+            ],
+            "decode": [
+              0.4325303449295461,
+              0.4359997499999899
+            ],
+            "decoder_check": [
+              1.071643030270934,
+              1.0755776789999931
+            ],
+            "compressed_receiver": [
+              11.68362891068682,
+              11.696307606000047
+            ]
+          }
+        }
+      }
+    },
+    {
+      "h": 6,
+      "n": 1100,
+      "known_n": 500,
+      "idle_n": 100,
+      "unknown_n": 500,
+      "class_support": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "native_active": 505,
+      "raw_receiver_wall_cpu": [
+        12.861037337919697,
+        12.826701710999998
+      ],
+      "arms": {
+        "raw": {
+          "agreement": 1.0,
+          "semantic_agreement": 1.0,
+          "active_agreement": 1.0,
+          "correct_known": 0.67,
+          "unknown_false": 0.148,
+          "idle_false": 0.0,
+          "correct_known_n": 335,
+          "unknown_false_n": 74,
+          "active_to_silence": 0,
+          "silence_to_active": 0,
+          "changed_active_name": 0,
+          "changed": 0
+        },
+        "linear": {
+          "agreement": 0.9627272727272728,
+          "semantic_agreement": 0.9627272727272728,
+          "active_agreement": 0.9485148514851485,
+          "correct_known": 0.662,
+          "unknown_false": 0.14,
+          "idle_false": 0.0,
+          "correct_known_n": 331,
+          "unknown_false_n": 70,
+          "active_to_silence": 13,
+          "silence_to_active": 15,
+          "changed_active_name": 13,
+          "changed": 41,
+          "error_energy": 10.925408506783633,
+          "signal_energy": 715.4617151520938,
+          "snr_db": 18.161487148757843,
+          "bytes": 29411800,
+          "predictive_frames": 0,
+          "stage_wall_cpu": {
+            "encode": [
+              0.7009027919266373,
+              0.7195081109999881
+            ],
+            "decode": [
+              0.36758192884735763,
+              0.33591957499998415
+            ],
+            "decoder_check": [
+              0.9938850204925984,
+              1.0040606570000223
+            ],
+            "compressed_receiver": [
+              11.783657416468486,
+              11.790998648999995
+            ]
+          }
+        },
+        "mulaw": {
+          "agreement": 0.9918181818181818,
+          "semantic_agreement": 0.9918181818181818,
+          "active_agreement": 0.9920792079207921,
+          "correct_known": 0.674,
+          "unknown_false": 0.148,
+          "idle_false": 0.0,
+          "correct_known_n": 337,
+          "unknown_false_n": 74,
+          "active_to_silence": 1,
+          "silence_to_active": 5,
+          "changed_active_name": 3,
+          "changed": 9,
+          "error_energy": 11.66677172858033,
+          "signal_energy": 715.4617151520938,
+          "snr_db": 17.876356987533686,
+          "bytes": 29411800,
+          "predictive_frames": 0,
+          "stage_wall_cpu": {
+            "encode": [
+              0.9993694620206952,
+              0.9841908549999756
+            ],
+            "decode": [
+              0.3128261440433562,
+              0.3280111599999893
+            ],
+            "decoder_check": [
+              1.437881168210879,
+              1.4437042210000204
+            ],
+            "compressed_receiver": [
+              12.11687516560778,
+              12.092949262999987
+            ]
+          }
+        },
+        "dpcm": {
+          "agreement": 0.9609090909090909,
+          "semantic_agreement": 0.9609090909090909,
+          "active_agreement": 0.9544554455445544,
+          "correct_known": 0.672,
+          "unknown_false": 0.158,
+          "idle_false": 0.0,
+          "correct_known_n": 336,
+          "unknown_false_n": 79,
+          "active_to_silence": 8,
+          "silence_to_active": 20,
+          "changed_active_name": 15,
+          "changed": 43,
+          "error_energy": 21.63474296275262,
+          "signal_energy": 715.4617151520938,
+          "snr_db": 15.194346595057514,
+          "bytes": 29411800,
+          "predictive_frames": 297000,
+          "stage_wall_cpu": {
+            "encode": [
+              0.6923870989121497,
+              0.7040027019999968
+            ],
+            "decode": [
+              0.42678050277754664,
+              0.43593334200000466
+            ],
+            "decoder_check": [
+              1.108151719206944,
+              1.09582099599998
+            ],
+            "compressed_receiver": [
+              11.75548383872956,
+              11.758359732000006
+            ]
+          }
+        },
+        "adaptive": {
+          "agreement": 0.9690909090909091,
+          "semantic_agreement": 0.9690909090909091,
+          "active_agreement": 0.9564356435643564,
+          "correct_known": 0.662,
+          "unknown_false": 0.146,
+          "idle_false": 0.0,
+          "correct_known_n": 331,
+          "unknown_false_n": 73,
+          "active_to_silence": 10,
+          "silence_to_active": 12,
+          "changed_active_name": 12,
+          "changed": 34,
+          "error_energy": 9.358851862603112,
+          "signal_energy": 715.4617151520938,
+          "snr_db": 18.833638262586177,
+          "bytes": 29411800,
+          "predictive_frames": 129661,
+          "stage_wall_cpu": {
+            "encode": [
+              1.564997587352991,
+              1.5596685730000184
+            ],
+            "decode": [
+              0.4148762833792716,
+              0.42416007200001626
+            ],
+            "decoder_check": [
+              1.0337233464233577,
+              1.0349441319999944
+            ],
+            "compressed_receiver": [
+              11.723317570751533,
+              11.701207530000017
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "user_equal": {
+    "raw": {
+      "agreement": 1.0,
+      "semantic_agreement": 1.0,
+      "active_agreement": 1.0,
+      "correct_known": 0.7225000000000001,
+      "unknown_false": 0.3752222222222222
+    },
+    "linear": {
+      "agreement": 0.9583989898989899,
+      "semantic_agreement": 0.9583989898989899,
+      "active_agreement": 0.957221206030367,
+      "correct_known": 0.7202500000000001,
+      "unknown_false": 0.3819444444444444
+    },
+    "mulaw": {
+      "agreement": 0.9890808080808081,
+      "semantic_agreement": 0.9890808080808081,
+      "active_agreement": 0.9893683296150354,
+      "correct_known": 0.723,
+      "unknown_false": 0.3777222222222223
+    },
+    "dpcm": {
+      "agreement": 0.9649570707070708,
+      "semantic_agreement": 0.9649570707070708,
+      "active_agreement": 0.9607794301847287,
+      "correct_known": 0.7198333333333333,
+      "unknown_false": 0.3818888888888889
+    },
+    "adaptive": {
+      "agreement": 0.9614873737373738,
+      "semantic_agreement": 0.9614873737373738,
+      "active_agreement": 0.9588336904153918,
+      "correct_known": 0.71975,
+      "unknown_false": 0.38461111111111107
+    }
+  },
+  "ratio": 7.634078839105393,
+  "practical": {
+    "linear": {
+      "worst": 0.9316666666666666,
+      "correct_known_change": -0.0022500000000000853,
+      "unknown_false_change": 0.0067222222222222405,
+      "pass_gate": false
+    },
+    "mulaw": {
+      "worst": 0.9825,
+      "correct_known_change": 0.0004999999999998339,
+      "unknown_false_change": 0.0025000000000001132,
+      "pass_gate": true
+    },
+    "dpcm": {
+      "worst": 0.9583333333333334,
+      "correct_known_change": -0.002666666666666817,
+      "unknown_false_change": 0.00666666666666671,
+      "pass_gate": false
+    },
+    "adaptive": {
+      "worst": 0.9375,
+      "correct_known_change": -0.0027500000000001412,
+      "unknown_false_change": 0.009388888888888891,
+      "pass_gate": false
+    }
+  },
+  "adaptive_minus_control": {
+    "linear": {
+      "paired": [
+        -0.0008333333333333526,
+        0.0030000000000000027,
+        -0.007499999999999951,
+        0.005833333333333357,
+        0.011666666666666714,
+        0.006363636363636349
+      ],
+      "mean": 0.0030883838383838533,
+      "wins": 4,
+      "worst": -0.007499999999999951
+    },
+    "mulaw": {
+      "paired": [
+        -0.015833333333333366,
+        -0.02200000000000002,
+        -0.043333333333333335,
+        -0.04500000000000004,
+        -0.016666666666666607,
+        -0.022727272727272707
+      ],
+      "mean": -0.027593434343434347,
+      "wins": 0,
+      "worst": -0.04500000000000004
+    },
+    "dpcm": {
+      "paired": [
+        0.008333333333333304,
+        -0.0040000000000000036,
+        -0.010000000000000009,
+        -0.025833333333333375,
+        0.0025000000000000577,
+        0.008181818181818179
+      ],
+      "mean": -0.0034696969696969746,
+      "wins": 3,
+      "worst": -0.025833333333333375
+    }
+  },
+  "wins_all": 0,
+  "incremental": false,
+  "audit_release_wall_cpu": [
+    5.628699246095493,
+    5.623046698
+  ]
+}
