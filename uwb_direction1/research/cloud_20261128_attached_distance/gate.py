@@ -67,3 +67,31 @@ class DistanceGate:
             raise ValueError('expected original nonnegative integer labels and finite host scores')
         scores = combine(values,self.median,self.scale)
         return np.where(scores >= self.thresholds, pred.astype(np.int64)[:,None], -1), scores
+
+    def predict(self, predicted, host_confidence, raw):
+        """Apply the attached rule to a batch of raw pulses and existing host outputs."""
+        raw = np.asarray(raw)
+        if not len(raw):
+            return np.empty(0, dtype=np.int64)
+        features = np.vstack([descriptors(raw[i:i+32]) for i in range(0,len(raw),32)])
+        decisions, _ = self.decide(predicted, host_confidence, features)
+        return decisions[:,1]
+
+    def save(self, path):
+        np.savez_compressed(path,mean=self.mean,sd=self.sd,reference=self.reference,
+                            median=self.median,scale=self.scale,thresholds=self.thresholds)
+
+    @classmethod
+    def load(cls, path):
+        with np.load(path,allow_pickle=False) as state:
+            gate = cls.__new__(cls)
+            for name in ('mean','sd','reference','median','scale','thresholds'):
+                setattr(gate,name,state[name])
+            if gate.reference.ndim!=2 or gate.reference.shape[1]!=126 or not len(gate.reference):
+                raise ValueError('invalid stored reference matrix')
+            for values,size in [(gate.mean,126),(gate.sd,126),(gate.median,2),(gate.scale,2),(gate.thresholds,3)]:
+                if values.shape!=(size,) or not np.isfinite(values).all():
+                    raise ValueError('invalid stored calibration')
+            if not np.isfinite(gate.reference).all() or (gate.sd<=0).any() or (gate.scale<=0).any():
+                raise ValueError('invalid stored reference scaling')
+        return gate
