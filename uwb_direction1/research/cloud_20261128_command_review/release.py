@@ -2,7 +2,8 @@
 import hashlib
 import tarfile
 import numpy as np
-from coverage import COVER,FINAL
+from coverage import COVER,FINAL,FEATURES
+from scipy.spatial.distance import cdist
 from review import ARMS,ARCHIVE,IDS,HERE,ROOT,sha,read,write
 
 
@@ -38,6 +39,46 @@ def check_order(case,h,f):
         np.testing.assert_array_equal(order,ordered)
 
 
+def audit_coverage(names):
+    assert sha(FEATURES)==read(ROOT/'coverage_freeze.json')['feature']
+    with np.load(FEATURES) as src,np.load(IDS) as manifest:
+        np.testing.assert_array_equal(src['ids'],manifest['ids'])
+        index={sample:i for i,sample in enumerate(src['ids'])}
+        features=src['center'].reshape(len(index),126)
+    with np.load(ROOT/'coverage.npz') as selections:
+        for _,_,name in names:
+            with np.load(ROOT/(name+'.npz')) as f:
+                choices=selections[name]
+                assert choices.shape==(5,12) and all(len(set(row))==12 for row in choices)
+                risk=f['order'][5]
+                pool=risk[:(len(risk)+1)//2]
+                pred=f['pred'][pool]
+                np.testing.assert_array_equal(choices[0],f['order'][0,:12])
+                np.testing.assert_array_equal(choices[1],risk[:12])
+                groups=[pool[pred==k] for k in dict.fromkeys(pred.tolist())]
+                robin=[g[i] for i in range(12) for g in groups if i<len(g)]
+                np.testing.assert_array_equal(choices[2],robin[:12])
+                z=f['logits'][pool]
+                prob=np.exp(z-z.max(axis=1,keepdims=True))
+                prob/=prob.sum(axis=1,keepdims=True)
+                echo=features[[index[i] for i in f['ids'][pool]]].astype('d')
+                echo/=np.maximum(echo.std(axis=0),1e-8)
+                for chosen,vectors in zip(choices[3:],(prob,echo)):
+                    distances=cdist(vectors,vectors,'sqeuclidean')
+                    same=pred[:,None]==pred
+                    pairs=distances[np.triu(same,1)&(distances>0)]
+                    width=np.median(pairs) if pairs.size else 1.
+                    sim=np.where(same,np.exp(-distances/width),0.)
+                    best=np.zeros(len(pool))
+                    available=np.ones(len(pool),bool)
+                    for idx in chosen:
+                        j=int(np.flatnonzero(pool==idx).item())
+                        gains=np.maximum(sim,best[:,None]).sum(axis=0)
+                        assert available[j] and np.isclose(gains[j],gains[available].max(),atol=1e-9,rtol=1e-12)
+                        best=np.maximum(best,sim[:,j])
+                        available[j]=False
+
+
 def group_summary(rows):
     def person(h,arm,key,field):
         return float(np.mean([r[field][arm][key] for r in rows if r['person']==h]))
@@ -62,6 +103,7 @@ def main():
     names=[(c,h,f'case{c}_held{h}') for c in range(2,6) for h in range(1,7)]
     for c,h,name in names:
         with np.load(ROOT/(name+'.npz')) as f:check_order(c,h,f)
+    audit_coverage(names)
     (ROOT/'score_once.lock').touch(exist_ok=False)
     with np.load(IDS) as f:
         label=dict(zip(f['ids'],f['labels'])); people=dict(zip(f['ids'],f['users']))
