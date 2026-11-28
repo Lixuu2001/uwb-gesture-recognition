@@ -1,0 +1,5042 @@
+{
+  "mean": {
+    "plurality": {
+      "yield_correct": 0.16944444444444443,
+      "wrong_rate": 0.26944444444444443,
+      "coverage": 0.4388888888888889,
+      "utility": -0.36944444444444446,
+      "unit_cost_utility": -0.09999999999999999
+    },
+    "balanced_hard": {
+      "yield_correct": 0.1625,
+      "wrong_rate": 0.27499999999999997,
+      "coverage": 0.4375,
+      "utility": -0.3875,
+      "unit_cost_utility": -0.1125
+    },
+    "stable_hard": {
+      "yield_correct": 0.09027777777777778,
+      "wrong_rate": 0.12361111111111112,
+      "coverage": 0.21388888888888888,
+      "utility": -0.15694444444444444,
+      "unit_cost_utility": -0.03333333333333333
+    },
+    "balanced_soft": {
+      "yield_correct": 0.19583333333333333,
+      "wrong_rate": 0.3597222222222222,
+      "coverage": 0.5555555555555556,
+      "utility": -0.5236111111111111,
+      "unit_cost_utility": -0.1638888888888889
+    },
+    "stable_soft": {
+      "yield_correct": 0.125,
+      "wrong_rate": 0.13749999999999998,
+      "coverage": 0.2625,
+      "utility": -0.15,
+      "unit_cost_utility": -0.012500000000000002
+    },
+    "silent": {
+      "yield_correct": 0.0,
+      "wrong_rate": 0.0,
+      "coverage": 0.0,
+      "utility": 0.0,
+      "unit_cost_utility": 0.0
+    }
+  },
+  "pooled": {
+    "plurality": {
+      "n": 138,
+      "correct": 24,
+      "wrong": 37,
+      "wrong_id": 22,
+      "no_target_errors": 15,
+      "silent": 77,
+      "missed_targets": 47,
+      "precision": 0.39344262295081966,
+      "coverage": 0.4420289855072464,
+      "yield_correct": 0.17391304347826086,
+      "wrong_rate": 0.26811594202898553,
+      "utility": -0.36231884057971014,
+      "unit_cost_utility": -0.09420289855072464
+    },
+    "balanced_hard": {
+      "n": 138,
+      "correct": 23,
+      "wrong": 38,
+      "wrong_id": 24,
+      "no_target_errors": 14,
+      "silent": 77,
+      "missed_targets": 48,
+      "precision": 0.3770491803278688,
+      "coverage": 0.4420289855072464,
+      "yield_correct": 0.16666666666666666,
+      "wrong_rate": 0.2753623188405797,
+      "utility": -0.38405797101449274,
+      "unit_cost_utility": -0.10869565217391304
+    },
+    "stable_hard": {
+      "n": 138,
+      "correct": 13,
+      "wrong": 17,
+      "wrong_id": 11,
+      "no_target_errors": 6,
+      "silent": 108,
+      "missed_targets": 58,
+      "precision": 0.43333333333333335,
+      "coverage": 0.21739130434782608,
+      "yield_correct": 0.09420289855072464,
+      "wrong_rate": 0.12318840579710146,
+      "utility": -0.15217391304347827,
+      "unit_cost_utility": -0.028985507246376812
+    },
+    "balanced_soft": {
+      "n": 138,
+      "correct": 28,
+      "wrong": 49,
+      "wrong_id": 31,
+      "no_target_errors": 18,
+      "silent": 61,
+      "missed_targets": 43,
+      "precision": 0.36363636363636365,
+      "coverage": 0.5579710144927537,
+      "yield_correct": 0.2028985507246377,
+      "wrong_rate": 0.35507246376811596,
+      "utility": -0.5072463768115942,
+      "unit_cost_utility": -0.15217391304347827
+    },
+    "stable_soft": {
+      "n": 138,
+      "correct": 18,
+      "wrong": 19,
+      "wrong_id": 11,
+      "no_target_errors": 8,
+      "silent": 101,
+      "missed_targets": 53,
+      "precision": 0.4864864864864865,
+      "coverage": 0.26811594202898553,
+      "yield_correct": 0.13043478260869565,
+      "wrong_rate": 0.13768115942028986,
+      "utility": -0.14492753623188406,
+      "unit_cost_utility": -0.007246376811594203
+    },
+    "silent": {
+      "n": 138,
+      "correct": 0,
+      "wrong": 0,
+      "wrong_id": 0,
+      "no_target_errors": 0,
+      "silent": 138,
+      "missed_targets": 71,
+      "precision": null,
+      "coverage": 0.0,
+      "yield_correct": 0.0,
+      "wrong_rate": 0.0,
+      "utility": 0.0,
+      "unit_cost_utility": 0.0
+    }
+  },
+  "people": [
+    {
+      "plurality": {
+        "yield_correct": 0.041666666666666664,
+        "wrong_rate": 0.125,
+        "coverage": 0.16666666666666666,
+        "utility": -0.20833333333333331,
+        "unit_cost_utility": -0.08333333333333333
+      },
+      "balanced_hard": {
+        "yield_correct": 0.041666666666666664,
+        "wrong_rate": 0.125,
+        "coverage": 0.16666666666666666,
+        "utility": -0.20833333333333331,
+        "unit_cost_utility": -0.08333333333333333
+      },
+      "stable_hard": {
+        "yield_correct": 0.041666666666666664,
+        "wrong_rate": 0.08333333333333333,
+        "coverage": 0.125,
+        "utility": -0.125,
+        "unit_cost_utility": -0.041666666666666664
+      },
+      "balanced_soft": {
+        "yield_correct": 0.041666666666666664,
+        "wrong_rate": 0.16666666666666666,
+        "coverage": 0.20833333333333331,
+        "utility": -0.29166666666666663,
+        "unit_cost_utility": -0.125
+      },
+      "stable_soft": {
+        "yield_correct": 0.041666666666666664,
+        "wrong_rate": 0.08333333333333333,
+        "coverage": 0.125,
+        "utility": -0.125,
+        "unit_cost_utility": -0.041666666666666664
+      },
+      "silent": {
+        "yield_correct": 0.0,
+        "wrong_rate": 0.0,
+        "coverage": 0.0,
+        "utility": 0.0,
+        "unit_cost_utility": 0.0
+      }
+    },
+    {
+      "plurality": {
+        "yield_correct": 0.175,
+        "wrong_rate": 0.375,
+        "coverage": 0.55,
+        "utility": -0.575,
+        "unit_cost_utility": -0.2
+      },
+      "balanced_hard": {
+        "yield_correct": 0.175,
+        "wrong_rate": 0.325,
+        "coverage": 0.5,
+        "utility": -0.475,
+        "unit_cost_utility": -0.15000000000000002
+      },
+      "stable_hard": {
+        "yield_correct": 0.08333333333333333,
+        "wrong_rate": 0.19166666666666668,
+        "coverage": 0.275,
+        "utility": -0.30000000000000004,
+        "unit_cost_utility": -0.10833333333333334
+      },
+      "balanced_soft": {
+        "yield_correct": 0.125,
+        "wrong_rate": 0.525,
+        "coverage": 0.65,
+        "utility": -0.925,
+        "unit_cost_utility": -0.4
+      },
+      "stable_soft": {
+        "yield_correct": 0.08333333333333333,
+        "wrong_rate": 0.14166666666666666,
+        "coverage": 0.225,
+        "utility": -0.2,
+        "unit_cost_utility": -0.05833333333333334
+      },
+      "silent": {
+        "yield_correct": 0.0,
+        "wrong_rate": 0.0,
+        "coverage": 0.0,
+        "utility": 0.0,
+        "unit_cost_utility": 0.0
+      }
+    },
+    {
+      "plurality": {
+        "yield_correct": 0.16666666666666666,
+        "wrong_rate": 0.20833333333333331,
+        "coverage": 0.375,
+        "utility": -0.25,
+        "unit_cost_utility": -0.041666666666666664
+      },
+      "balanced_hard": {
+        "yield_correct": 0.16666666666666666,
+        "wrong_rate": 0.20833333333333331,
+        "coverage": 0.375,
+        "utility": -0.25,
+        "unit_cost_utility": -0.041666666666666664
+      },
+      "stable_hard": {
+        "yield_correct": 0.08333333333333333,
+        "wrong_rate": 0.16666666666666666,
+        "coverage": 0.25,
+        "utility": -0.25,
+        "unit_cost_utility": -0.08333333333333333
+      },
+      "balanced_soft": {
+        "yield_correct": 0.20833333333333331,
+        "wrong_rate": 0.25,
+        "coverage": 0.4583333333333333,
+        "utility": -0.2916666666666667,
+        "unit_cost_utility": -0.041666666666666664
+      },
+      "stable_soft": {
+        "yield_correct": 0.20833333333333331,
+        "wrong_rate": 0.20833333333333331,
+        "coverage": 0.4166666666666667,
+        "utility": -0.20833333333333331,
+        "unit_cost_utility": 6.938893903907228e-18
+      },
+      "silent": {
+        "yield_correct": 0.0,
+        "wrong_rate": 0.0,
+        "coverage": 0.0,
+        "utility": 0.0,
+        "unit_cost_utility": 0.0
+      }
+    },
+    {
+      "plurality": {
+        "yield_correct": 0.25,
+        "wrong_rate": 0.3333333333333333,
+        "coverage": 0.5833333333333334,
+        "utility": -0.41666666666666663,
+        "unit_cost_utility": -0.08333333333333333
+      },
+      "balanced_hard": {
+        "yield_correct": 0.25,
+        "wrong_rate": 0.3333333333333333,
+        "coverage": 0.5833333333333333,
+        "utility": -0.4166666666666667,
+        "unit_cost_utility": -0.08333333333333333
+      },
+      "stable_hard": {
+        "yield_correct": 0.16666666666666666,
+        "wrong_rate": 0.125,
+        "coverage": 0.29166666666666663,
+        "utility": -0.08333333333333333,
+        "unit_cost_utility": 0.041666666666666664
+      },
+      "balanced_soft": {
+        "yield_correct": 0.3333333333333333,
+        "wrong_rate": 0.41666666666666663,
+        "coverage": 0.75,
+        "utility": -0.5,
+        "unit_cost_utility": -0.08333333333333333
+      },
+      "stable_soft": {
+        "yield_correct": 0.20833333333333331,
+        "wrong_rate": 0.125,
+        "coverage": 0.3333333333333333,
+        "utility": -0.041666666666666664,
+        "unit_cost_utility": 0.08333333333333333
+      },
+      "silent": {
+        "yield_correct": 0.0,
+        "wrong_rate": 0.0,
+        "coverage": 0.0,
+        "utility": 0.0,
+        "unit_cost_utility": 0.0
+      }
+    },
+    {
+      "plurality": {
+        "yield_correct": 0.3333333333333333,
+        "wrong_rate": 0.375,
+        "coverage": 0.7083333333333333,
+        "utility": -0.41666666666666663,
+        "unit_cost_utility": -0.041666666666666664
+      },
+      "balanced_hard": {
+        "yield_correct": 0.29166666666666663,
+        "wrong_rate": 0.4583333333333333,
+        "coverage": 0.75,
+        "utility": -0.625,
+        "unit_cost_utility": -0.16666666666666666
+      },
+      "stable_hard": {
+        "yield_correct": 0.16666666666666666,
+        "wrong_rate": 0.125,
+        "coverage": 0.29166666666666663,
+        "utility": -0.08333333333333333,
+        "unit_cost_utility": 0.041666666666666664
+      },
+      "balanced_soft": {
+        "yield_correct": 0.41666666666666663,
+        "wrong_rate": 0.5,
+        "coverage": 0.9166666666666667,
+        "utility": -0.5833333333333334,
+        "unit_cost_utility": -0.08333333333333331
+      },
+      "stable_soft": {
+        "yield_correct": 0.20833333333333331,
+        "wrong_rate": 0.16666666666666666,
+        "coverage": 0.375,
+        "utility": -0.12499999999999999,
+        "unit_cost_utility": 0.04166666666666667
+      },
+      "silent": {
+        "yield_correct": 0.0,
+        "wrong_rate": 0.0,
+        "coverage": 0.0,
+        "utility": 0.0,
+        "unit_cost_utility": 0.0
+      }
+    },
+    {
+      "plurality": {
+        "yield_correct": 0.05,
+        "wrong_rate": 0.2,
+        "coverage": 0.25,
+        "utility": -0.35000000000000003,
+        "unit_cost_utility": -0.15000000000000002
+      },
+      "balanced_hard": {
+        "yield_correct": 0.05,
+        "wrong_rate": 0.2,
+        "coverage": 0.25,
+        "utility": -0.35000000000000003,
+        "unit_cost_utility": -0.15000000000000002
+      },
+      "stable_hard": {
+        "yield_correct": 0.0,
+        "wrong_rate": 0.05,
+        "coverage": 0.05,
+        "utility": -0.1,
+        "unit_cost_utility": -0.05
+      },
+      "balanced_soft": {
+        "yield_correct": 0.05,
+        "wrong_rate": 0.30000000000000004,
+        "coverage": 0.35,
+        "utility": -0.55,
+        "unit_cost_utility": -0.25
+      },
+      "stable_soft": {
+        "yield_correct": 0.0,
+        "wrong_rate": 0.1,
+        "coverage": 0.1,
+        "utility": -0.2,
+        "unit_cost_utility": -0.1
+      },
+      "silent": {
+        "yield_correct": 0.0,
+        "wrong_rate": 0.0,
+        "coverage": 0.0,
+        "utility": 0.0,
+        "unit_cost_utility": 0.0
+      }
+    }
+  ],
+  "cases": [
+    {
+      "plurality": {
+        "yield_correct": 0.13888888888888887,
+        "wrong_rate": 0.19999999999999998,
+        "coverage": 0.33888888888888885,
+        "utility": -0.2611111111111111,
+        "unit_cost_utility": -0.061111111111111116
+      },
+      "balanced_hard": {
+        "yield_correct": 0.1111111111111111,
+        "wrong_rate": 0.19999999999999998,
+        "coverage": 0.3111111111111111,
+        "utility": -0.2888888888888889,
+        "unit_cost_utility": -0.08888888888888889
+      },
+      "stable_hard": {
+        "yield_correct": 0.08333333333333333,
+        "wrong_rate": 0.08333333333333333,
+        "coverage": 0.16666666666666666,
+        "utility": -0.08333333333333333,
+        "unit_cost_utility": 0.0
+      },
+      "balanced_soft": {
+        "yield_correct": 0.1111111111111111,
+        "wrong_rate": 0.25555555555555554,
+        "coverage": 0.3666666666666667,
+        "utility": -0.39999999999999997,
+        "unit_cost_utility": -0.14444444444444446
+      },
+      "stable_soft": {
+        "yield_correct": 0.1111111111111111,
+        "wrong_rate": 0.14444444444444446,
+        "coverage": 0.25555555555555554,
+        "utility": -0.17777777777777778,
+        "unit_cost_utility": -0.03333333333333333
+      },
+      "silent": {
+        "yield_correct": 0.0,
+        "wrong_rate": 0.0,
+        "coverage": 0.0,
+        "utility": 0.0,
+        "unit_cost_utility": 0.0
+      }
+    },
+    {
+      "plurality": {
+        "yield_correct": 0.1722222222222222,
+        "wrong_rate": 0.3,
+        "coverage": 0.47222222222222227,
+        "utility": -0.42777777777777776,
+        "unit_cost_utility": -0.1277777777777778
+      },
+      "balanced_hard": {
+        "yield_correct": 0.1722222222222222,
+        "wrong_rate": 0.35555555555555557,
+        "coverage": 0.5277777777777778,
+        "utility": -0.5388888888888889,
+        "unit_cost_utility": -0.18333333333333335
+      },
+      "stable_hard": {
+        "yield_correct": 0.05555555555555555,
+        "wrong_rate": 0.2111111111111111,
+        "coverage": 0.26666666666666666,
+        "utility": -0.3666666666666667,
+        "unit_cost_utility": -0.15555555555555556
+      },
+      "balanced_soft": {
+        "yield_correct": 0.16666666666666666,
+        "wrong_rate": 0.4222222222222222,
+        "coverage": 0.5888888888888889,
+        "utility": -0.6777777777777777,
+        "unit_cost_utility": -0.2555555555555556
+      },
+      "stable_soft": {
+        "yield_correct": 0.08333333333333333,
+        "wrong_rate": 0.17777777777777778,
+        "coverage": 0.2611111111111111,
+        "utility": -0.2722222222222222,
+        "unit_cost_utility": -0.09444444444444444
+      },
+      "silent": {
+        "yield_correct": 0.0,
+        "wrong_rate": 0.0,
+        "coverage": 0.0,
+        "utility": 0.0,
+        "unit_cost_utility": 0.0
+      }
+    },
+    {
+      "plurality": {
+        "yield_correct": 0.19444444444444445,
+        "wrong_rate": 0.2833333333333333,
+        "coverage": 0.4777777777777778,
+        "utility": -0.37222222222222223,
+        "unit_cost_utility": -0.08888888888888889
+      },
+      "balanced_hard": {
+        "yield_correct": 0.2222222222222222,
+        "wrong_rate": 0.3111111111111111,
+        "coverage": 0.5333333333333333,
+        "utility": -0.4000000000000001,
+        "unit_cost_utility": -0.08888888888888889
+      },
+      "stable_hard": {
+        "yield_correct": 0.1111111111111111,
+        "wrong_rate": 0.08333333333333333,
+        "coverage": 0.19444444444444442,
+        "utility": -0.05555555555555555,
+        "unit_cost_utility": 0.027777777777777776
+      },
+      "balanced_soft": {
+        "yield_correct": 0.3055555555555555,
+        "wrong_rate": 0.2833333333333333,
+        "coverage": 0.5888888888888889,
+        "utility": -0.2611111111111111,
+        "unit_cost_utility": 0.022222222222222223
+      },
+      "stable_soft": {
+        "yield_correct": 0.16666666666666666,
+        "wrong_rate": 0.1111111111111111,
+        "coverage": 0.2777777777777778,
+        "utility": -0.05555555555555555,
+        "unit_cost_utility": 0.05555555555555556
+      },
+      "silent": {
+        "yield_correct": 0.0,
+        "wrong_rate": 0.0,
+        "coverage": 0.0,
+        "utility": 0.0,
+        "unit_cost_utility": 0.0
+      }
+    },
+    {
+      "plurality": {
+        "yield_correct": 0.1722222222222222,
+        "wrong_rate": 0.29444444444444445,
+        "coverage": 0.4666666666666666,
+        "utility": -0.4166666666666667,
+        "unit_cost_utility": -0.12222222222222223
+      },
+      "balanced_hard": {
+        "yield_correct": 0.14444444444444446,
+        "wrong_rate": 0.2333333333333333,
+        "coverage": 0.37777777777777777,
+        "utility": -0.32222222222222224,
+        "unit_cost_utility": -0.08888888888888889
+      },
+      "stable_hard": {
+        "yield_correct": 0.1111111111111111,
+        "wrong_rate": 0.11666666666666665,
+        "coverage": 0.22777777777777777,
+        "utility": -0.12222222222222223,
+        "unit_cost_utility": -0.005555555555555559
+      },
+      "balanced_soft": {
+        "yield_correct": 0.19999999999999998,
+        "wrong_rate": 0.4777777777777778,
+        "coverage": 0.6777777777777777,
+        "utility": -0.7555555555555555,
+        "unit_cost_utility": -0.2777777777777778
+      },
+      "stable_soft": {
+        "yield_correct": 0.13888888888888887,
+        "wrong_rate": 0.11666666666666665,
+        "coverage": 0.25555555555555554,
+        "utility": -0.09444444444444444,
+        "unit_cost_utility": 0.022222222222222223
+      },
+      "silent": {
+        "yield_correct": 0.0,
+        "wrong_rate": 0.0,
+        "coverage": 0.0,
+        "utility": 0.0,
+        "unit_cost_utility": 0.0
+      }
+    }
+  ],
+  "wins_person": 6,
+  "wins_case": 4,
+  "checks": {
+    "min_gain": true,
+    "people": true,
+    "cases": true,
+    "yield_retained": true,
+    "positive": false
+  },
+  "passed": false,
+  "rows": [
+    {
+      "case": 2,
+      "held": 1,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 1,
+      "gesture": 2,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        11,
+        0,
+        5,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 1,
+      "gesture": 3,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 1,
+      "gesture": 6,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 1,
+      "gesture": 8,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 1,
+      "gesture": 9,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 2,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 2,
+      "gesture": 2,
+      "clips": 100,
+      "high": true,
+      "target": 4,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 2,
+      "gesture": 3,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        1,
+        9,
+        2,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 2,
+      "gesture": 6,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        15,
+        4,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 5,
+        "balanced_hard": 5,
+        "stable_hard": 5,
+        "balanced_soft": 5,
+        "stable_soft": 5,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 2,
+      "gesture": 8,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        2,
+        47,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 2,
+      "gesture": 9,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        48,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 3,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        4,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 3,
+      "gesture": 2,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        31,
+        0,
+        2,
+        2,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 3,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 4,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        54,
+        13,
+        0,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 3,
+      "gesture": 6,
+      "clips": 100,
+      "high": true,
+      "target": 4,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        53,
+        46,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 4,
+        "balanced_hard": 4,
+        "stable_hard": -1,
+        "balanced_soft": 4,
+        "stable_soft": 4,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 3,
+      "gesture": 8,
+      "clips": 100,
+      "high": true,
+      "target": 4,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        44,
+        7,
+        0,
+        18,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 3,
+      "gesture": 9,
+      "clips": 100,
+      "high": true,
+      "target": 10,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        28,
+        1,
+        0,
+        30,
+        0
+      ],
+      "decision": {
+        "plurality": 4,
+        "balanced_hard": 4,
+        "stable_hard": -1,
+        "balanced_soft": 4,
+        "stable_soft": 4,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 4,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        10,
+        4,
+        0,
+        1,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 4,
+      "gesture": 2,
+      "clips": 100,
+      "high": true,
+      "target": 4,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        55,
+        3,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 4,
+        "balanced_hard": 4,
+        "stable_hard": 4,
+        "balanced_soft": 4,
+        "stable_soft": 4,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 4,
+      "gesture": 3,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        2,
+        4,
+        3,
+        14,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 4,
+      "gesture": 6,
+      "clips": 100,
+      "high": true,
+      "target": 5,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        95,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 4,
+        "balanced_hard": 4,
+        "stable_hard": 4,
+        "balanced_soft": 4,
+        "stable_soft": 4,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 4,
+      "gesture": 8,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        24,
+        20,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 4,
+      "gesture": 9,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        29,
+        1,
+        7,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 4,
+        "balanced_hard": 4,
+        "stable_hard": -1,
+        "balanced_soft": 4,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 5,
+      "gesture": 0,
+      "clips": 100,
+      "high": true,
+      "target": 1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        93,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 1,
+        "balanced_hard": 1,
+        "stable_hard": 1,
+        "balanced_soft": 1,
+        "stable_soft": 1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 5,
+      "gesture": 2,
+      "clips": 100,
+      "high": true,
+      "target": 4,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        51,
+        0,
+        3,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 4,
+        "balanced_hard": 4,
+        "stable_hard": 4,
+        "balanced_soft": 4,
+        "stable_soft": 4,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 5,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 4,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        45,
+        3,
+        14,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": 7,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 5,
+      "gesture": 6,
+      "clips": 100,
+      "high": true,
+      "target": 4,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        81,
+        19,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 4,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 5,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 5,
+      "gesture": 8,
+      "clips": 100,
+      "high": true,
+      "target": 4,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        54,
+        0,
+        5,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 10,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 5,
+      "gesture": 9,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        44,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 4,
+        "balanced_hard": 4,
+        "stable_hard": 4,
+        "balanced_soft": 4,
+        "stable_soft": 4,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 6,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 6,
+      "gesture": 2,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        36,
+        0,
+        0,
+        10,
+        0
+      ],
+      "decision": {
+        "plurality": 4,
+        "balanced_hard": 4,
+        "stable_hard": -1,
+        "balanced_soft": 4,
+        "stable_soft": 4,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 6,
+      "gesture": 6,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        6,
+        9,
+        0,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 6,
+      "gesture": 8,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        11,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 2,
+      "held": 6,
+      "gesture": 9,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 1,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        0,
+        1,
+        1,
+        30,
+        3,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 1,
+      "gesture": 1,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        1,
+        0,
+        0,
+        8,
+        2,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 1,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        9,
+        0,
+        1,
+        37,
+        8,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 1,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        1,
+        22,
+        12,
+        45,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 6,
+        "balanced_hard": 6,
+        "stable_hard": 6,
+        "balanced_soft": 6,
+        "stable_soft": 6,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 1,
+      "gesture": 8,
+      "clips": 100,
+      "high": true,
+      "target": 9,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        14,
+        1,
+        0,
+        18,
+        33,
+        0
+      ],
+      "decision": {
+        "plurality": 9,
+        "balanced_hard": 9,
+        "stable_hard": 9,
+        "balanced_soft": 9,
+        "stable_soft": 9,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 1,
+      "gesture": 10,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        2,
+        16,
+        1,
+        4,
+        2,
+        0
+      ],
+      "decision": {
+        "plurality": 2,
+        "balanced_hard": 2,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 2,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        3,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 2,
+      "gesture": 1,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        32,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 2,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 2,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        3,
+        10,
+        0,
+        64,
+        22,
+        0
+      ],
+      "decision": {
+        "plurality": 2,
+        "balanced_hard": 2,
+        "stable_hard": 2,
+        "balanced_soft": 2,
+        "stable_soft": 2,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 2,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 6,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        15,
+        1,
+        35,
+        33,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 6,
+        "balanced_hard": 6,
+        "stable_hard": -1,
+        "balanced_soft": 2,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 2,
+      "gesture": 8,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        33,
+        30,
+        1,
+        31,
+        4,
+        0
+      ],
+      "decision": {
+        "plurality": 9,
+        "balanced_hard": 9,
+        "stable_hard": 9,
+        "balanced_soft": 9,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 3,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 3,
+      "gesture": 1,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 3,
+      "gesture": 3,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        39,
+        7,
+        2,
+        0,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 3,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 6,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        14,
+        0,
+        63,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 3,
+      "gesture": 8,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        3,
+        1,
+        1,
+        1,
+        24,
+        0
+      ],
+      "decision": {
+        "plurality": 9,
+        "balanced_hard": 9,
+        "stable_hard": 9,
+        "balanced_soft": 9,
+        "stable_soft": 9,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 3,
+      "gesture": 10,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        0,
+        1,
+        1,
+        4,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 4,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        3,
+        0,
+        0,
+        18,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 4,
+      "gesture": 1,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        58,
+        0,
+        0,
+        9,
+        6,
+        0
+      ],
+      "decision": {
+        "plurality": 2,
+        "balanced_hard": 2,
+        "stable_hard": -1,
+        "balanced_soft": 2,
+        "stable_soft": 2,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 4,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        39,
+        16,
+        0,
+        5,
+        30,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 2,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 4,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 5,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        7,
+        57,
+        34,
+        0,
+        2,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": 2,
+        "stable_hard": -1,
+        "balanced_soft": 2,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 4,
+      "gesture": 8,
+      "clips": 100,
+      "high": true,
+      "target": 9,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        5,
+        2,
+        0,
+        7,
+        76,
+        0
+      ],
+      "decision": {
+        "plurality": 9,
+        "balanced_hard": 9,
+        "stable_hard": 9,
+        "balanced_soft": 9,
+        "stable_soft": 9,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 4,
+      "gesture": 10,
+      "clips": 100,
+      "high": true,
+      "target": 9,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        3,
+        15,
+        1,
+        20,
+        58,
+        0
+      ],
+      "decision": {
+        "plurality": 7,
+        "balanced_hard": 7,
+        "stable_hard": 7,
+        "balanced_soft": 7,
+        "stable_soft": 7,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 5,
+      "gesture": 0,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        51,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": 2,
+        "balanced_hard": 2,
+        "stable_hard": -1,
+        "balanced_soft": 2,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 5,
+      "gesture": 1,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        33,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 5,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        65,
+        13,
+        3,
+        14,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": 7,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 5,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 6,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        16,
+        0,
+        74,
+        6,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": 6,
+        "balanced_hard": 6,
+        "stable_hard": -1,
+        "balanced_soft": 6,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 5,
+      "gesture": 8,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        47,
+        0,
+        0,
+        0,
+        38,
+        0
+      ],
+      "decision": {
+        "plurality": 9,
+        "balanced_hard": 9,
+        "stable_hard": 9,
+        "balanced_soft": 9,
+        "stable_soft": 9,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 5,
+      "gesture": 10,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        7,
+        26,
+        12,
+        45,
+        2,
+        0
+      ],
+      "decision": {
+        "plurality": 9,
+        "balanced_hard": 9,
+        "stable_hard": -1,
+        "balanced_soft": 9,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 6,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 6,
+      "gesture": 1,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 6,
+      "gesture": 4,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": 2,
+        "stable_hard": -1,
+        "balanced_soft": 2,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 6,
+      "gesture": 8,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        1,
+        7,
+        7,
+        0
+      ],
+      "decision": {
+        "plurality": 9,
+        "balanced_hard": 9,
+        "stable_hard": 9,
+        "balanced_soft": 9,
+        "stable_soft": 9,
+        "silent": -1
+      }
+    },
+    {
+      "case": 3,
+      "held": 6,
+      "gesture": 10,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        6,
+        3,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 1,
+      "gesture": 2,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 1,
+      "gesture": 3,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 1,
+      "gesture": 4,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 1,
+      "gesture": 5,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 1,
+      "gesture": 6,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 1,
+      "gesture": 9,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 2,
+      "gesture": 2,
+      "clips": 100,
+      "high": true,
+      "target": 8,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        88,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 2,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        66,
+        0,
+        6,
+        0
+      ],
+      "decision": {
+        "plurality": 8,
+        "balanced_hard": 8,
+        "stable_hard": -1,
+        "balanced_soft": 8,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 2,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 8,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        36,
+        58,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 8,
+        "balanced_hard": 8,
+        "stable_hard": -1,
+        "balanced_soft": 8,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 2,
+      "gesture": 5,
+      "clips": 100,
+      "high": true,
+      "target": 10,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        3,
+        2,
+        95,
+        0
+      ],
+      "decision": {
+        "plurality": 10,
+        "balanced_hard": 10,
+        "stable_hard": 10,
+        "balanced_soft": 10,
+        "stable_soft": 10,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 2,
+      "gesture": 6,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        31,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": 10,
+        "balanced_hard": 10,
+        "stable_hard": -1,
+        "balanced_soft": 8,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 2,
+      "gesture": 9,
+      "clips": 100,
+      "high": true,
+      "target": 8,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        1,
+        63,
+        24,
+        0
+      ],
+      "decision": {
+        "plurality": 8,
+        "balanced_hard": 8,
+        "stable_hard": 8,
+        "balanced_soft": 8,
+        "stable_soft": 8,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 3,
+      "gesture": 2,
+      "clips": 100,
+      "high": true,
+      "target": 8,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        1,
+        0,
+        0,
+        52,
+        21,
+        0
+      ],
+      "decision": {
+        "plurality": 8,
+        "balanced_hard": 8,
+        "stable_hard": 8,
+        "balanced_soft": 8,
+        "stable_soft": 8,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 3,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 8,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        1,
+        0,
+        1,
+        50,
+        2,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 3,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 8,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        1,
+        0,
+        6,
+        83,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 8,
+        "balanced_hard": 8,
+        "stable_hard": 8,
+        "balanced_soft": 8,
+        "stable_soft": 8,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 3,
+      "gesture": 5,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        1,
+        0,
+        43,
+        3,
+        26,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": 7,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 3,
+      "gesture": 6,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        67,
+        22,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 8,
+        "balanced_hard": 8,
+        "stable_hard": 8,
+        "balanced_soft": 8,
+        "stable_soft": 8,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 3,
+      "gesture": 9,
+      "clips": 100,
+      "high": true,
+      "target": 8,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        82,
+        18,
+        0
+      ],
+      "decision": {
+        "plurality": 8,
+        "balanced_hard": 8,
+        "stable_hard": -1,
+        "balanced_soft": 8,
+        "stable_soft": 8,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 4,
+      "gesture": 2,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        4,
+        0,
+        1,
+        6,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 4,
+      "gesture": 3,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        6,
+        0,
+        11,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 4,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        6,
+        0,
+        54,
+        16,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": 8,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 4,
+      "gesture": 5,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        14,
+        1,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 7,
+        "balanced_hard": 7,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 4,
+      "gesture": 6,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        37,
+        34,
+        2,
+        0
+      ],
+      "decision": {
+        "plurality": 7,
+        "balanced_hard": 7,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 4,
+      "gesture": 9,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        5,
+        0,
+        1,
+        8,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 8,
+        "balanced_hard": 8,
+        "stable_hard": 8,
+        "balanced_soft": 8,
+        "stable_soft": 8,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 5,
+      "gesture": 2,
+      "clips": 100,
+      "high": true,
+      "target": 0,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        41,
+        0,
+        16,
+        3,
+        3,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 0,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 5,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        16,
+        0,
+        48,
+        1,
+        4,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": 7,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 5,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 10,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        8,
+        0,
+        33,
+        9,
+        47,
+        0
+      ],
+      "decision": {
+        "plurality": 7,
+        "balanced_hard": 7,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 5,
+      "gesture": 5,
+      "clips": 100,
+      "high": true,
+      "target": 10,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        15,
+        0,
+        8,
+        2,
+        33,
+        0
+      ],
+      "decision": {
+        "plurality": 7,
+        "balanced_hard": 7,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": 7,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 5,
+      "gesture": 6,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        3,
+        0,
+        41,
+        2,
+        22,
+        0
+      ],
+      "decision": {
+        "plurality": 10,
+        "balanced_hard": 10,
+        "stable_hard": 10,
+        "balanced_soft": 10,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 5,
+      "gesture": 9,
+      "clips": 100,
+      "high": true,
+      "target": 0,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        41,
+        0,
+        1,
+        38,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": 8,
+        "balanced_hard": 8,
+        "stable_hard": -1,
+        "balanced_soft": 8,
+        "stable_soft": 8,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 6,
+      "gesture": 2,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        40,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 6,
+      "gesture": 4,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        6,
+        2,
+        8,
+        1,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 7,
+        "balanced_hard": 7,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 6,
+      "gesture": 5,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        50,
+        10,
+        2,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 6,
+      "gesture": 6,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        5,
+        0,
+        4,
+        4,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 4,
+      "held": 6,
+      "gesture": 9,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "held_counts": [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 1,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 1,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 10,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        3,
+        14,
+        1,
+        2,
+        37
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 1,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        1,
+        66,
+        1,
+        16,
+        0
+      ],
+      "decision": {
+        "plurality": 2,
+        "balanced_hard": 2,
+        "stable_hard": 2,
+        "balanced_soft": 2,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 1,
+      "gesture": 5,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        0,
+        18,
+        0,
+        3,
+        27
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": 7,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 1,
+      "gesture": 6,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 1,
+      "gesture": 11,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 2,
+      "gesture": 0,
+      "clips": 100,
+      "high": true,
+      "target": 1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        57,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 2,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        1,
+        65,
+        1,
+        8,
+        4
+      ],
+      "decision": {
+        "plurality": 2,
+        "balanced_hard": 2,
+        "stable_hard": 2,
+        "balanced_soft": 2,
+        "stable_soft": 2,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 2,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        24,
+        43,
+        3,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 2,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 2,
+      "gesture": 5,
+      "clips": 100,
+      "high": true,
+      "target": 10,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        1,
+        9,
+        14,
+        2,
+        33
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 2,
+      "gesture": 6,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        1,
+        1,
+        5,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 10,
+        "balanced_hard": 10,
+        "stable_hard": -1,
+        "balanced_soft": 10,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 3,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        28,
+        3,
+        6,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 1,
+        "balanced_hard": 1,
+        "stable_hard": 1,
+        "balanced_soft": 1,
+        "stable_soft": 1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 3,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        77,
+        4,
+        7,
+        1,
+        7
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 3,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        79,
+        15,
+        2,
+        0,
+        1
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 3,
+      "gesture": 5,
+      "clips": 100,
+      "high": true,
+      "target": 10,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        0,
+        18,
+        1,
+        0,
+        49
+      ],
+      "decision": {
+        "plurality": 7,
+        "balanced_hard": 7,
+        "stable_hard": 7,
+        "balanced_soft": 7,
+        "stable_soft": 7,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 3,
+      "gesture": 6,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        6,
+        72,
+        0,
+        0,
+        17
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 3,
+      "gesture": 11,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 4,
+      "gesture": 0,
+      "clips": 100,
+      "high": true,
+      "target": 1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        89,
+        0,
+        11,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 1,
+        "balanced_hard": 1,
+        "stable_hard": 1,
+        "balanced_soft": 1,
+        "stable_soft": 1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 4,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        20,
+        47,
+        33,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 7,
+        "balanced_hard": 7,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 4,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        32,
+        31,
+        14,
+        23,
+        0
+      ],
+      "decision": {
+        "plurality": 7,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 4,
+      "gesture": 5,
+      "clips": 100,
+      "high": true,
+      "target": 8,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        0,
+        15,
+        83,
+        2,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 4,
+      "gesture": 6,
+      "clips": 100,
+      "high": true,
+      "target": 8,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        1,
+        24,
+        62,
+        8,
+        5
+      ],
+      "decision": {
+        "plurality": 2,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 4,
+      "gesture": 11,
+      "clips": 100,
+      "high": true,
+      "target": 1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 1,
+        "balanced_hard": 1,
+        "stable_hard": 1,
+        "balanced_soft": 1,
+        "stable_soft": 1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 5,
+      "gesture": 0,
+      "clips": 100,
+      "high": true,
+      "target": 1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        73,
+        17,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": 1,
+        "balanced_hard": 1,
+        "stable_hard": 1,
+        "balanced_soft": 1,
+        "stable_soft": 1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 5,
+      "gesture": 3,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        57,
+        28,
+        0,
+        0,
+        15
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": 7,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 5,
+      "gesture": 4,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        74,
+        18,
+        0,
+        1,
+        7
+      ],
+      "decision": {
+        "plurality": 2,
+        "balanced_hard": 2,
+        "stable_hard": 2,
+        "balanced_soft": 2,
+        "stable_soft": 2,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 5,
+      "gesture": 5,
+      "clips": 100,
+      "high": true,
+      "target": 10,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        21,
+        15,
+        0,
+        4,
+        59
+      ],
+      "decision": {
+        "plurality": 10,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 10,
+        "stable_soft": 10,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 5,
+      "gesture": 6,
+      "clips": 100,
+      "high": true,
+      "target": 2,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        76,
+        5,
+        0,
+        0,
+        18
+      ],
+      "decision": {
+        "plurality": 10,
+        "balanced_hard": 10,
+        "stable_hard": -1,
+        "balanced_soft": 2,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 5,
+      "gesture": 11,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        10,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 6,
+      "gesture": 0,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        11,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 6,
+      "gesture": 4,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        11,
+        13,
+        0,
+        2,
+        16
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 2,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 6,
+      "gesture": 5,
+      "clips": 100,
+      "high": true,
+      "target": 7,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        0,
+        45,
+        14,
+        0,
+        26
+      ],
+      "decision": {
+        "plurality": 7,
+        "balanced_hard": 7,
+        "stable_hard": -1,
+        "balanced_soft": 7,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 6,
+      "gesture": 6,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        0,
+        14,
+        4,
+        0,
+        12
+      ],
+      "decision": {
+        "plurality": 10,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": 10,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    },
+    {
+      "case": 5,
+      "held": 6,
+      "gesture": 11,
+      "clips": 100,
+      "high": false,
+      "target": -1,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "held_counts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "decision": {
+        "plurality": -1,
+        "balanced_hard": -1,
+        "stable_hard": -1,
+        "balanced_soft": -1,
+        "stable_soft": -1,
+        "silent": -1
+      }
+    }
+  ],
+  "missing": [
+    [
+      2,
+      6,
+      3
+    ],
+    [
+      3,
+      2,
+      10
+    ],
+    [
+      3,
+      6,
+      3
+    ],
+    [
+      4,
+      6,
+      3
+    ],
+    [
+      5,
+      2,
+      11
+    ],
+    [
+      5,
+      6,
+      3
+    ]
+  ]
+}
