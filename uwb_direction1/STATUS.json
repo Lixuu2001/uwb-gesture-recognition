@@ -3,7 +3,7 @@
   "timezone_client": "Asia/Shanghai",
   "repository": "Lixuu2001/uwb-gesture-recognition",
   "branch": "codex/uwb-direction1-cloud-20260930",
-  "state": "registration_transport_24_cells_scored",
+  "state": "collision_forecast_scored_closed",
   "original_source_remote_commit": "c735e9454ba3d5168d931eb0158f2bb0fcf12808",
   "original_source_manifest_file_count": 789,
   "original_source_accessible_on_github": true,
@@ -32,7 +32,7 @@
   "cloud_continuation_automation_enabled": true,
   "cloud_continuation_frequency": "hourly",
   "direct_dot_handoff": false,
-  "latest_report": "results/cloud_20261128_registration_transport/RUN_REPORT.md",
+  "latest_report": "results/cloud_20261128_collision_forecast/RUN_REPORT.md",
   "latest_test_joint_kernel": [
     0.9380795454545455,
     0.9377121212121213
@@ -135,7 +135,7 @@
   "moment_guided_private_backup_sha256": "e6e05f1c00051533cfc87d52d721adfb9d96201affdc9b5a4de32556c083814d",
   "five_shot_route_20261128": {"preregistration": "357da1c", "utility_delta_pp": 3.071296296296294, "strict_wins": 4, "gate_passed": true},
   "registration_transport_20261128": {"utility_delta_pp": -3.62256944444444, "people_wins": 2, "vocab_wins": 1, "passed": false},
-  "next_candidate": "Registration transport closed. The source-only collision counter is implemented; its first three proposals all scored 0/5. For enrollment feedback, preregister a continuous source-only collision predictor against counts with explicit missed-conflict and unnecessary-refusal costs, and sequester per-gesture outcome joins before scoring. Account for prior exposure to these development people and vocabularies.",
+  "next_candidate": "Close the person-shift predictor and retain the five-example count as the advisory baseline. The next distinct test is whether feedback can name the specific conflicting old gesture. Check the existing dominant-class warning, then preregister a matched test of top-conflict naming, coverage and wrong-name cost. Permit explicit abstention and count all eligible proposals; avoid score-threshold tuning on these cases.",
   "last_completed_update_utc": "2026-11-09T03:01:22.887556+00:00",
   "latest_environment_preflight": {
     "observed_at_utc": "2026-11-02T11:06:42.648917+00:00",
