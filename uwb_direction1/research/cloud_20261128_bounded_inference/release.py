@@ -1,5 +1,7 @@
 """One release of the raw timing campaign and independent archive reconstruction."""
 import hashlib
+import sys
+import torch
 import tarfile
 import numpy as np
 from benchmark import ARMS,ARCHIVE,HERE,ROOT,TRAINED,previous,read,sha,write
@@ -17,7 +19,10 @@ def archive_check(case,h):
         np.testing.assert_array_equal(p['test'],r['test'])
         np.testing.assert_array_equal(p['known'],r['classes'])
         native=p['scores'][:,0]
-        ed,re=d['ed'][-n:],d['re'][-n:]
+        # Registration archives store all class distances, not their weighted mean.
+        distances=torch.from_numpy(d['d'][-n:])
+        ed=(torch.softmax(-distances/.7,dim=1)*distances).sum(1).numpy()
+        re=d['re'][-n:]
         side=-(.2*ed+.8*re)
         assert np.isfinite(native).all() and np.isfinite(side).all() and (native<=0).all()
         assert (ed>=0).all() and (re>=0).all() and (d['scale']>0).all()
@@ -90,9 +95,17 @@ def main():
                 bounds=all(r['finite'] and not r['upper_violations'] for r in rows),
                 replay=all(r['replay_equal'] for r in rows),cost=saving>=.05,wins=wins>=4,skip=skip>=.1)
     write(ROOT/'SUMMARY.json',dict(rows=rows,mean_saving=saving,wins=wins,mean_skip=skip,checks=checks,passed=all(checks.values())))
+    replicate()
+
+
+def replicate():
+    assert (ROOT/'release_once.lock').exists() and (ROOT/'SUMMARY.json').is_file()
+    assert not (ROOT/'REPLICATION.json').exists()
+    torch.set_num_threads(1)
     audit=[archive_check(c,h) for c in range(2,6) for h in range(1,7)]
     write(ROOT/'REPLICATION.json',dict(rows=audit,all_ok=all(r['max_archive_margin_difference']<1e-7 and
         not (r['full_decision_mismatches'] or r['upper_violations'] or r['bound_missed_accepts']) for r in audit)))
 
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+    (replicate if sys.argv[1:]==['replicate'] else main)()
