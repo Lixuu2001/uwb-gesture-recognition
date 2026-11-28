@@ -41,7 +41,12 @@ def main():
             if not p.name.startswith('inspector'): continue
             idx=np.flatnonzero(np.isin(ids,tr))
             iv=np.flatnonzero(np.isin(ids,ca))
-            assert set(y[idx])==set(KNOWN) and set(y[iv])==set(KNOWN)
+            expected_val=np.flatnonzero((users==h%6+1)&np.isin(y,KNOWN))
+            expected_train=np.sort(np.concatenate([np.flatnonzero((users==u)&(y==k))[:8]
+                         for u in range(1,7) if u not in (h,h%6+1) for k in KNOWN]))
+            np.testing.assert_array_equal(iv,expected_val)
+            np.testing.assert_array_equal(idx,expected_train)
+            assert set(y[idx])==set(KNOWN)
             gate=DistanceGate(bank[idx]).calibrate(f['cal_host'],bank[iv])
             gate.save(ROOT/f'inspector_gate_h{h}.npz')
             state=torch.load(ROOT/f'inspector_h{h}.pt',map_location='cpu',weights_only=True)

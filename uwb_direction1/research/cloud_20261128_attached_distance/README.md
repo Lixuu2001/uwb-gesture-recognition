@@ -11,10 +11,10 @@ gate.calibrate(original_validation_confidence, descriptors(known_validation_raw)
 gate.save("distance_gate.npz")
 
 # Existing classification pipeline supplies the original IDs and confidences.
-labels = gate.predict(original_test_ids, original_test_confidence, test_raw)
+labels = gate.predict(host_predicted_class, original_test_confidence, test_raw)
 ```
 
-For large training banks, compute descriptors in mini-batches and concatenate before constructing the gate. No gesture labels or other test clips are needed for an individual prediction. The `original_test_ids` in the example are host-predicted gesture IDs. To use the original MV-OSR Inspector, make the original project and this directory importable and provide the trained model, native inspector bank and known gesture IDs in classifier-column order. The adapter obtains both host outputs directly from the native implementation.
+For large training banks, compute descriptors in mini-batches and concatenate before constructing the gate. No gesture labels or other test clips are needed for an individual prediction. To use the original MV-OSR Inspector, make the original project and this directory importable and provide the trained model, native inspector bank and known gesture IDs in classifier-column order. The adapter obtains both host outputs directly from the native implementation.
 
 ```python
 from inspector_gate import InspectorWithDistance
