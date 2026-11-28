@@ -1,0 +1,3888 @@
+{
+  "rows": [
+    {
+      "case": 2,
+      "person": 1,
+      "queue": 404,
+      "budget": 40,
+      "errors": 94,
+      "total": 1200,
+      "available": {
+        "found": 94,
+        "wrong_known": 68,
+        "wrong_unknown": 26,
+        "wrong_idle": 0,
+        "precision": 0.23267326732673269,
+        "fraction_all": 1.0,
+        "modes": 11,
+        "unknown_types": 4
+      },
+      "rank": {
+        "random_draw": {
+          "found": 8,
+          "wrong_known": 3,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.2,
+          "fraction_all": 0.0851063829787234,
+          "modes": 6,
+          "unknown_types": 3
+        },
+        "margin": {
+          "found": 18,
+          "wrong_known": 8,
+          "wrong_unknown": 10,
+          "wrong_idle": 0,
+          "precision": 0.45,
+          "fraction_all": 0.19148936170212766,
+          "modes": 10,
+          "unknown_types": 3
+        },
+        "softmax": {
+          "found": 18,
+          "wrong_known": 13,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.45,
+          "fraction_all": 0.19148936170212766,
+          "modes": 6,
+          "unknown_types": 1
+        },
+        "centroid": {
+          "found": 40,
+          "wrong_known": 38,
+          "wrong_unknown": 2,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.425531914893617,
+          "modes": 2,
+          "unknown_types": 1
+        },
+        "deepgini": {
+          "found": 20,
+          "wrong_known": 14,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.5,
+          "fraction_all": 0.2127659574468085,
+          "modes": 6,
+          "unknown_types": 1
+        },
+        "two": {
+          "found": 29,
+          "wrong_known": 16,
+          "wrong_unknown": 13,
+          "wrong_idle": 0,
+          "precision": 0.725,
+          "fraction_all": 0.30851063829787234,
+          "modes": 10,
+          "unknown_types": 3
+        },
+        "three": {
+          "found": 35,
+          "wrong_known": 26,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 0.875,
+          "fraction_all": 0.3723404255319149,
+          "modes": 9,
+          "unknown_types": 3
+        },
+        "random_expected": {
+          "precision": 0.23267326732673269,
+          "found": 9.306930693069306
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 5,
+          "wrong_known": 1,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 0.4166666666666667,
+          "fraction_all": 0.05319148936170213,
+          "modes": 4,
+          "unknown_types": 2
+        },
+        "risk": {
+          "found": 10,
+          "wrong_known": 6,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.10638297872340426,
+          "modes": 5,
+          "unknown_types": 1
+        },
+        "round_robin": {
+          "found": 7,
+          "wrong_known": 5,
+          "wrong_unknown": 2,
+          "wrong_idle": 0,
+          "precision": 0.5833333333333334,
+          "fraction_all": 0.07446808510638298,
+          "modes": 5,
+          "unknown_types": 1
+        },
+        "probability": {
+          "found": 1,
+          "wrong_known": 1,
+          "wrong_unknown": 0,
+          "wrong_idle": 0,
+          "precision": 0.08333333333333333,
+          "fraction_all": 0.010638297872340425,
+          "modes": 1,
+          "unknown_types": 0
+        },
+        "echo": {
+          "found": 4,
+          "wrong_known": 2,
+          "wrong_unknown": 2,
+          "wrong_idle": 0,
+          "precision": 0.3333333333333333,
+          "fraction_all": 0.0425531914893617,
+          "modes": 2,
+          "unknown_types": 1
+        }
+      }
+    },
+    {
+      "case": 2,
+      "person": 2,
+      "queue": 607,
+      "budget": 60,
+      "errors": 249,
+      "total": 1000,
+      "available": {
+        "found": 249,
+        "wrong_known": 39,
+        "wrong_unknown": 210,
+        "wrong_idle": 0,
+        "precision": 0.4102141680395387,
+        "fraction_all": 1.0,
+        "modes": 14,
+        "unknown_types": 6
+      },
+      "rank": {
+        "random_draw": {
+          "found": 29,
+          "wrong_known": 7,
+          "wrong_unknown": 22,
+          "wrong_idle": 0,
+          "precision": 0.48333333333333334,
+          "fraction_all": 0.11646586345381527,
+          "modes": 9,
+          "unknown_types": 5
+        },
+        "margin": {
+          "found": 59,
+          "wrong_known": 0,
+          "wrong_unknown": 59,
+          "wrong_idle": 0,
+          "precision": 0.9833333333333333,
+          "fraction_all": 0.23694779116465864,
+          "modes": 9,
+          "unknown_types": 6
+        },
+        "softmax": {
+          "found": 35,
+          "wrong_known": 20,
+          "wrong_unknown": 15,
+          "wrong_idle": 0,
+          "precision": 0.5833333333333334,
+          "fraction_all": 0.14056224899598393,
+          "modes": 11,
+          "unknown_types": 6
+        },
+        "centroid": {
+          "found": 60,
+          "wrong_known": 36,
+          "wrong_unknown": 24,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.24096385542168675,
+          "modes": 7,
+          "unknown_types": 4
+        },
+        "deepgini": {
+          "found": 34,
+          "wrong_known": 22,
+          "wrong_unknown": 12,
+          "wrong_idle": 0,
+          "precision": 0.5666666666666667,
+          "fraction_all": 0.13654618473895583,
+          "modes": 10,
+          "unknown_types": 6
+        },
+        "two": {
+          "found": 57,
+          "wrong_known": 4,
+          "wrong_unknown": 53,
+          "wrong_idle": 0,
+          "precision": 0.95,
+          "fraction_all": 0.2289156626506024,
+          "modes": 14,
+          "unknown_types": 6
+        },
+        "three": {
+          "found": 60,
+          "wrong_known": 13,
+          "wrong_unknown": 47,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.24096385542168675,
+          "modes": 11,
+          "unknown_types": 5
+        },
+        "random_expected": {
+          "precision": 0.4102141680395387,
+          "found": 24.612850082372322
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 5,
+          "wrong_known": 2,
+          "wrong_unknown": 3,
+          "wrong_idle": 0,
+          "precision": 0.4166666666666667,
+          "fraction_all": 0.020080321285140562,
+          "modes": 5,
+          "unknown_types": 3
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 0,
+          "wrong_unknown": 12,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.04819277108433735,
+          "modes": 8,
+          "unknown_types": 5
+        },
+        "round_robin": {
+          "found": 11,
+          "wrong_known": 0,
+          "wrong_unknown": 11,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.04417670682730924,
+          "modes": 8,
+          "unknown_types": 5
+        },
+        "probability": {
+          "found": 7,
+          "wrong_known": 3,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 0.5833333333333334,
+          "fraction_all": 0.028112449799196786,
+          "modes": 5,
+          "unknown_types": 4
+        },
+        "echo": {
+          "found": 7,
+          "wrong_known": 1,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.5833333333333334,
+          "fraction_all": 0.028112449799196786,
+          "modes": 6,
+          "unknown_types": 5
+        }
+      }
+    },
+    {
+      "case": 2,
+      "person": 3,
+      "queue": 836,
+      "budget": 83,
+      "errors": 464,
+      "total": 1200,
+      "available": {
+        "found": 464,
+        "wrong_known": 122,
+        "wrong_unknown": 342,
+        "wrong_idle": 0,
+        "precision": 0.5550239234449761,
+        "fraction_all": 1.0,
+        "modes": 26,
+        "unknown_types": 6
+      },
+      "rank": {
+        "random_draw": {
+          "found": 45,
+          "wrong_known": 10,
+          "wrong_unknown": 35,
+          "wrong_idle": 0,
+          "precision": 0.5421686746987951,
+          "fraction_all": 0.09698275862068965,
+          "modes": 15,
+          "unknown_types": 6
+        },
+        "margin": {
+          "found": 81,
+          "wrong_known": 4,
+          "wrong_unknown": 77,
+          "wrong_idle": 0,
+          "precision": 0.9759036144578314,
+          "fraction_all": 0.17456896551724138,
+          "modes": 16,
+          "unknown_types": 6
+        },
+        "softmax": {
+          "found": 66,
+          "wrong_known": 23,
+          "wrong_unknown": 43,
+          "wrong_idle": 0,
+          "precision": 0.7951807228915663,
+          "fraction_all": 0.14224137931034483,
+          "modes": 18,
+          "unknown_types": 6
+        },
+        "centroid": {
+          "found": 83,
+          "wrong_known": 70,
+          "wrong_unknown": 13,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.1788793103448276,
+          "modes": 14,
+          "unknown_types": 5
+        },
+        "deepgini": {
+          "found": 70,
+          "wrong_known": 27,
+          "wrong_unknown": 43,
+          "wrong_idle": 0,
+          "precision": 0.8433734939759037,
+          "fraction_all": 0.15086206896551724,
+          "modes": 17,
+          "unknown_types": 5
+        },
+        "two": {
+          "found": 82,
+          "wrong_known": 10,
+          "wrong_unknown": 72,
+          "wrong_idle": 0,
+          "precision": 0.9879518072289156,
+          "fraction_all": 0.17672413793103448,
+          "modes": 20,
+          "unknown_types": 6
+        },
+        "three": {
+          "found": 83,
+          "wrong_known": 21,
+          "wrong_unknown": 62,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.1788793103448276,
+          "modes": 20,
+          "unknown_types": 6
+        },
+        "random_expected": {
+          "precision": 0.5550239234449761,
+          "found": 46.066985645933016
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 7,
+          "wrong_known": 2,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.5833333333333334,
+          "fraction_all": 0.015086206896551725,
+          "modes": 6,
+          "unknown_types": 4
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 2,
+          "wrong_unknown": 10,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.02586206896551724,
+          "modes": 9,
+          "unknown_types": 4
+        },
+        "round_robin": {
+          "found": 11,
+          "wrong_known": 3,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.023706896551724137,
+          "modes": 10,
+          "unknown_types": 5
+        },
+        "probability": {
+          "found": 10,
+          "wrong_known": 2,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.021551724137931036,
+          "modes": 5,
+          "unknown_types": 3
+        },
+        "echo": {
+          "found": 10,
+          "wrong_known": 2,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.021551724137931036,
+          "modes": 8,
+          "unknown_types": 3
+        }
+      }
+    },
+    {
+      "case": 2,
+      "person": 4,
+      "queue": 751,
+      "budget": 75,
+      "errors": 372,
+      "total": 1200,
+      "available": {
+        "found": 372,
+        "wrong_known": 100,
+        "wrong_unknown": 272,
+        "wrong_idle": 0,
+        "precision": 0.49533954727030627,
+        "fraction_all": 1.0,
+        "modes": 21,
+        "unknown_types": 6
+      },
+      "rank": {
+        "random_draw": {
+          "found": 39,
+          "wrong_known": 11,
+          "wrong_unknown": 28,
+          "wrong_idle": 0,
+          "precision": 0.52,
+          "fraction_all": 0.10483870967741936,
+          "modes": 12,
+          "unknown_types": 6
+        },
+        "margin": {
+          "found": 69,
+          "wrong_known": 11,
+          "wrong_unknown": 58,
+          "wrong_idle": 0,
+          "precision": 0.92,
+          "fraction_all": 0.18548387096774194,
+          "modes": 13,
+          "unknown_types": 6
+        },
+        "softmax": {
+          "found": 52,
+          "wrong_known": 31,
+          "wrong_unknown": 21,
+          "wrong_idle": 0,
+          "precision": 0.6933333333333334,
+          "fraction_all": 0.13978494623655913,
+          "modes": 15,
+          "unknown_types": 5
+        },
+        "centroid": {
+          "found": 75,
+          "wrong_known": 30,
+          "wrong_unknown": 45,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.20161290322580644,
+          "modes": 13,
+          "unknown_types": 6
+        },
+        "deepgini": {
+          "found": 54,
+          "wrong_known": 33,
+          "wrong_unknown": 21,
+          "wrong_idle": 0,
+          "precision": 0.72,
+          "fraction_all": 0.14516129032258066,
+          "modes": 13,
+          "unknown_types": 5
+        },
+        "two": {
+          "found": 67,
+          "wrong_known": 20,
+          "wrong_unknown": 47,
+          "wrong_idle": 0,
+          "precision": 0.8933333333333333,
+          "fraction_all": 0.18010752688172044,
+          "modes": 15,
+          "unknown_types": 6
+        },
+        "three": {
+          "found": 70,
+          "wrong_known": 31,
+          "wrong_unknown": 39,
+          "wrong_idle": 0,
+          "precision": 0.9333333333333333,
+          "fraction_all": 0.1881720430107527,
+          "modes": 17,
+          "unknown_types": 6
+        },
+        "random_expected": {
+          "precision": 0.49533954727030627,
+          "found": 37.15046604527297
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 4,
+          "wrong_known": 1,
+          "wrong_unknown": 3,
+          "wrong_idle": 0,
+          "precision": 0.3333333333333333,
+          "fraction_all": 0.010752688172043012,
+          "modes": 4,
+          "unknown_types": 3
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 6,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.03225806451612903,
+          "modes": 8,
+          "unknown_types": 3
+        },
+        "round_robin": {
+          "found": 10,
+          "wrong_known": 3,
+          "wrong_unknown": 7,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.026881720430107527,
+          "modes": 8,
+          "unknown_types": 3
+        },
+        "probability": {
+          "found": 10,
+          "wrong_known": 4,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.026881720430107527,
+          "modes": 9,
+          "unknown_types": 4
+        },
+        "echo": {
+          "found": 9,
+          "wrong_known": 4,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.024193548387096774,
+          "modes": 8,
+          "unknown_types": 4
+        }
+      }
+    },
+    {
+      "case": 2,
+      "person": 5,
+      "queue": 868,
+      "budget": 86,
+      "errors": 544,
+      "total": 1200,
+      "available": {
+        "found": 544,
+        "wrong_known": 132,
+        "wrong_unknown": 412,
+        "wrong_idle": 0,
+        "precision": 0.6267281105990783,
+        "fraction_all": 1.0,
+        "modes": 18,
+        "unknown_types": 6
+      },
+      "rank": {
+        "random_draw": {
+          "found": 56,
+          "wrong_known": 15,
+          "wrong_unknown": 41,
+          "wrong_idle": 0,
+          "precision": 0.6511627906976745,
+          "fraction_all": 0.10294117647058823,
+          "modes": 14,
+          "unknown_types": 6
+        },
+        "margin": {
+          "found": 85,
+          "wrong_known": 10,
+          "wrong_unknown": 75,
+          "wrong_idle": 0,
+          "precision": 0.9883720930232558,
+          "fraction_all": 0.15625,
+          "modes": 13,
+          "unknown_types": 5
+        },
+        "softmax": {
+          "found": 64,
+          "wrong_known": 29,
+          "wrong_unknown": 35,
+          "wrong_idle": 0,
+          "precision": 0.7441860465116279,
+          "fraction_all": 0.11764705882352941,
+          "modes": 13,
+          "unknown_types": 4
+        },
+        "centroid": {
+          "found": 86,
+          "wrong_known": 86,
+          "wrong_unknown": 0,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.15808823529411764,
+          "modes": 6,
+          "unknown_types": 0
+        },
+        "deepgini": {
+          "found": 65,
+          "wrong_known": 28,
+          "wrong_unknown": 37,
+          "wrong_idle": 0,
+          "precision": 0.7558139534883721,
+          "fraction_all": 0.11948529411764706,
+          "modes": 15,
+          "unknown_types": 5
+        },
+        "two": {
+          "found": 86,
+          "wrong_known": 15,
+          "wrong_unknown": 71,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.15808823529411764,
+          "modes": 14,
+          "unknown_types": 5
+        },
+        "three": {
+          "found": 86,
+          "wrong_known": 36,
+          "wrong_unknown": 50,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.15808823529411764,
+          "modes": 14,
+          "unknown_types": 4
+        },
+        "random_expected": {
+          "precision": 0.6267281105990783,
+          "found": 53.89861751152074
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 8,
+          "wrong_known": 4,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 0.6666666666666666,
+          "fraction_all": 0.014705882352941176,
+          "modes": 6,
+          "unknown_types": 3
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 0,
+          "wrong_unknown": 12,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.022058823529411766,
+          "modes": 6,
+          "unknown_types": 4
+        },
+        "round_robin": {
+          "found": 9,
+          "wrong_known": 0,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.016544117647058824,
+          "modes": 5,
+          "unknown_types": 4
+        },
+        "probability": {
+          "found": 9,
+          "wrong_known": 2,
+          "wrong_unknown": 7,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.016544117647058824,
+          "modes": 7,
+          "unknown_types": 5
+        },
+        "echo": {
+          "found": 10,
+          "wrong_known": 3,
+          "wrong_unknown": 7,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.01838235294117647,
+          "modes": 9,
+          "unknown_types": 5
+        }
+      }
+    },
+    {
+      "case": 2,
+      "person": 6,
+      "queue": 505,
+      "budget": 50,
+      "errors": 170,
+      "total": 1100,
+      "available": {
+        "found": 170,
+        "wrong_known": 96,
+        "wrong_unknown": 74,
+        "wrong_idle": 0,
+        "precision": 0.33663366336633666,
+        "fraction_all": 1.0,
+        "modes": 16,
+        "unknown_types": 4
+      },
+      "rank": {
+        "random_draw": {
+          "found": 17,
+          "wrong_known": 10,
+          "wrong_unknown": 7,
+          "wrong_idle": 0,
+          "precision": 0.34,
+          "fraction_all": 0.1,
+          "modes": 9,
+          "unknown_types": 2
+        },
+        "margin": {
+          "found": 30,
+          "wrong_known": 12,
+          "wrong_unknown": 18,
+          "wrong_idle": 0,
+          "precision": 0.6,
+          "fraction_all": 0.17647058823529413,
+          "modes": 13,
+          "unknown_types": 3
+        },
+        "softmax": {
+          "found": 31,
+          "wrong_known": 14,
+          "wrong_unknown": 17,
+          "wrong_idle": 0,
+          "precision": 0.62,
+          "fraction_all": 0.18235294117647058,
+          "modes": 9,
+          "unknown_types": 2
+        },
+        "centroid": {
+          "found": 50,
+          "wrong_known": 48,
+          "wrong_unknown": 2,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.29411764705882354,
+          "modes": 5,
+          "unknown_types": 1
+        },
+        "deepgini": {
+          "found": 35,
+          "wrong_known": 16,
+          "wrong_unknown": 19,
+          "wrong_idle": 0,
+          "precision": 0.7,
+          "fraction_all": 0.20588235294117646,
+          "modes": 11,
+          "unknown_types": 2
+        },
+        "two": {
+          "found": 37,
+          "wrong_known": 16,
+          "wrong_unknown": 21,
+          "wrong_idle": 0,
+          "precision": 0.74,
+          "fraction_all": 0.21764705882352942,
+          "modes": 13,
+          "unknown_types": 3
+        },
+        "three": {
+          "found": 39,
+          "wrong_known": 20,
+          "wrong_unknown": 19,
+          "wrong_idle": 0,
+          "precision": 0.78,
+          "fraction_all": 0.22941176470588234,
+          "modes": 13,
+          "unknown_types": 3
+        },
+        "random_expected": {
+          "precision": 0.33663366336633666,
+          "found": 16.831683168316832
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 5,
+          "wrong_known": 3,
+          "wrong_unknown": 2,
+          "wrong_idle": 0,
+          "precision": 0.4166666666666667,
+          "fraction_all": 0.029411764705882353,
+          "modes": 5,
+          "unknown_types": 2
+        },
+        "risk": {
+          "found": 10,
+          "wrong_known": 4,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.058823529411764705,
+          "modes": 7,
+          "unknown_types": 2
+        },
+        "round_robin": {
+          "found": 10,
+          "wrong_known": 5,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.058823529411764705,
+          "modes": 7,
+          "unknown_types": 2
+        },
+        "probability": {
+          "found": 4,
+          "wrong_known": 1,
+          "wrong_unknown": 3,
+          "wrong_idle": 0,
+          "precision": 0.3333333333333333,
+          "fraction_all": 0.023529411764705882,
+          "modes": 2,
+          "unknown_types": 1
+        },
+        "echo": {
+          "found": 8,
+          "wrong_known": 3,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.6666666666666666,
+          "fraction_all": 0.047058823529411764,
+          "modes": 8,
+          "unknown_types": 3
+        }
+      }
+    },
+    {
+      "case": 3,
+      "person": 1,
+      "queue": 741,
+      "budget": 74,
+      "errors": 413,
+      "total": 1200,
+      "available": {
+        "found": 413,
+        "wrong_known": 141,
+        "wrong_unknown": 272,
+        "wrong_idle": 0,
+        "precision": 0.5573549257759784,
+        "fraction_all": 1.0,
+        "modes": 37,
+        "unknown_types": 6
+      },
+      "rank": {
+        "random_draw": {
+          "found": 40,
+          "wrong_known": 18,
+          "wrong_unknown": 22,
+          "wrong_idle": 0,
+          "precision": 0.5405405405405406,
+          "fraction_all": 0.09685230024213075,
+          "modes": 18,
+          "unknown_types": 6
+        },
+        "margin": {
+          "found": 71,
+          "wrong_known": 10,
+          "wrong_unknown": 61,
+          "wrong_idle": 0,
+          "precision": 0.9594594594594594,
+          "fraction_all": 0.17191283292978207,
+          "modes": 22,
+          "unknown_types": 6
+        },
+        "softmax": {
+          "found": 54,
+          "wrong_known": 26,
+          "wrong_unknown": 28,
+          "wrong_idle": 0,
+          "precision": 0.7297297297297297,
+          "fraction_all": 0.13075060532687652,
+          "modes": 26,
+          "unknown_types": 5
+        },
+        "centroid": {
+          "found": 74,
+          "wrong_known": 70,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.1791767554479419,
+          "modes": 9,
+          "unknown_types": 1
+        },
+        "deepgini": {
+          "found": 60,
+          "wrong_known": 25,
+          "wrong_unknown": 35,
+          "wrong_idle": 0,
+          "precision": 0.8108108108108109,
+          "fraction_all": 0.14527845036319612,
+          "modes": 24,
+          "unknown_types": 5
+        },
+        "two": {
+          "found": 70,
+          "wrong_known": 20,
+          "wrong_unknown": 50,
+          "wrong_idle": 0,
+          "precision": 0.9459459459459459,
+          "fraction_all": 0.1694915254237288,
+          "modes": 27,
+          "unknown_types": 5
+        },
+        "three": {
+          "found": 74,
+          "wrong_known": 33,
+          "wrong_unknown": 41,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.1791767554479419,
+          "modes": 27,
+          "unknown_types": 6
+        },
+        "random_expected": {
+          "precision": 0.5573549257759784,
+          "found": 41.2442645074224
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 5,
+          "wrong_known": 4,
+          "wrong_unknown": 1,
+          "wrong_idle": 0,
+          "precision": 0.4166666666666667,
+          "fraction_all": 0.012106537530266344,
+          "modes": 4,
+          "unknown_types": 1
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 5,
+          "wrong_unknown": 7,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.029055690072639227,
+          "modes": 10,
+          "unknown_types": 5
+        },
+        "round_robin": {
+          "found": 12,
+          "wrong_known": 5,
+          "wrong_unknown": 7,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.029055690072639227,
+          "modes": 9,
+          "unknown_types": 4
+        },
+        "probability": {
+          "found": 10,
+          "wrong_known": 1,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.024213075060532687,
+          "modes": 8,
+          "unknown_types": 4
+        },
+        "echo": {
+          "found": 9,
+          "wrong_known": 1,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.021791767554479417,
+          "modes": 9,
+          "unknown_types": 5
+        }
+      }
+    },
+    {
+      "case": 3,
+      "person": 2,
+      "queue": 817,
+      "budget": 81,
+      "errors": 441,
+      "total": 1000,
+      "available": {
+        "found": 441,
+        "wrong_known": 120,
+        "wrong_unknown": 321,
+        "wrong_idle": 0,
+        "precision": 0.5397796817625459,
+        "fraction_all": 1.0,
+        "modes": 24,
+        "unknown_types": 5
+      },
+      "rank": {
+        "random_draw": {
+          "found": 39,
+          "wrong_known": 10,
+          "wrong_unknown": 29,
+          "wrong_idle": 0,
+          "precision": 0.48148148148148145,
+          "fraction_all": 0.08843537414965986,
+          "modes": 15,
+          "unknown_types": 4
+        },
+        "margin": {
+          "found": 80,
+          "wrong_known": 6,
+          "wrong_unknown": 74,
+          "wrong_idle": 0,
+          "precision": 0.9876543209876543,
+          "fraction_all": 0.18140589569160998,
+          "modes": 14,
+          "unknown_types": 5
+        },
+        "softmax": {
+          "found": 76,
+          "wrong_known": 17,
+          "wrong_unknown": 59,
+          "wrong_idle": 0,
+          "precision": 0.9382716049382716,
+          "fraction_all": 0.17233560090702948,
+          "modes": 18,
+          "unknown_types": 4
+        },
+        "centroid": {
+          "found": 81,
+          "wrong_known": 60,
+          "wrong_unknown": 21,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.1836734693877551,
+          "modes": 12,
+          "unknown_types": 3
+        },
+        "deepgini": {
+          "found": 77,
+          "wrong_known": 21,
+          "wrong_unknown": 56,
+          "wrong_idle": 0,
+          "precision": 0.9506172839506173,
+          "fraction_all": 0.1746031746031746,
+          "modes": 18,
+          "unknown_types": 5
+        },
+        "two": {
+          "found": 80,
+          "wrong_known": 11,
+          "wrong_unknown": 69,
+          "wrong_idle": 0,
+          "precision": 0.9876543209876543,
+          "fraction_all": 0.18140589569160998,
+          "modes": 19,
+          "unknown_types": 5
+        },
+        "three": {
+          "found": 80,
+          "wrong_known": 19,
+          "wrong_unknown": 61,
+          "wrong_idle": 0,
+          "precision": 0.9876543209876543,
+          "fraction_all": 0.18140589569160998,
+          "modes": 15,
+          "unknown_types": 5
+        },
+        "random_expected": {
+          "precision": 0.5397796817625459,
+          "found": 43.72215422276622
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 7,
+          "wrong_known": 4,
+          "wrong_unknown": 3,
+          "wrong_idle": 0,
+          "precision": 0.5833333333333334,
+          "fraction_all": 0.015873015873015872,
+          "modes": 6,
+          "unknown_types": 2
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 1,
+          "wrong_unknown": 11,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.027210884353741496,
+          "modes": 9,
+          "unknown_types": 5
+        },
+        "round_robin": {
+          "found": 12,
+          "wrong_known": 1,
+          "wrong_unknown": 11,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.027210884353741496,
+          "modes": 8,
+          "unknown_types": 4
+        },
+        "probability": {
+          "found": 11,
+          "wrong_known": 3,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.024943310657596373,
+          "modes": 8,
+          "unknown_types": 4
+        },
+        "echo": {
+          "found": 11,
+          "wrong_known": 3,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.024943310657596373,
+          "modes": 10,
+          "unknown_types": 4
+        }
+      }
+    },
+    {
+      "case": 3,
+      "person": 3,
+      "queue": 482,
+      "budget": 48,
+      "errors": 289,
+      "total": 1200,
+      "available": {
+        "found": 289,
+        "wrong_known": 112,
+        "wrong_unknown": 177,
+        "wrong_idle": 0,
+        "precision": 0.5995850622406639,
+        "fraction_all": 1.0,
+        "modes": 27,
+        "unknown_types": 5
+      },
+      "rank": {
+        "random_draw": {
+          "found": 30,
+          "wrong_known": 13,
+          "wrong_unknown": 17,
+          "wrong_idle": 0,
+          "precision": 0.625,
+          "fraction_all": 0.10380622837370242,
+          "modes": 12,
+          "unknown_types": 4
+        },
+        "margin": {
+          "found": 47,
+          "wrong_known": 6,
+          "wrong_unknown": 41,
+          "wrong_idle": 0,
+          "precision": 0.9791666666666666,
+          "fraction_all": 0.16262975778546712,
+          "modes": 12,
+          "unknown_types": 5
+        },
+        "softmax": {
+          "found": 39,
+          "wrong_known": 22,
+          "wrong_unknown": 17,
+          "wrong_idle": 0,
+          "precision": 0.8125,
+          "fraction_all": 0.13494809688581316,
+          "modes": 17,
+          "unknown_types": 4
+        },
+        "centroid": {
+          "found": 48,
+          "wrong_known": 48,
+          "wrong_unknown": 0,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.16608996539792387,
+          "modes": 4,
+          "unknown_types": 0
+        },
+        "deepgini": {
+          "found": 34,
+          "wrong_known": 22,
+          "wrong_unknown": 12,
+          "wrong_idle": 0,
+          "precision": 0.7083333333333334,
+          "fraction_all": 0.11764705882352941,
+          "modes": 18,
+          "unknown_types": 4
+        },
+        "two": {
+          "found": 44,
+          "wrong_known": 10,
+          "wrong_unknown": 34,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.1522491349480969,
+          "modes": 21,
+          "unknown_types": 5
+        },
+        "three": {
+          "found": 48,
+          "wrong_known": 20,
+          "wrong_unknown": 28,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.16608996539792387,
+          "modes": 21,
+          "unknown_types": 5
+        },
+        "random_expected": {
+          "precision": 0.5995850622406639,
+          "found": 28.780082987551868
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 9,
+          "wrong_known": 4,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.031141868512110725,
+          "modes": 6,
+          "unknown_types": 3
+        },
+        "risk": {
+          "found": 11,
+          "wrong_known": 3,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.03806228373702422,
+          "modes": 9,
+          "unknown_types": 2
+        },
+        "round_robin": {
+          "found": 11,
+          "wrong_known": 4,
+          "wrong_unknown": 7,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.03806228373702422,
+          "modes": 9,
+          "unknown_types": 2
+        },
+        "probability": {
+          "found": 8,
+          "wrong_known": 2,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.6666666666666666,
+          "fraction_all": 0.02768166089965398,
+          "modes": 6,
+          "unknown_types": 4
+        },
+        "echo": {
+          "found": 10,
+          "wrong_known": 2,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.03460207612456748,
+          "modes": 8,
+          "unknown_types": 4
+        }
+      }
+    },
+    {
+      "case": 3,
+      "person": 4,
+      "queue": 969,
+      "budget": 96,
+      "errors": 598,
+      "total": 1200,
+      "available": {
+        "found": 598,
+        "wrong_known": 126,
+        "wrong_unknown": 472,
+        "wrong_idle": 0,
+        "precision": 0.6171310629514963,
+        "fraction_all": 1.0,
+        "modes": 35,
+        "unknown_types": 6
+      },
+      "rank": {
+        "random_draw": {
+          "found": 64,
+          "wrong_known": 14,
+          "wrong_unknown": 50,
+          "wrong_idle": 0,
+          "precision": 0.6666666666666666,
+          "fraction_all": 0.10702341137123746,
+          "modes": 20,
+          "unknown_types": 5
+        },
+        "margin": {
+          "found": 83,
+          "wrong_known": 5,
+          "wrong_unknown": 78,
+          "wrong_idle": 0,
+          "precision": 0.8645833333333334,
+          "fraction_all": 0.13879598662207357,
+          "modes": 22,
+          "unknown_types": 6
+        },
+        "softmax": {
+          "found": 86,
+          "wrong_known": 9,
+          "wrong_unknown": 77,
+          "wrong_idle": 0,
+          "precision": 0.8958333333333334,
+          "fraction_all": 0.14381270903010032,
+          "modes": 25,
+          "unknown_types": 6
+        },
+        "centroid": {
+          "found": 96,
+          "wrong_known": 31,
+          "wrong_unknown": 65,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.1605351170568562,
+          "modes": 9,
+          "unknown_types": 2
+        },
+        "deepgini": {
+          "found": 83,
+          "wrong_known": 8,
+          "wrong_unknown": 75,
+          "wrong_idle": 0,
+          "precision": 0.8645833333333334,
+          "fraction_all": 0.13879598662207357,
+          "modes": 23,
+          "unknown_types": 6
+        },
+        "two": {
+          "found": 91,
+          "wrong_known": 6,
+          "wrong_unknown": 85,
+          "wrong_idle": 0,
+          "precision": 0.9479166666666666,
+          "fraction_all": 0.15217391304347827,
+          "modes": 23,
+          "unknown_types": 6
+        },
+        "three": {
+          "found": 95,
+          "wrong_known": 7,
+          "wrong_unknown": 88,
+          "wrong_idle": 0,
+          "precision": 0.9895833333333334,
+          "fraction_all": 0.1588628762541806,
+          "modes": 22,
+          "unknown_types": 6
+        },
+        "random_expected": {
+          "precision": 0.6171310629514963,
+          "found": 59.244582043343655
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 8,
+          "wrong_known": 2,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.6666666666666666,
+          "fraction_all": 0.013377926421404682,
+          "modes": 7,
+          "unknown_types": 4
+        },
+        "risk": {
+          "found": 11,
+          "wrong_known": 1,
+          "wrong_unknown": 10,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.01839464882943144,
+          "modes": 10,
+          "unknown_types": 4
+        },
+        "round_robin": {
+          "found": 10,
+          "wrong_known": 1,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.016722408026755852,
+          "modes": 10,
+          "unknown_types": 5
+        },
+        "probability": {
+          "found": 8,
+          "wrong_known": 2,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.6666666666666666,
+          "fraction_all": 0.013377926421404682,
+          "modes": 5,
+          "unknown_types": 3
+        },
+        "echo": {
+          "found": 11,
+          "wrong_known": 1,
+          "wrong_unknown": 10,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.01839464882943144,
+          "modes": 10,
+          "unknown_types": 6
+        }
+      }
+    },
+    {
+      "case": 3,
+      "person": 5,
+      "queue": 939,
+      "budget": 93,
+      "errors": 650,
+      "total": 1200,
+      "available": {
+        "found": 650,
+        "wrong_known": 194,
+        "wrong_unknown": 456,
+        "wrong_idle": 0,
+        "precision": 0.6922257720979765,
+        "fraction_all": 1.0,
+        "modes": 31,
+        "unknown_types": 6
+      },
+      "rank": {
+        "random_draw": {
+          "found": 66,
+          "wrong_known": 16,
+          "wrong_unknown": 50,
+          "wrong_idle": 0,
+          "precision": 0.7096774193548387,
+          "fraction_all": 0.10153846153846154,
+          "modes": 20,
+          "unknown_types": 6
+        },
+        "margin": {
+          "found": 92,
+          "wrong_known": 5,
+          "wrong_unknown": 87,
+          "wrong_idle": 0,
+          "precision": 0.989247311827957,
+          "fraction_all": 0.14153846153846153,
+          "modes": 16,
+          "unknown_types": 5
+        },
+        "softmax": {
+          "found": 78,
+          "wrong_known": 26,
+          "wrong_unknown": 52,
+          "wrong_idle": 0,
+          "precision": 0.8387096774193549,
+          "fraction_all": 0.12,
+          "modes": 20,
+          "unknown_types": 4
+        },
+        "centroid": {
+          "found": 93,
+          "wrong_known": 93,
+          "wrong_unknown": 0,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.14307692307692307,
+          "modes": 9,
+          "unknown_types": 0
+        },
+        "deepgini": {
+          "found": 79,
+          "wrong_known": 24,
+          "wrong_unknown": 55,
+          "wrong_idle": 0,
+          "precision": 0.8494623655913979,
+          "fraction_all": 0.12153846153846154,
+          "modes": 20,
+          "unknown_types": 3
+        },
+        "two": {
+          "found": 93,
+          "wrong_known": 17,
+          "wrong_unknown": 76,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.14307692307692307,
+          "modes": 25,
+          "unknown_types": 6
+        },
+        "three": {
+          "found": 93,
+          "wrong_known": 46,
+          "wrong_unknown": 47,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.14307692307692307,
+          "modes": 20,
+          "unknown_types": 6
+        },
+        "random_expected": {
+          "precision": 0.6922257720979765,
+          "found": 64.37699680511182
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 7,
+          "wrong_known": 1,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.5833333333333334,
+          "fraction_all": 0.010769230769230769,
+          "modes": 6,
+          "unknown_types": 4
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 2,
+          "wrong_unknown": 10,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.018461538461538463,
+          "modes": 8,
+          "unknown_types": 2
+        },
+        "round_robin": {
+          "found": 12,
+          "wrong_known": 0,
+          "wrong_unknown": 12,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.018461538461538463,
+          "modes": 9,
+          "unknown_types": 3
+        },
+        "probability": {
+          "found": 10,
+          "wrong_known": 4,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.015384615384615385,
+          "modes": 9,
+          "unknown_types": 3
+        },
+        "echo": {
+          "found": 12,
+          "wrong_known": 4,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.018461538461538463,
+          "modes": 11,
+          "unknown_types": 6
+        }
+      }
+    },
+    {
+      "case": 3,
+      "person": 6,
+      "queue": 323,
+      "budget": 32,
+      "errors": 130,
+      "total": 1100,
+      "available": {
+        "found": 130,
+        "wrong_known": 103,
+        "wrong_unknown": 27,
+        "wrong_idle": 0,
+        "precision": 0.4024767801857585,
+        "fraction_all": 1.0,
+        "modes": 19,
+        "unknown_types": 3
+      },
+      "rank": {
+        "random_draw": {
+          "found": 13,
+          "wrong_known": 9,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 0.40625,
+          "fraction_all": 0.1,
+          "modes": 8,
+          "unknown_types": 1
+        },
+        "margin": {
+          "found": 22,
+          "wrong_known": 17,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.6875,
+          "fraction_all": 0.16923076923076924,
+          "modes": 11,
+          "unknown_types": 3
+        },
+        "softmax": {
+          "found": 18,
+          "wrong_known": 13,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.5625,
+          "fraction_all": 0.13846153846153847,
+          "modes": 11,
+          "unknown_types": 2
+        },
+        "centroid": {
+          "found": 32,
+          "wrong_known": 28,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.24615384615384617,
+          "modes": 11,
+          "unknown_types": 2
+        },
+        "deepgini": {
+          "found": 16,
+          "wrong_known": 11,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.5,
+          "fraction_all": 0.12307692307692308,
+          "modes": 8,
+          "unknown_types": 2
+        },
+        "two": {
+          "found": 22,
+          "wrong_known": 17,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.6875,
+          "fraction_all": 0.16923076923076924,
+          "modes": 13,
+          "unknown_types": 3
+        },
+        "three": {
+          "found": 29,
+          "wrong_known": 24,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.90625,
+          "fraction_all": 0.2230769230769231,
+          "modes": 12,
+          "unknown_types": 3
+        },
+        "random_expected": {
+          "precision": 0.4024767801857585,
+          "found": 12.879256965944272
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 3,
+          "wrong_known": 1,
+          "wrong_unknown": 2,
+          "wrong_idle": 0,
+          "precision": 0.25,
+          "fraction_all": 0.023076923076923078,
+          "modes": 2,
+          "unknown_types": 1
+        },
+        "risk": {
+          "found": 9,
+          "wrong_known": 7,
+          "wrong_unknown": 2,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.06923076923076923,
+          "modes": 7,
+          "unknown_types": 2
+        },
+        "round_robin": {
+          "found": 10,
+          "wrong_known": 8,
+          "wrong_unknown": 2,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.07692307692307693,
+          "modes": 8,
+          "unknown_types": 2
+        },
+        "probability": {
+          "found": 7,
+          "wrong_known": 4,
+          "wrong_unknown": 3,
+          "wrong_idle": 0,
+          "precision": 0.5833333333333334,
+          "fraction_all": 0.05384615384615385,
+          "modes": 6,
+          "unknown_types": 2
+        },
+        "echo": {
+          "found": 6,
+          "wrong_known": 5,
+          "wrong_unknown": 1,
+          "wrong_idle": 0,
+          "precision": 0.5,
+          "fraction_all": 0.046153846153846156,
+          "modes": 6,
+          "unknown_types": 1
+        }
+      }
+    },
+    {
+      "case": 4,
+      "person": 1,
+      "queue": 440,
+      "budget": 44,
+      "errors": 119,
+      "total": 1200,
+      "available": {
+        "found": 119,
+        "wrong_known": 104,
+        "wrong_unknown": 15,
+        "wrong_idle": 0,
+        "precision": 0.27045454545454545,
+        "fraction_all": 1.0,
+        "modes": 12,
+        "unknown_types": 2
+      },
+      "rank": {
+        "random_draw": {
+          "found": 16,
+          "wrong_known": 13,
+          "wrong_unknown": 3,
+          "wrong_idle": 0,
+          "precision": 0.36363636363636365,
+          "fraction_all": 0.13445378151260504,
+          "modes": 4,
+          "unknown_types": 1
+        },
+        "margin": {
+          "found": 31,
+          "wrong_known": 23,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.7045454545454546,
+          "fraction_all": 0.2605042016806723,
+          "modes": 8,
+          "unknown_types": 2
+        },
+        "softmax": {
+          "found": 28,
+          "wrong_known": 28,
+          "wrong_unknown": 0,
+          "wrong_idle": 0,
+          "precision": 0.6363636363636364,
+          "fraction_all": 0.23529411764705882,
+          "modes": 6,
+          "unknown_types": 0
+        },
+        "centroid": {
+          "found": 44,
+          "wrong_known": 44,
+          "wrong_unknown": 0,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.3697478991596639,
+          "modes": 6,
+          "unknown_types": 0
+        },
+        "deepgini": {
+          "found": 26,
+          "wrong_known": 26,
+          "wrong_unknown": 0,
+          "wrong_idle": 0,
+          "precision": 0.5909090909090909,
+          "fraction_all": 0.2184873949579832,
+          "modes": 5,
+          "unknown_types": 0
+        },
+        "two": {
+          "found": 37,
+          "wrong_known": 35,
+          "wrong_unknown": 2,
+          "wrong_idle": 0,
+          "precision": 0.8409090909090909,
+          "fraction_all": 0.31092436974789917,
+          "modes": 9,
+          "unknown_types": 1
+        },
+        "three": {
+          "found": 39,
+          "wrong_known": 39,
+          "wrong_unknown": 0,
+          "wrong_idle": 0,
+          "precision": 0.8863636363636364,
+          "fraction_all": 0.3277310924369748,
+          "modes": 7,
+          "unknown_types": 0
+        },
+        "random_expected": {
+          "precision": 0.27045454545454545,
+          "found": 11.9
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 5,
+          "wrong_known": 4,
+          "wrong_unknown": 1,
+          "wrong_idle": 0,
+          "precision": 0.4166666666666667,
+          "fraction_all": 0.04201680672268908,
+          "modes": 3,
+          "unknown_types": 1
+        },
+        "risk": {
+          "found": 10,
+          "wrong_known": 10,
+          "wrong_unknown": 0,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.08403361344537816,
+          "modes": 4,
+          "unknown_types": 0
+        },
+        "round_robin": {
+          "found": 10,
+          "wrong_known": 9,
+          "wrong_unknown": 1,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.08403361344537816,
+          "modes": 6,
+          "unknown_types": 1
+        },
+        "probability": {
+          "found": 10,
+          "wrong_known": 9,
+          "wrong_unknown": 1,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.08403361344537816,
+          "modes": 6,
+          "unknown_types": 1
+        },
+        "echo": {
+          "found": 5,
+          "wrong_known": 4,
+          "wrong_unknown": 1,
+          "wrong_idle": 0,
+          "precision": 0.4166666666666667,
+          "fraction_all": 0.04201680672268908,
+          "modes": 4,
+          "unknown_types": 1
+        }
+      }
+    },
+    {
+      "case": 4,
+      "person": 2,
+      "queue": 853,
+      "budget": 85,
+      "errors": 577,
+      "total": 1000,
+      "available": {
+        "found": 577,
+        "wrong_known": 103,
+        "wrong_unknown": 474,
+        "wrong_idle": 0,
+        "precision": 0.6764361078546307,
+        "fraction_all": 1.0,
+        "modes": 19,
+        "unknown_types": 6
+      },
+      "rank": {
+        "random_draw": {
+          "found": 60,
+          "wrong_known": 10,
+          "wrong_unknown": 50,
+          "wrong_idle": 0,
+          "precision": 0.7058823529411765,
+          "fraction_all": 0.10398613518197573,
+          "modes": 13,
+          "unknown_types": 6
+        },
+        "margin": {
+          "found": 84,
+          "wrong_known": 8,
+          "wrong_unknown": 76,
+          "wrong_idle": 0,
+          "precision": 0.9882352941176471,
+          "fraction_all": 0.14558058925476602,
+          "modes": 12,
+          "unknown_types": 6
+        },
+        "softmax": {
+          "found": 59,
+          "wrong_known": 19,
+          "wrong_unknown": 40,
+          "wrong_idle": 0,
+          "precision": 0.6941176470588235,
+          "fraction_all": 0.1022530329289428,
+          "modes": 14,
+          "unknown_types": 4
+        },
+        "centroid": {
+          "found": 85,
+          "wrong_known": 83,
+          "wrong_unknown": 2,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.14731369150779897,
+          "modes": 7,
+          "unknown_types": 1
+        },
+        "deepgini": {
+          "found": 64,
+          "wrong_known": 21,
+          "wrong_unknown": 43,
+          "wrong_idle": 0,
+          "precision": 0.7529411764705882,
+          "fraction_all": 0.11091854419410745,
+          "modes": 14,
+          "unknown_types": 5
+        },
+        "two": {
+          "found": 83,
+          "wrong_known": 19,
+          "wrong_unknown": 64,
+          "wrong_idle": 0,
+          "precision": 0.9764705882352941,
+          "fraction_all": 0.1438474870017331,
+          "modes": 16,
+          "unknown_types": 6
+        },
+        "three": {
+          "found": 84,
+          "wrong_known": 38,
+          "wrong_unknown": 46,
+          "wrong_idle": 0,
+          "precision": 0.9882352941176471,
+          "fraction_all": 0.14558058925476602,
+          "modes": 16,
+          "unknown_types": 6
+        },
+        "random_expected": {
+          "precision": 0.6764361078546307,
+          "found": 57.49706916764361
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 9,
+          "wrong_known": 4,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.01559792027729636,
+          "modes": 5,
+          "unknown_types": 3
+        },
+        "risk": {
+          "found": 11,
+          "wrong_known": 1,
+          "wrong_unknown": 10,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.019064124783362217,
+          "modes": 8,
+          "unknown_types": 4
+        },
+        "round_robin": {
+          "found": 9,
+          "wrong_known": 2,
+          "wrong_unknown": 7,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.01559792027729636,
+          "modes": 7,
+          "unknown_types": 4
+        },
+        "probability": {
+          "found": 11,
+          "wrong_known": 3,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.019064124783362217,
+          "modes": 11,
+          "unknown_types": 6
+        },
+        "echo": {
+          "found": 10,
+          "wrong_known": 3,
+          "wrong_unknown": 7,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.01733102253032929,
+          "modes": 10,
+          "unknown_types": 6
+        }
+      }
+    },
+    {
+      "case": 4,
+      "person": 3,
+      "queue": 968,
+      "budget": 96,
+      "errors": 616,
+      "total": 1200,
+      "available": {
+        "found": 616,
+        "wrong_known": 135,
+        "wrong_unknown": 480,
+        "wrong_idle": 1,
+        "precision": 0.6363636363636364,
+        "fraction_all": 1.0,
+        "modes": 26,
+        "unknown_types": 6
+      },
+      "rank": {
+        "random_draw": {
+          "found": 75,
+          "wrong_known": 18,
+          "wrong_unknown": 57,
+          "wrong_idle": 0,
+          "precision": 0.78125,
+          "fraction_all": 0.12175324675324675,
+          "modes": 16,
+          "unknown_types": 6
+        },
+        "margin": {
+          "found": 95,
+          "wrong_known": 25,
+          "wrong_unknown": 69,
+          "wrong_idle": 1,
+          "precision": 0.9895833333333334,
+          "fraction_all": 0.15422077922077923,
+          "modes": 18,
+          "unknown_types": 6
+        },
+        "softmax": {
+          "found": 81,
+          "wrong_known": 24,
+          "wrong_unknown": 57,
+          "wrong_idle": 0,
+          "precision": 0.84375,
+          "fraction_all": 0.1314935064935065,
+          "modes": 19,
+          "unknown_types": 6
+        },
+        "centroid": {
+          "found": 96,
+          "wrong_known": 78,
+          "wrong_unknown": 18,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.15584415584415584,
+          "modes": 12,
+          "unknown_types": 5
+        },
+        "deepgini": {
+          "found": 87,
+          "wrong_known": 28,
+          "wrong_unknown": 59,
+          "wrong_idle": 0,
+          "precision": 0.90625,
+          "fraction_all": 0.14123376623376624,
+          "modes": 17,
+          "unknown_types": 5
+        },
+        "two": {
+          "found": 96,
+          "wrong_known": 28,
+          "wrong_unknown": 68,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.15584415584415584,
+          "modes": 22,
+          "unknown_types": 6
+        },
+        "three": {
+          "found": 96,
+          "wrong_known": 45,
+          "wrong_unknown": 51,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.15584415584415584,
+          "modes": 20,
+          "unknown_types": 6
+        },
+        "random_expected": {
+          "precision": 0.6363636363636364,
+          "found": 61.09090909090909
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 10,
+          "wrong_known": 3,
+          "wrong_unknown": 7,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.016233766233766232,
+          "modes": 5,
+          "unknown_types": 3
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 3,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.01948051948051948,
+          "modes": 10,
+          "unknown_types": 5
+        },
+        "round_robin": {
+          "found": 10,
+          "wrong_known": 2,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.016233766233766232,
+          "modes": 10,
+          "unknown_types": 5
+        },
+        "probability": {
+          "found": 11,
+          "wrong_known": 2,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.017857142857142856,
+          "modes": 7,
+          "unknown_types": 2
+        },
+        "echo": {
+          "found": 11,
+          "wrong_known": 2,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.017857142857142856,
+          "modes": 10,
+          "unknown_types": 5
+        }
+      }
+    },
+    {
+      "case": 4,
+      "person": 4,
+      "queue": 575,
+      "budget": 57,
+      "errors": 384,
+      "total": 1200,
+      "available": {
+        "found": 384,
+        "wrong_known": 178,
+        "wrong_unknown": 206,
+        "wrong_idle": 0,
+        "precision": 0.6678260869565218,
+        "fraction_all": 1.0,
+        "modes": 24,
+        "unknown_types": 6
+      },
+      "rank": {
+        "random_draw": {
+          "found": 41,
+          "wrong_known": 22,
+          "wrong_unknown": 19,
+          "wrong_idle": 0,
+          "precision": 0.7192982456140351,
+          "fraction_all": 0.10677083333333333,
+          "modes": 13,
+          "unknown_types": 5
+        },
+        "margin": {
+          "found": 53,
+          "wrong_known": 7,
+          "wrong_unknown": 46,
+          "wrong_idle": 0,
+          "precision": 0.9298245614035088,
+          "fraction_all": 0.13802083333333334,
+          "modes": 13,
+          "unknown_types": 6
+        },
+        "softmax": {
+          "found": 45,
+          "wrong_known": 19,
+          "wrong_unknown": 26,
+          "wrong_idle": 0,
+          "precision": 0.7894736842105263,
+          "fraction_all": 0.1171875,
+          "modes": 16,
+          "unknown_types": 5
+        },
+        "centroid": {
+          "found": 57,
+          "wrong_known": 56,
+          "wrong_unknown": 1,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.1484375,
+          "modes": 5,
+          "unknown_types": 1
+        },
+        "deepgini": {
+          "found": 46,
+          "wrong_known": 24,
+          "wrong_unknown": 22,
+          "wrong_idle": 0,
+          "precision": 0.8070175438596491,
+          "fraction_all": 0.11979166666666667,
+          "modes": 15,
+          "unknown_types": 5
+        },
+        "two": {
+          "found": 54,
+          "wrong_known": 6,
+          "wrong_unknown": 48,
+          "wrong_idle": 0,
+          "precision": 0.9473684210526315,
+          "fraction_all": 0.140625,
+          "modes": 16,
+          "unknown_types": 6
+        },
+        "three": {
+          "found": 57,
+          "wrong_known": 16,
+          "wrong_unknown": 41,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.1484375,
+          "modes": 18,
+          "unknown_types": 6
+        },
+        "random_expected": {
+          "precision": 0.6678260869565218,
+          "found": 38.06608695652174
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 9,
+          "wrong_known": 5,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.0234375,
+          "modes": 5,
+          "unknown_types": 2
+        },
+        "risk": {
+          "found": 11,
+          "wrong_known": 0,
+          "wrong_unknown": 11,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.028645833333333332,
+          "modes": 7,
+          "unknown_types": 5
+        },
+        "round_robin": {
+          "found": 11,
+          "wrong_known": 2,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.028645833333333332,
+          "modes": 9,
+          "unknown_types": 5
+        },
+        "probability": {
+          "found": 9,
+          "wrong_known": 2,
+          "wrong_unknown": 7,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.0234375,
+          "modes": 7,
+          "unknown_types": 4
+        },
+        "echo": {
+          "found": 10,
+          "wrong_known": 5,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.026041666666666668,
+          "modes": 10,
+          "unknown_types": 3
+        }
+      }
+    },
+    {
+      "case": 4,
+      "person": 5,
+      "queue": 925,
+      "budget": 92,
+      "errors": 526,
+      "total": 1200,
+      "available": {
+        "found": 526,
+        "wrong_known": 89,
+        "wrong_unknown": 436,
+        "wrong_idle": 1,
+        "precision": 0.5686486486486486,
+        "fraction_all": 1.0,
+        "modes": 33,
+        "unknown_types": 6
+      },
+      "rank": {
+        "random_draw": {
+          "found": 48,
+          "wrong_known": 5,
+          "wrong_unknown": 43,
+          "wrong_idle": 0,
+          "precision": 0.5217391304347826,
+          "fraction_all": 0.09125475285171103,
+          "modes": 16,
+          "unknown_types": 6
+        },
+        "margin": {
+          "found": 91,
+          "wrong_known": 7,
+          "wrong_unknown": 84,
+          "wrong_idle": 0,
+          "precision": 0.9891304347826086,
+          "fraction_all": 0.17300380228136883,
+          "modes": 17,
+          "unknown_types": 5
+        },
+        "softmax": {
+          "found": 81,
+          "wrong_known": 11,
+          "wrong_unknown": 70,
+          "wrong_idle": 0,
+          "precision": 0.8804347826086957,
+          "fraction_all": 0.15399239543726237,
+          "modes": 25,
+          "unknown_types": 6
+        },
+        "centroid": {
+          "found": 92,
+          "wrong_known": 75,
+          "wrong_unknown": 17,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.17490494296577946,
+          "modes": 10,
+          "unknown_types": 1
+        },
+        "deepgini": {
+          "found": 80,
+          "wrong_known": 14,
+          "wrong_unknown": 66,
+          "wrong_idle": 0,
+          "precision": 0.8695652173913043,
+          "fraction_all": 0.1520912547528517,
+          "modes": 24,
+          "unknown_types": 6
+        },
+        "two": {
+          "found": 88,
+          "wrong_known": 8,
+          "wrong_unknown": 80,
+          "wrong_idle": 0,
+          "precision": 0.9565217391304348,
+          "fraction_all": 0.16730038022813687,
+          "modes": 26,
+          "unknown_types": 6
+        },
+        "three": {
+          "found": 92,
+          "wrong_known": 34,
+          "wrong_unknown": 58,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.17490494296577946,
+          "modes": 25,
+          "unknown_types": 6
+        },
+        "random_expected": {
+          "precision": 0.5686486486486486,
+          "found": 52.31567567567568
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 8,
+          "wrong_known": 0,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.6666666666666666,
+          "fraction_all": 0.015209125475285171,
+          "modes": 6,
+          "unknown_types": 6
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 2,
+          "wrong_unknown": 10,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.022813688212927757,
+          "modes": 9,
+          "unknown_types": 3
+        },
+        "round_robin": {
+          "found": 12,
+          "wrong_known": 4,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.022813688212927757,
+          "modes": 10,
+          "unknown_types": 4
+        },
+        "probability": {
+          "found": 11,
+          "wrong_known": 3,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.02091254752851711,
+          "modes": 10,
+          "unknown_types": 6
+        },
+        "echo": {
+          "found": 10,
+          "wrong_known": 1,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.019011406844106463,
+          "modes": 10,
+          "unknown_types": 6
+        }
+      }
+    },
+    {
+      "case": 4,
+      "person": 6,
+      "queue": 516,
+      "budget": 51,
+      "errors": 257,
+      "total": 1100,
+      "available": {
+        "found": 257,
+        "wrong_known": 118,
+        "wrong_unknown": 139,
+        "wrong_idle": 0,
+        "precision": 0.49806201550387597,
+        "fraction_all": 1.0,
+        "modes": 23,
+        "unknown_types": 5
+      },
+      "rank": {
+        "random_draw": {
+          "found": 27,
+          "wrong_known": 16,
+          "wrong_unknown": 11,
+          "wrong_idle": 0,
+          "precision": 0.5294117647058824,
+          "fraction_all": 0.10505836575875487,
+          "modes": 14,
+          "unknown_types": 4
+        },
+        "margin": {
+          "found": 43,
+          "wrong_known": 16,
+          "wrong_unknown": 27,
+          "wrong_idle": 0,
+          "precision": 0.8431372549019608,
+          "fraction_all": 0.16731517509727625,
+          "modes": 17,
+          "unknown_types": 5
+        },
+        "softmax": {
+          "found": 32,
+          "wrong_known": 19,
+          "wrong_unknown": 13,
+          "wrong_idle": 0,
+          "precision": 0.6274509803921569,
+          "fraction_all": 0.1245136186770428,
+          "modes": 17,
+          "unknown_types": 5
+        },
+        "centroid": {
+          "found": 51,
+          "wrong_known": 51,
+          "wrong_unknown": 0,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.19844357976653695,
+          "modes": 7,
+          "unknown_types": 0
+        },
+        "deepgini": {
+          "found": 37,
+          "wrong_known": 22,
+          "wrong_unknown": 15,
+          "wrong_idle": 0,
+          "precision": 0.7254901960784313,
+          "fraction_all": 0.14396887159533073,
+          "modes": 16,
+          "unknown_types": 5
+        },
+        "two": {
+          "found": 43,
+          "wrong_known": 20,
+          "wrong_unknown": 23,
+          "wrong_idle": 0,
+          "precision": 0.8431372549019608,
+          "fraction_all": 0.16731517509727625,
+          "modes": 17,
+          "unknown_types": 5
+        },
+        "three": {
+          "found": 48,
+          "wrong_known": 30,
+          "wrong_unknown": 18,
+          "wrong_idle": 0,
+          "precision": 0.9411764705882353,
+          "fraction_all": 0.1867704280155642,
+          "modes": 15,
+          "unknown_types": 4
+        },
+        "random_expected": {
+          "precision": 0.49806201550387597,
+          "found": 25.401162790697676
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 4,
+          "wrong_known": 2,
+          "wrong_unknown": 2,
+          "wrong_idle": 0,
+          "precision": 0.3333333333333333,
+          "fraction_all": 0.01556420233463035,
+          "modes": 3,
+          "unknown_types": 1
+        },
+        "risk": {
+          "found": 10,
+          "wrong_known": 6,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.038910505836575876,
+          "modes": 9,
+          "unknown_types": 3
+        },
+        "round_robin": {
+          "found": 11,
+          "wrong_known": 6,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.042801556420233464,
+          "modes": 11,
+          "unknown_types": 4
+        },
+        "probability": {
+          "found": 8,
+          "wrong_known": 3,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.6666666666666666,
+          "fraction_all": 0.0311284046692607,
+          "modes": 7,
+          "unknown_types": 3
+        },
+        "echo": {
+          "found": 8,
+          "wrong_known": 2,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.6666666666666666,
+          "fraction_all": 0.0311284046692607,
+          "modes": 7,
+          "unknown_types": 4
+        }
+      }
+    },
+    {
+      "case": 5,
+      "person": 1,
+      "queue": 714,
+      "budget": 71,
+      "errors": 334,
+      "total": 1200,
+      "available": {
+        "found": 334,
+        "wrong_known": 128,
+        "wrong_unknown": 206,
+        "wrong_idle": 0,
+        "precision": 0.4677871148459384,
+        "fraction_all": 1.0,
+        "modes": 25,
+        "unknown_types": 5
+      },
+      "rank": {
+        "random_draw": {
+          "found": 32,
+          "wrong_known": 11,
+          "wrong_unknown": 21,
+          "wrong_idle": 0,
+          "precision": 0.4507042253521127,
+          "fraction_all": 0.09580838323353294,
+          "modes": 11,
+          "unknown_types": 4
+        },
+        "margin": {
+          "found": 65,
+          "wrong_known": 19,
+          "wrong_unknown": 46,
+          "wrong_idle": 0,
+          "precision": 0.9154929577464789,
+          "fraction_all": 0.19461077844311378,
+          "modes": 19,
+          "unknown_types": 5
+        },
+        "softmax": {
+          "found": 42,
+          "wrong_known": 22,
+          "wrong_unknown": 20,
+          "wrong_idle": 0,
+          "precision": 0.5915492957746479,
+          "fraction_all": 0.12574850299401197,
+          "modes": 17,
+          "unknown_types": 4
+        },
+        "centroid": {
+          "found": 71,
+          "wrong_known": 47,
+          "wrong_unknown": 24,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.2125748502994012,
+          "modes": 10,
+          "unknown_types": 1
+        },
+        "deepgini": {
+          "found": 39,
+          "wrong_known": 18,
+          "wrong_unknown": 21,
+          "wrong_idle": 0,
+          "precision": 0.5492957746478874,
+          "fraction_all": 0.11676646706586827,
+          "modes": 13,
+          "unknown_types": 4
+        },
+        "two": {
+          "found": 59,
+          "wrong_known": 22,
+          "wrong_unknown": 37,
+          "wrong_idle": 0,
+          "precision": 0.8309859154929577,
+          "fraction_all": 0.17664670658682635,
+          "modes": 20,
+          "unknown_types": 4
+        },
+        "three": {
+          "found": 69,
+          "wrong_known": 34,
+          "wrong_unknown": 35,
+          "wrong_idle": 0,
+          "precision": 0.971830985915493,
+          "fraction_all": 0.20658682634730538,
+          "modes": 20,
+          "unknown_types": 4
+        },
+        "random_expected": {
+          "precision": 0.4677871148459384,
+          "found": 33.212885154061624
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 6,
+          "wrong_known": 1,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.5,
+          "fraction_all": 0.017964071856287425,
+          "modes": 3,
+          "unknown_types": 2
+        },
+        "risk": {
+          "found": 10,
+          "wrong_known": 6,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.029940119760479042,
+          "modes": 9,
+          "unknown_types": 3
+        },
+        "round_robin": {
+          "found": 7,
+          "wrong_known": 3,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 0.5833333333333334,
+          "fraction_all": 0.020958083832335328,
+          "modes": 6,
+          "unknown_types": 2
+        },
+        "probability": {
+          "found": 7,
+          "wrong_known": 2,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.5833333333333334,
+          "fraction_all": 0.020958083832335328,
+          "modes": 7,
+          "unknown_types": 3
+        },
+        "echo": {
+          "found": 8,
+          "wrong_known": 3,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.6666666666666666,
+          "fraction_all": 0.023952095808383235,
+          "modes": 8,
+          "unknown_types": 3
+        }
+      }
+    },
+    {
+      "case": 5,
+      "person": 2,
+      "queue": 771,
+      "budget": 77,
+      "errors": 422,
+      "total": 1000,
+      "available": {
+        "found": 422,
+        "wrong_known": 145,
+        "wrong_unknown": 277,
+        "wrong_idle": 0,
+        "precision": 0.5473411154345007,
+        "fraction_all": 1.0,
+        "modes": 29,
+        "unknown_types": 5
+      },
+      "rank": {
+        "random_draw": {
+          "found": 46,
+          "wrong_known": 12,
+          "wrong_unknown": 34,
+          "wrong_idle": 0,
+          "precision": 0.5974025974025974,
+          "fraction_all": 0.10900473933649289,
+          "modes": 15,
+          "unknown_types": 5
+        },
+        "margin": {
+          "found": 77,
+          "wrong_known": 4,
+          "wrong_unknown": 73,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.18246445497630331,
+          "modes": 17,
+          "unknown_types": 5
+        },
+        "softmax": {
+          "found": 73,
+          "wrong_known": 27,
+          "wrong_unknown": 46,
+          "wrong_idle": 0,
+          "precision": 0.948051948051948,
+          "fraction_all": 0.17298578199052134,
+          "modes": 22,
+          "unknown_types": 4
+        },
+        "centroid": {
+          "found": 77,
+          "wrong_known": 64,
+          "wrong_unknown": 13,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.18246445497630331,
+          "modes": 13,
+          "unknown_types": 1
+        },
+        "deepgini": {
+          "found": 71,
+          "wrong_known": 23,
+          "wrong_unknown": 48,
+          "wrong_idle": 0,
+          "precision": 0.922077922077922,
+          "fraction_all": 0.16824644549763032,
+          "modes": 22,
+          "unknown_types": 5
+        },
+        "two": {
+          "found": 77,
+          "wrong_known": 10,
+          "wrong_unknown": 67,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.18246445497630331,
+          "modes": 20,
+          "unknown_types": 5
+        },
+        "three": {
+          "found": 77,
+          "wrong_known": 27,
+          "wrong_unknown": 50,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.18246445497630331,
+          "modes": 24,
+          "unknown_types": 5
+        },
+        "random_expected": {
+          "precision": 0.5473411154345007,
+          "found": 42.14526588845655
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 10,
+          "wrong_known": 1,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.023696682464454975,
+          "modes": 6,
+          "unknown_types": 4
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 1,
+          "wrong_unknown": 11,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.02843601895734597,
+          "modes": 9,
+          "unknown_types": 5
+        },
+        "round_robin": {
+          "found": 12,
+          "wrong_known": 1,
+          "wrong_unknown": 11,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.02843601895734597,
+          "modes": 10,
+          "unknown_types": 5
+        },
+        "probability": {
+          "found": 12,
+          "wrong_known": 3,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.02843601895734597,
+          "modes": 12,
+          "unknown_types": 5
+        },
+        "echo": {
+          "found": 10,
+          "wrong_known": 4,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.023696682464454975,
+          "modes": 10,
+          "unknown_types": 4
+        }
+      }
+    },
+    {
+      "case": 5,
+      "person": 3,
+      "queue": 937,
+      "budget": 93,
+      "errors": 625,
+      "total": 1200,
+      "available": {
+        "found": 625,
+        "wrong_known": 232,
+        "wrong_unknown": 393,
+        "wrong_idle": 0,
+        "precision": 0.6670224119530416,
+        "fraction_all": 1.0,
+        "modes": 34,
+        "unknown_types": 5
+      },
+      "rank": {
+        "random_draw": {
+          "found": 58,
+          "wrong_known": 22,
+          "wrong_unknown": 36,
+          "wrong_idle": 0,
+          "precision": 0.6236559139784946,
+          "fraction_all": 0.0928,
+          "modes": 20,
+          "unknown_types": 5
+        },
+        "margin": {
+          "found": 93,
+          "wrong_known": 17,
+          "wrong_unknown": 76,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.1488,
+          "modes": 21,
+          "unknown_types": 5
+        },
+        "softmax": {
+          "found": 75,
+          "wrong_known": 51,
+          "wrong_unknown": 24,
+          "wrong_idle": 0,
+          "precision": 0.8064516129032258,
+          "fraction_all": 0.12,
+          "modes": 22,
+          "unknown_types": 5
+        },
+        "centroid": {
+          "found": 93,
+          "wrong_known": 91,
+          "wrong_unknown": 2,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.1488,
+          "modes": 12,
+          "unknown_types": 2
+        },
+        "deepgini": {
+          "found": 77,
+          "wrong_known": 49,
+          "wrong_unknown": 28,
+          "wrong_idle": 0,
+          "precision": 0.8279569892473119,
+          "fraction_all": 0.1232,
+          "modes": 21,
+          "unknown_types": 5
+        },
+        "two": {
+          "found": 92,
+          "wrong_known": 32,
+          "wrong_unknown": 60,
+          "wrong_idle": 0,
+          "precision": 0.989247311827957,
+          "fraction_all": 0.1472,
+          "modes": 30,
+          "unknown_types": 5
+        },
+        "three": {
+          "found": 93,
+          "wrong_known": 57,
+          "wrong_unknown": 36,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.1488,
+          "modes": 23,
+          "unknown_types": 5
+        },
+        "random_expected": {
+          "precision": 0.6670224119530416,
+          "found": 62.03308431163287
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 8,
+          "wrong_known": 5,
+          "wrong_unknown": 3,
+          "wrong_idle": 0,
+          "precision": 0.6666666666666666,
+          "fraction_all": 0.0128,
+          "modes": 6,
+          "unknown_types": 2
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 8,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.0192,
+          "modes": 10,
+          "unknown_types": 2
+        },
+        "round_robin": {
+          "found": 12,
+          "wrong_known": 5,
+          "wrong_unknown": 7,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.0192,
+          "modes": 10,
+          "unknown_types": 3
+        },
+        "probability": {
+          "found": 11,
+          "wrong_known": 2,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.0176,
+          "modes": 9,
+          "unknown_types": 4
+        },
+        "echo": {
+          "found": 10,
+          "wrong_known": 5,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.016,
+          "modes": 7,
+          "unknown_types": 4
+        }
+      }
+    },
+    {
+      "case": 5,
+      "person": 4,
+      "queue": 1182,
+      "budget": 118,
+      "errors": 842,
+      "total": 1200,
+      "available": {
+        "found": 842,
+        "wrong_known": 242,
+        "wrong_unknown": 500,
+        "wrong_idle": 100,
+        "precision": 0.7123519458544839,
+        "fraction_all": 1.0,
+        "modes": 39,
+        "unknown_types": 5
+      },
+      "rank": {
+        "random_draw": {
+          "found": 81,
+          "wrong_known": 19,
+          "wrong_unknown": 48,
+          "wrong_idle": 14,
+          "precision": 0.6864406779661016,
+          "fraction_all": 0.09619952494061758,
+          "modes": 23,
+          "unknown_types": 5
+        },
+        "margin": {
+          "found": 118,
+          "wrong_known": 24,
+          "wrong_unknown": 4,
+          "wrong_idle": 90,
+          "precision": 1.0,
+          "fraction_all": 0.14014251781472684,
+          "modes": 10,
+          "unknown_types": 2
+        },
+        "softmax": {
+          "found": 105,
+          "wrong_known": 49,
+          "wrong_unknown": 56,
+          "wrong_idle": 0,
+          "precision": 0.8898305084745762,
+          "fraction_all": 0.12470308788598575,
+          "modes": 28,
+          "unknown_types": 5
+        },
+        "centroid": {
+          "found": 118,
+          "wrong_known": 31,
+          "wrong_unknown": 87,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.14014251781472684,
+          "modes": 21,
+          "unknown_types": 3
+        },
+        "deepgini": {
+          "found": 107,
+          "wrong_known": 53,
+          "wrong_unknown": 54,
+          "wrong_idle": 0,
+          "precision": 0.9067796610169492,
+          "fraction_all": 0.12707838479809977,
+          "modes": 26,
+          "unknown_types": 4
+        },
+        "two": {
+          "found": 110,
+          "wrong_known": 55,
+          "wrong_unknown": 55,
+          "wrong_idle": 0,
+          "precision": 0.9322033898305084,
+          "fraction_all": 0.13064133016627077,
+          "modes": 25,
+          "unknown_types": 5
+        },
+        "three": {
+          "found": 115,
+          "wrong_known": 61,
+          "wrong_unknown": 54,
+          "wrong_idle": 0,
+          "precision": 0.9745762711864406,
+          "fraction_all": 0.13657957244655583,
+          "modes": 28,
+          "unknown_types": 5
+        },
+        "random_expected": {
+          "precision": 0.7123519458544839,
+          "found": 84.0575296108291
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 5,
+          "wrong_known": 2,
+          "wrong_unknown": 3,
+          "wrong_idle": 0,
+          "precision": 0.4166666666666667,
+          "fraction_all": 0.0059382422802850355,
+          "modes": 5,
+          "unknown_types": 3
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 9,
+          "wrong_unknown": 3,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.014251781472684086,
+          "modes": 8,
+          "unknown_types": 2
+        },
+        "round_robin": {
+          "found": 11,
+          "wrong_known": 7,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.013064133016627079,
+          "modes": 10,
+          "unknown_types": 3
+        },
+        "probability": {
+          "found": 10,
+          "wrong_known": 5,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.011876484560570071,
+          "modes": 9,
+          "unknown_types": 3
+        },
+        "echo": {
+          "found": 10,
+          "wrong_known": 4,
+          "wrong_unknown": 5,
+          "wrong_idle": 1,
+          "precision": 0.8333333333333334,
+          "fraction_all": 0.011876484560570071,
+          "modes": 10,
+          "unknown_types": 3
+        }
+      }
+    },
+    {
+      "case": 5,
+      "person": 5,
+      "queue": 1056,
+      "budget": 105,
+      "errors": 686,
+      "total": 1200,
+      "available": {
+        "found": 686,
+        "wrong_known": 187,
+        "wrong_unknown": 488,
+        "wrong_idle": 11,
+        "precision": 0.6496212121212122,
+        "fraction_all": 1.0,
+        "modes": 33,
+        "unknown_types": 5
+      },
+      "rank": {
+        "random_draw": {
+          "found": 72,
+          "wrong_known": 23,
+          "wrong_unknown": 47,
+          "wrong_idle": 2,
+          "precision": 0.6857142857142857,
+          "fraction_all": 0.10495626822157435,
+          "modes": 22,
+          "unknown_types": 5
+        },
+        "margin": {
+          "found": 105,
+          "wrong_known": 12,
+          "wrong_unknown": 83,
+          "wrong_idle": 10,
+          "precision": 1.0,
+          "fraction_all": 0.15306122448979592,
+          "modes": 17,
+          "unknown_types": 5
+        },
+        "softmax": {
+          "found": 91,
+          "wrong_known": 33,
+          "wrong_unknown": 58,
+          "wrong_idle": 0,
+          "precision": 0.8666666666666667,
+          "fraction_all": 0.1326530612244898,
+          "modes": 22,
+          "unknown_types": 4
+        },
+        "centroid": {
+          "found": 105,
+          "wrong_known": 105,
+          "wrong_unknown": 0,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.15306122448979592,
+          "modes": 14,
+          "unknown_types": 0
+        },
+        "deepgini": {
+          "found": 90,
+          "wrong_known": 35,
+          "wrong_unknown": 55,
+          "wrong_idle": 0,
+          "precision": 0.8571428571428571,
+          "fraction_all": 0.13119533527696792,
+          "modes": 23,
+          "unknown_types": 4
+        },
+        "two": {
+          "found": 105,
+          "wrong_known": 25,
+          "wrong_unknown": 80,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.15306122448979592,
+          "modes": 23,
+          "unknown_types": 5
+        },
+        "three": {
+          "found": 105,
+          "wrong_known": 52,
+          "wrong_unknown": 53,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.15306122448979592,
+          "modes": 25,
+          "unknown_types": 5
+        },
+        "random_expected": {
+          "precision": 0.6496212121212122,
+          "found": 68.21022727272727
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 7,
+          "wrong_known": 2,
+          "wrong_unknown": 5,
+          "wrong_idle": 0,
+          "precision": 0.5833333333333334,
+          "fraction_all": 0.01020408163265306,
+          "modes": 7,
+          "unknown_types": 3
+        },
+        "risk": {
+          "found": 12,
+          "wrong_known": 4,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 1.0,
+          "fraction_all": 0.01749271137026239,
+          "modes": 5,
+          "unknown_types": 3
+        },
+        "round_robin": {
+          "found": 12,
+          "wrong_known": 3,
+          "wrong_unknown": 8,
+          "wrong_idle": 1,
+          "precision": 1.0,
+          "fraction_all": 0.01749271137026239,
+          "modes": 8,
+          "unknown_types": 3
+        },
+        "probability": {
+          "found": 11,
+          "wrong_known": 3,
+          "wrong_unknown": 8,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.016034985422740525,
+          "modes": 9,
+          "unknown_types": 3
+        },
+        "echo": {
+          "found": 12,
+          "wrong_known": 4,
+          "wrong_unknown": 7,
+          "wrong_idle": 1,
+          "precision": 1.0,
+          "fraction_all": 0.01749271137026239,
+          "modes": 11,
+          "unknown_types": 5
+        }
+      }
+    },
+    {
+      "case": 5,
+      "person": 6,
+      "queue": 563,
+      "budget": 56,
+      "errors": 242,
+      "total": 1100,
+      "available": {
+        "found": 242,
+        "wrong_known": 72,
+        "wrong_unknown": 169,
+        "wrong_idle": 1,
+        "precision": 0.42984014209591476,
+        "fraction_all": 1.0,
+        "modes": 27,
+        "unknown_types": 4
+      },
+      "rank": {
+        "random_draw": {
+          "found": 26,
+          "wrong_known": 8,
+          "wrong_unknown": 18,
+          "wrong_idle": 0,
+          "precision": 0.4642857142857143,
+          "fraction_all": 0.10743801652892562,
+          "modes": 13,
+          "unknown_types": 4
+        },
+        "margin": {
+          "found": 52,
+          "wrong_known": 5,
+          "wrong_unknown": 47,
+          "wrong_idle": 0,
+          "precision": 0.9285714285714286,
+          "fraction_all": 0.21487603305785125,
+          "modes": 15,
+          "unknown_types": 4
+        },
+        "softmax": {
+          "found": 42,
+          "wrong_known": 15,
+          "wrong_unknown": 27,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.17355371900826447,
+          "modes": 15,
+          "unknown_types": 3
+        },
+        "centroid": {
+          "found": 55,
+          "wrong_known": 26,
+          "wrong_unknown": 29,
+          "wrong_idle": 0,
+          "precision": 0.9821428571428571,
+          "fraction_all": 0.22727272727272727,
+          "modes": 16,
+          "unknown_types": 3
+        },
+        "deepgini": {
+          "found": 39,
+          "wrong_known": 12,
+          "wrong_unknown": 27,
+          "wrong_idle": 0,
+          "precision": 0.6964285714285714,
+          "fraction_all": 0.16115702479338842,
+          "modes": 14,
+          "unknown_types": 3
+        },
+        "two": {
+          "found": 48,
+          "wrong_known": 7,
+          "wrong_unknown": 41,
+          "wrong_idle": 0,
+          "precision": 0.8571428571428571,
+          "fraction_all": 0.19834710743801653,
+          "modes": 15,
+          "unknown_types": 4
+        },
+        "three": {
+          "found": 55,
+          "wrong_known": 11,
+          "wrong_unknown": 44,
+          "wrong_idle": 0,
+          "precision": 0.9821428571428571,
+          "fraction_all": 0.22727272727272727,
+          "modes": 17,
+          "unknown_types": 4
+        },
+        "random_expected": {
+          "precision": 0.42984014209591476,
+          "found": 24.071047957371224
+        }
+      },
+      "coverage": {
+        "random": {
+          "found": 5,
+          "wrong_known": 2,
+          "wrong_unknown": 3,
+          "wrong_idle": 0,
+          "precision": 0.4166666666666667,
+          "fraction_all": 0.02066115702479339,
+          "modes": 5,
+          "unknown_types": 3
+        },
+        "risk": {
+          "found": 11,
+          "wrong_known": 2,
+          "wrong_unknown": 9,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.045454545454545456,
+          "modes": 9,
+          "unknown_types": 4
+        },
+        "round_robin": {
+          "found": 11,
+          "wrong_known": 5,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.9166666666666666,
+          "fraction_all": 0.045454545454545456,
+          "modes": 11,
+          "unknown_types": 3
+        },
+        "probability": {
+          "found": 9,
+          "wrong_known": 5,
+          "wrong_unknown": 4,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.0371900826446281,
+          "modes": 7,
+          "unknown_types": 2
+        },
+        "echo": {
+          "found": 9,
+          "wrong_known": 3,
+          "wrong_unknown": 6,
+          "wrong_idle": 0,
+          "precision": 0.75,
+          "fraction_all": 0.0371900826446281,
+          "modes": 9,
+          "unknown_types": 3
+        }
+      }
+    }
+  ],
+  "primary": {
+    "precision": {
+      "random_draw": 0.45611079978830044,
+      "margin": 0.8196015068024033,
+      "softmax": 0.6476722393449769,
+      "centroid": 1.0,
+      "deepgini": 0.6809756856884904,
+      "two": 0.8827141900937082,
+      "three": 0.9313888888888889,
+      "random_expected": 0.4427687800078281
+    },
+    "differences": {
+      "random_draw": {
+        "mean": 0.47527808910058833,
+        "wins": 6,
+        "worst": 0.34883720930232553,
+        "paired": [
+          0.675,
+          0.5166666666666666,
+          0.45783132530120485,
+          0.41333333333333333,
+          0.34883720930232553,
+          0.44
+        ]
+      },
+      "margin": {
+        "mean": 0.11178738208648549,
+        "wins": 6,
+        "worst": 0.011627906976744207,
+        "paired": [
+          0.425,
+          0.01666666666666672,
+          0.02409638554216864,
+          0.013333333333333308,
+          0.011627906976744207,
+          0.18000000000000005
+        ]
+      },
+      "softmax": {
+        "mean": 0.28371664954391207,
+        "wins": 6,
+        "worst": 0.16000000000000003,
+        "paired": [
+          0.425,
+          0.41666666666666663,
+          0.20481927710843373,
+          0.24,
+          0.2558139534883721,
+          0.16000000000000003
+        ]
+      },
+      "centroid": {
+        "mean": -0.06861111111111111,
+        "wins": 0,
+        "worst": -0.21999999999999997,
+        "paired": [
+          -0.125,
+          0.0,
+          0.0,
+          -0.06666666666666665,
+          0.0,
+          -0.21999999999999997
+        ]
+      },
+      "deepgini": {
+        "mean": 0.2504132032003985,
+        "wins": 6,
+        "worst": 0.08000000000000007,
+        "paired": [
+          0.375,
+          0.43333333333333335,
+          0.15662650602409633,
+          0.21333333333333337,
+          0.2441860465116279,
+          0.08000000000000007
+        ]
+      },
+      "two": {
+        "mean": 0.04867469879518075,
+        "wins": 5,
+        "worst": 0.0,
+        "paired": [
+          0.15000000000000002,
+          0.050000000000000044,
+          0.012048192771084376,
+          0.040000000000000036,
+          0.0,
+          0.040000000000000036
+        ]
+      },
+      "random_expected": {
+        "mean": 0.4886201088810607,
+        "wins": 6,
+        "worst": 0.3732718894009217,
+        "paired": [
+          0.6423267326732673,
+          0.5897858319604613,
+          0.4449760765550239,
+          0.4379937860630271,
+          0.3732718894009217,
+          0.44336633663366337
+        ]
+      }
+    },
+    "wins_vs_both": 6,
+    "practical": true,
+    "added": true,
+    "coverage": {
+      "random": {
+        "modes": 5.0,
+        "unknown_types": 2.8333333333333335,
+        "found": 5.666666666666667
+      },
+      "risk": {
+        "modes": 7.166666666666667,
+        "unknown_types": 3.1666666666666665,
+        "found": 11.333333333333334
+      },
+      "round_robin": {
+        "modes": 7.166666666666667,
+        "unknown_types": 3.3333333333333335,
+        "found": 9.666666666666666
+      },
+      "probability": {
+        "modes": 4.833333333333333,
+        "unknown_types": 2.8333333333333335,
+        "found": 6.833333333333333
+      },
+      "echo": {
+        "modes": 6.833333333333333,
+        "unknown_types": 3.5,
+        "found": 8.0
+      }
+    },
+    "coverage_differences": {
+      "random": {
+        "mean": 1.8333333333333333,
+        "wins": 5,
+        "worst": -2.0,
+        "paired": [
+          -2.0,
+          1.0,
+          2.0,
+          4.0,
+          3.0,
+          3.0
+        ]
+      },
+      "risk": {
+        "mean": -0.3333333333333333,
+        "wins": 2,
+        "worst": -3.0,
+        "paired": [
+          -3.0,
+          -2.0,
+          -1.0,
+          0.0,
+          3.0,
+          1.0
+        ]
+      },
+      "round_robin": {
+        "mean": -0.3333333333333333,
+        "wins": 2,
+        "worst": -3.0,
+        "paired": [
+          -3.0,
+          -2.0,
+          -2.0,
+          0.0,
+          4.0,
+          1.0
+        ]
+      },
+      "probability": {
+        "mean": 2.0,
+        "wins": 5,
+        "worst": -1.0,
+        "paired": [
+          1.0,
+          1.0,
+          3.0,
+          -1.0,
+          2.0,
+          6.0
+        ]
+      }
+    },
+    "coverage_pass": false
+  },
+  "transport": {
+    "precision": {
+      "random_draw": 0.5866131877819485,
+      "margin": 0.9308962117598606,
+      "softmax": 0.7834269504403107,
+      "centroid": 0.9990079365079364,
+      "deepgini": 0.7830923404050032,
+      "two": 0.9255372315994793,
+      "three": 0.9793229538686274,
+      "random_expected": 0.5666837926722983
+    },
+    "differences": {
+      "random_draw": {
+        "mean": 0.3927097660866791,
+        "wins": 6,
+        "worst": 0.29725133809099025,
+        "paired": [
+          0.5011044975833708,
+          0.3970410610933487,
+          0.32336469534050183,
+          0.29725133809099025,
+          0.36095638816536435,
+          0.47654061624649857
+        ]
+      },
+      "margin": {
+        "mean": 0.04842674210876702,
+        "wins": 5,
+        "worst": 0.0,
+        "paired": [
+          0.0928989168425789,
+          0.0,
+          0.01041666666666663,
+          0.0565839032609774,
+          0.007207417796478155,
+          0.12345354808590103
+        ]
+      },
+      "softmax": {
+        "mean": 0.1958960034283169,
+        "wins": 6,
+        "worst": 0.12967402616711277,
+        "paired": [
+          0.30018398680370506,
+          0.13181613835208617,
+          0.17909946236559138,
+          0.12967402616711277,
+          0.13806295776842747,
+          0.29653944911297847
+        ]
+      },
+      "centroid": {
+        "mean": -0.019684982639308884,
+        "wins": 0,
+        "worst": -0.05085784313725494,
+        "paired": [
+          -0.04726845924029022,
+          -0.008036794964899507,
+          0.0,
+          -0.011946798493408628,
+          0.0,
+          -0.05085784313725494
+        ]
+      },
+      "deepgini": {
+        "mean": 0.19623061346362447,
+        "wins": 6,
+        "worst": 0.11675107753539127,
+        "paired": [
+          0.30239298197044673,
+          0.11675107753539127,
+          0.18581989247311814,
+          0.12859302210328072,
+          0.14127651995814683,
+          0.30255018674136314
+        ]
+      },
+      "two": {
+        "mean": 0.053785722269148406,
+        "wins": 6,
+        "worst": 0.0039215686274509665,
+        "paired": [
+          0.08011788997704494,
+          0.0039215686274509665,
+          0.03136200716845883,
+          0.04555704232332247,
+          0.01449275362318847,
+          0.14726307189542476
+        ]
+      },
+      "random_expected": {
+        "mean": 0.4126391611963292,
+        "wins": 6,
+        "worst": 0.3222835029190907,
+        "paired": [
+          0.5208660120675557,
+          0.40411090335120803,
+          0.36567629648088606,
+          0.3222835029190907,
+          0.3631681223773876,
+          0.4997301299818477
+        ]
+      }
+    },
+    "wins_vs_both": 5,
+    "practical": true,
+    "added": true,
+    "coverage": {
+      "random": {
+        "modes": 5.0,
+        "unknown_types": 2.6666666666666665,
+        "found": 6.944444444444444
+      },
+      "risk": {
+        "modes": 8.333333333333334,
+        "unknown_types": 3.277777777777778,
+        "found": 11.222222222222223
+      },
+      "round_robin": {
+        "modes": 8.944444444444445,
+        "unknown_types": 3.444444444444444,
+        "found": 10.833333333333334
+      },
+      "probability": {
+        "modes": 7.944444444444444,
+        "unknown_types": 3.4444444444444446,
+        "found": 9.666666666666666
+      },
+      "echo": {
+        "modes": 8.88888888888889,
+        "unknown_types": 4.055555555555556,
+        "found": 9.555555555555555
+      }
+    },
+    "coverage_differences": {
+      "random": {
+        "mean": 3.888888888888889,
+        "wins": 6,
+        "worst": 2.666666666666667,
+        "paired": [
+          3.6666666666666665,
+          4.333333333333333,
+          2.666666666666667,
+          4.333333333333333,
+          4.333333333333333,
+          3.9999999999999996
+        ]
+      },
+      "risk": {
+        "mean": 0.5555555555555555,
+        "wins": 3,
+        "worst": -1.3333333333333321,
+        "paired": [
+          -0.666666666666667,
+          1.333333333333334,
+          -1.3333333333333321,
+          1.666666666666666,
+          3.333333333333333,
+          -1.0000000000000009
+        ]
+      },
+      "round_robin": {
+        "mean": -0.055555555555555504,
+        "wins": 3,
+        "worst": -2.666666666666667,
+        "paired": [
+          0.0,
+          1.666666666666666,
+          -1.3333333333333321,
+          0.3333333333333339,
+          1.666666666666666,
+          -2.666666666666667
+        ]
+      },
+      "probability": {
+        "mean": 0.9444444444444442,
+        "wins": 4,
+        "worst": -0.3333333333333339,
+        "paired": [
+          0.0,
+          -0.3333333333333339,
+          1.0000000000000009,
+          3.0,
+          1.3333333333333321,
+          0.6666666666666661
+        ]
+      }
+    },
+    "coverage_pass": false
+  }
+}
