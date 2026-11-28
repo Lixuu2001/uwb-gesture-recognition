@@ -32,7 +32,7 @@ def collect(raw,ids):
     for j,idx in enumerate(ids):
         for v,frames in enumerate(raw[idx]):
             dist, conf=viterbi_track(frames)
-            amp=abs(_analytic(frames))
+            amp=abs(_analytic(frames.astype(np.float64)))
             if j==0:
                 np.testing.assert_allclose(amp,abs(hilbert(frames.astype(float),axis=-1)),rtol=1e-9,atol=1e-13)
             retained=[]
