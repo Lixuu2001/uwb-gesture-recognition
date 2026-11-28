@@ -1,0 +1,2558 @@
+{
+  "rows": [
+    {
+      "case": 2,
+      "h": 1,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "eligible": 404,
+      "changed_head": 74,
+      "changed_decisions": 56,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 378,
+          "wrong": 0,
+          "false": 26,
+          "idle_false": 0,
+          "correct_rate": 0.756,
+          "wrong_rate": 0.0,
+          "far": 0.043333333333333335,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 348,
+          "wrong": 0,
+          "false": 20,
+          "idle_false": 0,
+          "correct_rate": 0.696,
+          "wrong_rate": 0.0,
+          "far": 0.03333333333333333,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 354,
+          "wrong": 0,
+          "false": 20,
+          "idle_false": 0,
+          "correct_rate": 0.708,
+          "wrong_rate": 0.0,
+          "far": 0.03333333333333333,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 359,
+          "wrong": 0,
+          "false": 19,
+          "idle_false": 0,
+          "correct_rate": 0.718,
+          "wrong_rate": 0.0,
+          "far": 0.03166666666666667,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 348,
+          "wrong": 0,
+          "false": 20,
+          "idle_false": 0,
+          "correct_rate": 0.696,
+          "wrong_rate": 0.0,
+          "far": 0.03333333333333333,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 341,
+          "wrong": 0,
+          "false": 20,
+          "idle_false": 0,
+          "correct_rate": 0.682,
+          "wrong_rate": 0.0,
+          "far": 0.03333333333333333,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 2,
+      "h": 2,
+      "known": 400,
+      "unknown": 600,
+      "idle": 0,
+      "eligible": 607,
+      "changed_head": 164,
+      "changed_decisions": 61,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 393,
+          "wrong": 4,
+          "false": 210,
+          "idle_false": 0,
+          "correct_rate": 0.9825,
+          "wrong_rate": 0.01,
+          "far": 0.35,
+          "idle_far": null
+        },
+        "host_plus_distance": {
+          "correct": 391,
+          "wrong": 3,
+          "false": 168,
+          "idle_false": 0,
+          "correct_rate": 0.9775,
+          "wrong_rate": 0.0075,
+          "far": 0.28,
+          "idle_far": null
+        },
+        "proposed_plus_distance": {
+          "correct": 391,
+          "wrong": 2,
+          "false": 156,
+          "idle_false": 0,
+          "correct_rate": 0.9775,
+          "wrong_rate": 0.005,
+          "far": 0.26,
+          "idle_far": null
+        },
+        "distance": {
+          "correct": 391,
+          "wrong": 3,
+          "false": 192,
+          "idle_false": 0,
+          "correct_rate": 0.9775,
+          "wrong_rate": 0.0075,
+          "far": 0.32,
+          "idle_far": null
+        },
+        "proposed_head": {
+          "correct": 380,
+          "wrong": 3,
+          "false": 156,
+          "idle_false": 0,
+          "correct_rate": 0.95,
+          "wrong_rate": 0.0075,
+          "far": 0.26,
+          "idle_far": null
+        },
+        "host_head": {
+          "correct": 383,
+          "wrong": 4,
+          "false": 182,
+          "idle_false": 0,
+          "correct_rate": 0.9575,
+          "wrong_rate": 0.01,
+          "far": 0.30333333333333334,
+          "idle_far": null
+        }
+      }
+    },
+    {
+      "case": 2,
+      "h": 3,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "eligible": 836,
+      "changed_head": 373,
+      "changed_decisions": 153,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 478,
+          "wrong": 16,
+          "false": 342,
+          "idle_false": 0,
+          "correct_rate": 0.956,
+          "wrong_rate": 0.032,
+          "far": 0.57,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 471,
+          "wrong": 13,
+          "false": 285,
+          "idle_false": 0,
+          "correct_rate": 0.942,
+          "wrong_rate": 0.026,
+          "far": 0.475,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 460,
+          "wrong": 14,
+          "false": 166,
+          "idle_false": 0,
+          "correct_rate": 0.92,
+          "wrong_rate": 0.028,
+          "far": 0.27666666666666667,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 457,
+          "wrong": 3,
+          "false": 166,
+          "idle_false": 0,
+          "correct_rate": 0.914,
+          "wrong_rate": 0.006,
+          "far": 0.27666666666666667,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 461,
+          "wrong": 16,
+          "false": 223,
+          "idle_false": 0,
+          "correct_rate": 0.922,
+          "wrong_rate": 0.032,
+          "far": 0.37166666666666665,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 464,
+          "wrong": 16,
+          "false": 329,
+          "idle_false": 0,
+          "correct_rate": 0.928,
+          "wrong_rate": 0.032,
+          "far": 0.5483333333333333,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 2,
+      "h": 4,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "eligible": 751,
+      "changed_head": 216,
+      "changed_decisions": 64,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 434,
+          "wrong": 45,
+          "false": 272,
+          "idle_false": 0,
+          "correct_rate": 0.868,
+          "wrong_rate": 0.09,
+          "far": 0.4533333333333333,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 377,
+          "wrong": 16,
+          "false": 102,
+          "idle_false": 0,
+          "correct_rate": 0.754,
+          "wrong_rate": 0.032,
+          "far": 0.17,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 366,
+          "wrong": 12,
+          "false": 59,
+          "idle_false": 0,
+          "correct_rate": 0.732,
+          "wrong_rate": 0.024,
+          "far": 0.09833333333333333,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 353,
+          "wrong": 12,
+          "false": 90,
+          "idle_false": 0,
+          "correct_rate": 0.706,
+          "wrong_rate": 0.024,
+          "far": 0.15,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 378,
+          "wrong": 29,
+          "false": 93,
+          "idle_false": 0,
+          "correct_rate": 0.756,
+          "wrong_rate": 0.058,
+          "far": 0.155,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 419,
+          "wrong": 44,
+          "false": 259,
+          "idle_false": 0,
+          "correct_rate": 0.838,
+          "wrong_rate": 0.088,
+          "far": 0.43166666666666664,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 2,
+      "h": 5,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "eligible": 868,
+      "changed_head": 358,
+      "changed_decisions": 179,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 456,
+          "wrong": 0,
+          "false": 412,
+          "idle_false": 0,
+          "correct_rate": 0.912,
+          "wrong_rate": 0.0,
+          "far": 0.6866666666666666,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 449,
+          "wrong": 0,
+          "false": 402,
+          "idle_false": 0,
+          "correct_rate": 0.898,
+          "wrong_rate": 0.0,
+          "far": 0.67,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 452,
+          "wrong": 0,
+          "false": 242,
+          "idle_false": 0,
+          "correct_rate": 0.904,
+          "wrong_rate": 0.0,
+          "far": 0.4033333333333333,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 456,
+          "wrong": 0,
+          "false": 301,
+          "idle_false": 0,
+          "correct_rate": 0.912,
+          "wrong_rate": 0.0,
+          "far": 0.5016666666666667,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 447,
+          "wrong": 0,
+          "false": 246,
+          "idle_false": 0,
+          "correct_rate": 0.894,
+          "wrong_rate": 0.0,
+          "far": 0.41,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 441,
+          "wrong": 0,
+          "false": 411,
+          "idle_false": 0,
+          "correct_rate": 0.882,
+          "wrong_rate": 0.0,
+          "far": 0.685,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 2,
+      "h": 6,
+      "known": 500,
+      "unknown": 500,
+      "idle": 100,
+      "eligible": 505,
+      "changed_head": 126,
+      "changed_decisions": 49,
+      "class_support": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 428,
+          "wrong": 3,
+          "false": 74,
+          "idle_false": 0,
+          "correct_rate": 0.856,
+          "wrong_rate": 0.006,
+          "far": 0.148,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 385,
+          "wrong": 0,
+          "false": 64,
+          "idle_false": 0,
+          "correct_rate": 0.77,
+          "wrong_rate": 0.0,
+          "far": 0.128,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 393,
+          "wrong": 2,
+          "false": 43,
+          "idle_false": 0,
+          "correct_rate": 0.786,
+          "wrong_rate": 0.004,
+          "far": 0.086,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 322,
+          "wrong": 1,
+          "false": 42,
+          "idle_false": 0,
+          "correct_rate": 0.644,
+          "wrong_rate": 0.002,
+          "far": 0.084,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 418,
+          "wrong": 3,
+          "false": 49,
+          "idle_false": 0,
+          "correct_rate": 0.836,
+          "wrong_rate": 0.006,
+          "far": 0.098,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 419,
+          "wrong": 3,
+          "false": 72,
+          "idle_false": 0,
+          "correct_rate": 0.838,
+          "wrong_rate": 0.006,
+          "far": 0.144,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 3,
+      "h": 1,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "eligible": 741,
+      "changed_head": 356,
+      "changed_decisions": 113,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 468,
+          "wrong": 1,
+          "false": 272,
+          "idle_false": 0,
+          "correct_rate": 0.936,
+          "wrong_rate": 0.002,
+          "far": 0.4533333333333333,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 465,
+          "wrong": 1,
+          "false": 206,
+          "idle_false": 0,
+          "correct_rate": 0.93,
+          "wrong_rate": 0.002,
+          "far": 0.3433333333333333,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 464,
+          "wrong": 1,
+          "false": 110,
+          "idle_false": 0,
+          "correct_rate": 0.928,
+          "wrong_rate": 0.002,
+          "far": 0.18333333333333332,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 463,
+          "wrong": 0,
+          "false": 151,
+          "idle_false": 0,
+          "correct_rate": 0.926,
+          "wrong_rate": 0.0,
+          "far": 0.25166666666666665,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 431,
+          "wrong": 1,
+          "false": 98,
+          "idle_false": 0,
+          "correct_rate": 0.862,
+          "wrong_rate": 0.002,
+          "far": 0.16333333333333333,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 429,
+          "wrong": 1,
+          "false": 256,
+          "idle_false": 0,
+          "correct_rate": 0.858,
+          "wrong_rate": 0.002,
+          "far": 0.4266666666666667,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 3,
+      "h": 2,
+      "known": 500,
+      "unknown": 500,
+      "idle": 0,
+      "eligible": 817,
+      "changed_head": 377,
+      "changed_decisions": 142,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 472,
+          "wrong": 24,
+          "false": 321,
+          "idle_false": 0,
+          "correct_rate": 0.944,
+          "wrong_rate": 0.048,
+          "far": 0.642,
+          "idle_far": null
+        },
+        "host_plus_distance": {
+          "correct": 467,
+          "wrong": 23,
+          "false": 287,
+          "idle_false": 0,
+          "correct_rate": 0.934,
+          "wrong_rate": 0.046,
+          "far": 0.574,
+          "idle_far": null
+        },
+        "proposed_plus_distance": {
+          "correct": 472,
+          "wrong": 23,
+          "false": 178,
+          "idle_false": 0,
+          "correct_rate": 0.944,
+          "wrong_rate": 0.046,
+          "far": 0.356,
+          "idle_far": null
+        },
+        "distance": {
+          "correct": 472,
+          "wrong": 23,
+          "false": 271,
+          "idle_false": 0,
+          "correct_rate": 0.944,
+          "wrong_rate": 0.046,
+          "far": 0.542,
+          "idle_far": null
+        },
+        "proposed_head": {
+          "correct": 472,
+          "wrong": 23,
+          "false": 183,
+          "idle_false": 0,
+          "correct_rate": 0.944,
+          "wrong_rate": 0.046,
+          "far": 0.366,
+          "idle_far": null
+        },
+        "host_head": {
+          "correct": 458,
+          "wrong": 24,
+          "false": 296,
+          "idle_false": 0,
+          "correct_rate": 0.916,
+          "wrong_rate": 0.048,
+          "far": 0.592,
+          "idle_far": null
+        }
+      }
+    },
+    {
+      "case": 3,
+      "h": 3,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "eligible": 482,
+      "changed_head": 250,
+      "changed_decisions": 87,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 298,
+          "wrong": 7,
+          "false": 177,
+          "idle_false": 0,
+          "correct_rate": 0.596,
+          "wrong_rate": 0.014,
+          "far": 0.295,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 292,
+          "wrong": 7,
+          "false": 132,
+          "idle_false": 0,
+          "correct_rate": 0.584,
+          "wrong_rate": 0.014,
+          "far": 0.22,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 295,
+          "wrong": 6,
+          "false": 69,
+          "idle_false": 0,
+          "correct_rate": 0.59,
+          "wrong_rate": 0.012,
+          "far": 0.115,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 293,
+          "wrong": 3,
+          "false": 56,
+          "idle_false": 0,
+          "correct_rate": 0.586,
+          "wrong_rate": 0.006,
+          "far": 0.09333333333333334,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 290,
+          "wrong": 6,
+          "false": 94,
+          "idle_false": 0,
+          "correct_rate": 0.58,
+          "wrong_rate": 0.012,
+          "far": 0.15666666666666668,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 276,
+          "wrong": 7,
+          "false": 175,
+          "idle_false": 0,
+          "correct_rate": 0.552,
+          "wrong_rate": 0.014,
+          "far": 0.2916666666666667,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 3,
+      "h": 4,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "eligible": 969,
+      "changed_head": 555,
+      "changed_decisions": 182,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 457,
+          "wrong": 40,
+          "false": 472,
+          "idle_false": 0,
+          "correct_rate": 0.914,
+          "wrong_rate": 0.08,
+          "far": 0.7866666666666666,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 413,
+          "wrong": 1,
+          "false": 249,
+          "idle_false": 0,
+          "correct_rate": 0.826,
+          "wrong_rate": 0.002,
+          "far": 0.415,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 402,
+          "wrong": 0,
+          "false": 99,
+          "idle_false": 0,
+          "correct_rate": 0.804,
+          "wrong_rate": 0.0,
+          "far": 0.165,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 325,
+          "wrong": 0,
+          "false": 166,
+          "idle_false": 0,
+          "correct_rate": 0.65,
+          "wrong_rate": 0.0,
+          "far": 0.27666666666666667,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 439,
+          "wrong": 34,
+          "false": 216,
+          "idle_false": 0,
+          "correct_rate": 0.878,
+          "wrong_rate": 0.068,
+          "far": 0.36,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 454,
+          "wrong": 40,
+          "false": 443,
+          "idle_false": 0,
+          "correct_rate": 0.908,
+          "wrong_rate": 0.08,
+          "far": 0.7383333333333333,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 3,
+      "h": 5,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "eligible": 939,
+      "changed_head": 538,
+      "changed_decisions": 169,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 478,
+          "wrong": 5,
+          "false": 456,
+          "idle_false": 0,
+          "correct_rate": 0.956,
+          "wrong_rate": 0.01,
+          "far": 0.76,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 471,
+          "wrong": 3,
+          "false": 347,
+          "idle_false": 0,
+          "correct_rate": 0.942,
+          "wrong_rate": 0.006,
+          "far": 0.5783333333333334,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 470,
+          "wrong": 3,
+          "false": 305,
+          "idle_false": 0,
+          "correct_rate": 0.94,
+          "wrong_rate": 0.006,
+          "far": 0.5083333333333333,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 478,
+          "wrong": 4,
+          "false": 415,
+          "idle_false": 0,
+          "correct_rate": 0.956,
+          "wrong_rate": 0.008,
+          "far": 0.6916666666666667,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 468,
+          "wrong": 4,
+          "false": 344,
+          "idle_false": 0,
+          "correct_rate": 0.936,
+          "wrong_rate": 0.008,
+          "far": 0.5733333333333334,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 463,
+          "wrong": 5,
+          "false": 436,
+          "idle_false": 0,
+          "correct_rate": 0.926,
+          "wrong_rate": 0.01,
+          "far": 0.7266666666666667,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 3,
+      "h": 6,
+      "known": 500,
+      "unknown": 500,
+      "idle": 100,
+      "eligible": 323,
+      "changed_head": 111,
+      "changed_decisions": 48,
+      "class_support": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 289,
+          "wrong": 7,
+          "false": 27,
+          "idle_false": 0,
+          "correct_rate": 0.578,
+          "wrong_rate": 0.014,
+          "far": 0.054,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 172,
+          "wrong": 1,
+          "false": 12,
+          "idle_false": 0,
+          "correct_rate": 0.344,
+          "wrong_rate": 0.002,
+          "far": 0.024,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 168,
+          "wrong": 1,
+          "false": 12,
+          "idle_false": 0,
+          "correct_rate": 0.336,
+          "wrong_rate": 0.002,
+          "far": 0.024,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 153,
+          "wrong": 1,
+          "false": 10,
+          "idle_false": 0,
+          "correct_rate": 0.306,
+          "wrong_rate": 0.002,
+          "far": 0.02,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 253,
+          "wrong": 7,
+          "false": 23,
+          "idle_false": 0,
+          "correct_rate": 0.506,
+          "wrong_rate": 0.014,
+          "far": 0.046,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 281,
+          "wrong": 7,
+          "false": 27,
+          "idle_false": 0,
+          "correct_rate": 0.562,
+          "wrong_rate": 0.014,
+          "far": 0.054,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 4,
+      "h": 1,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "eligible": 440,
+      "changed_head": 105,
+      "changed_decisions": 54,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 425,
+          "wrong": 0,
+          "false": 15,
+          "idle_false": 0,
+          "correct_rate": 0.85,
+          "wrong_rate": 0.0,
+          "far": 0.025,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 392,
+          "wrong": 0,
+          "false": 13,
+          "idle_false": 0,
+          "correct_rate": 0.784,
+          "wrong_rate": 0.0,
+          "far": 0.021666666666666667,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 356,
+          "wrong": 0,
+          "false": 11,
+          "idle_false": 0,
+          "correct_rate": 0.712,
+          "wrong_rate": 0.0,
+          "far": 0.018333333333333333,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 376,
+          "wrong": 0,
+          "false": 2,
+          "idle_false": 0,
+          "correct_rate": 0.752,
+          "wrong_rate": 0.0,
+          "far": 0.0033333333333333335,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 339,
+          "wrong": 0,
+          "false": 14,
+          "idle_false": 0,
+          "correct_rate": 0.678,
+          "wrong_rate": 0.0,
+          "far": 0.023333333333333334,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 419,
+          "wrong": 0,
+          "false": 15,
+          "idle_false": 0,
+          "correct_rate": 0.838,
+          "wrong_rate": 0.0,
+          "far": 0.025,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 4,
+      "h": 2,
+      "known": 400,
+      "unknown": 600,
+      "idle": 0,
+      "eligible": 853,
+      "changed_head": 301,
+      "changed_decisions": 238,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 377,
+          "wrong": 2,
+          "false": 474,
+          "idle_false": 0,
+          "correct_rate": 0.9425,
+          "wrong_rate": 0.005,
+          "far": 0.79,
+          "idle_far": null
+        },
+        "host_plus_distance": {
+          "correct": 367,
+          "wrong": 2,
+          "false": 465,
+          "idle_false": 0,
+          "correct_rate": 0.9175,
+          "wrong_rate": 0.005,
+          "far": 0.775,
+          "idle_far": null
+        },
+        "proposed_plus_distance": {
+          "correct": 371,
+          "wrong": 1,
+          "false": 246,
+          "idle_false": 0,
+          "correct_rate": 0.9275,
+          "wrong_rate": 0.0025,
+          "far": 0.41,
+          "idle_far": null
+        },
+        "distance": {
+          "correct": 377,
+          "wrong": 0,
+          "false": 319,
+          "idle_false": 0,
+          "correct_rate": 0.9425,
+          "wrong_rate": 0.0,
+          "far": 0.5316666666666666,
+          "idle_far": null
+        },
+        "proposed_head": {
+          "correct": 370,
+          "wrong": 2,
+          "false": 308,
+          "idle_false": 0,
+          "correct_rate": 0.925,
+          "wrong_rate": 0.005,
+          "far": 0.5133333333333333,
+          "idle_far": null
+        },
+        "host_head": {
+          "correct": 347,
+          "wrong": 2,
+          "false": 474,
+          "idle_false": 0,
+          "correct_rate": 0.8675,
+          "wrong_rate": 0.005,
+          "far": 0.79,
+          "idle_far": null
+        }
+      }
+    },
+    {
+      "case": 4,
+      "h": 3,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "eligible": 967,
+      "changed_head": 354,
+      "changed_decisions": 64,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 456,
+          "wrong": 31,
+          "false": 480,
+          "idle_false": 0,
+          "correct_rate": 0.912,
+          "wrong_rate": 0.062,
+          "far": 0.8,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 435,
+          "wrong": 31,
+          "false": 461,
+          "idle_false": 0,
+          "correct_rate": 0.87,
+          "wrong_rate": 0.062,
+          "far": 0.7683333333333333,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 456,
+          "wrong": 31,
+          "false": 452,
+          "idle_false": 0,
+          "correct_rate": 0.912,
+          "wrong_rate": 0.062,
+          "far": 0.7533333333333333,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 456,
+          "wrong": 31,
+          "false": 374,
+          "idle_false": 0,
+          "correct_rate": 0.912,
+          "wrong_rate": 0.062,
+          "far": 0.6233333333333333,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 456,
+          "wrong": 31,
+          "false": 449,
+          "idle_false": 0,
+          "correct_rate": 0.912,
+          "wrong_rate": 0.062,
+          "far": 0.7483333333333333,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 429,
+          "wrong": 31,
+          "false": 476,
+          "idle_false": 0,
+          "correct_rate": 0.858,
+          "wrong_rate": 0.062,
+          "far": 0.7933333333333333,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 4,
+      "h": 4,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "eligible": 575,
+      "changed_head": 313,
+      "changed_decisions": 29,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 351,
+          "wrong": 18,
+          "false": 206,
+          "idle_false": 0,
+          "correct_rate": 0.702,
+          "wrong_rate": 0.036,
+          "far": 0.3433333333333333,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 231,
+          "wrong": 0,
+          "false": 3,
+          "idle_false": 0,
+          "correct_rate": 0.462,
+          "wrong_rate": 0.0,
+          "far": 0.005,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 212,
+          "wrong": 0,
+          "false": 3,
+          "idle_false": 0,
+          "correct_rate": 0.424,
+          "wrong_rate": 0.0,
+          "far": 0.005,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 210,
+          "wrong": 0,
+          "false": 1,
+          "idle_false": 0,
+          "correct_rate": 0.42,
+          "wrong_rate": 0.0,
+          "far": 0.0016666666666666668,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 308,
+          "wrong": 15,
+          "false": 142,
+          "idle_false": 0,
+          "correct_rate": 0.616,
+          "wrong_rate": 0.03,
+          "far": 0.23666666666666666,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 343,
+          "wrong": 18,
+          "false": 206,
+          "idle_false": 0,
+          "correct_rate": 0.686,
+          "wrong_rate": 0.036,
+          "far": 0.3433333333333333,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 4,
+      "h": 5,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "eligible": 925,
+      "changed_head": 372,
+      "changed_decisions": 133,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 488,
+          "wrong": 0,
+          "false": 436,
+          "idle_false": 1,
+          "correct_rate": 0.976,
+          "wrong_rate": 0.0,
+          "far": 0.7266666666666667,
+          "idle_far": 0.01
+        },
+        "host_plus_distance": {
+          "correct": 481,
+          "wrong": 0,
+          "false": 384,
+          "idle_false": 1,
+          "correct_rate": 0.962,
+          "wrong_rate": 0.0,
+          "far": 0.64,
+          "idle_far": 0.01
+        },
+        "proposed_plus_distance": {
+          "correct": 486,
+          "wrong": 0,
+          "false": 334,
+          "idle_false": 1,
+          "correct_rate": 0.972,
+          "wrong_rate": 0.0,
+          "far": 0.5566666666666666,
+          "idle_far": 0.01
+        },
+        "distance": {
+          "correct": 488,
+          "wrong": 0,
+          "false": 347,
+          "idle_false": 0,
+          "correct_rate": 0.976,
+          "wrong_rate": 0.0,
+          "far": 0.5783333333333334,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 486,
+          "wrong": 0,
+          "false": 340,
+          "idle_false": 1,
+          "correct_rate": 0.972,
+          "wrong_rate": 0.0,
+          "far": 0.5666666666666667,
+          "idle_far": 0.01
+        },
+        "host_head": {
+          "correct": 468,
+          "wrong": 0,
+          "false": 434,
+          "idle_false": 1,
+          "correct_rate": 0.936,
+          "wrong_rate": 0.0,
+          "far": 0.7233333333333334,
+          "idle_far": 0.01
+        }
+      }
+    },
+    {
+      "case": 4,
+      "h": 6,
+      "known": 500,
+      "unknown": 500,
+      "idle": 100,
+      "eligible": 516,
+      "changed_head": 203,
+      "changed_decisions": 70,
+      "class_support": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 371,
+          "wrong": 6,
+          "false": 139,
+          "idle_false": 0,
+          "correct_rate": 0.742,
+          "wrong_rate": 0.012,
+          "far": 0.278,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 336,
+          "wrong": 1,
+          "false": 103,
+          "idle_false": 0,
+          "correct_rate": 0.672,
+          "wrong_rate": 0.002,
+          "far": 0.206,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 347,
+          "wrong": 0,
+          "false": 101,
+          "idle_false": 0,
+          "correct_rate": 0.694,
+          "wrong_rate": 0.0,
+          "far": 0.202,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 314,
+          "wrong": 0,
+          "false": 50,
+          "idle_false": 0,
+          "correct_rate": 0.628,
+          "wrong_rate": 0.0,
+          "far": 0.1,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 357,
+          "wrong": 5,
+          "false": 120,
+          "idle_false": 0,
+          "correct_rate": 0.714,
+          "wrong_rate": 0.01,
+          "far": 0.24,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 340,
+          "wrong": 6,
+          "false": 139,
+          "idle_false": 0,
+          "correct_rate": 0.68,
+          "wrong_rate": 0.012,
+          "far": 0.278,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 5,
+      "h": 1,
+      "known": 600,
+      "unknown": 500,
+      "idle": 100,
+      "eligible": 714,
+      "changed_head": 264,
+      "changed_decisions": 105,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 503,
+          "wrong": 5,
+          "false": 206,
+          "idle_false": 0,
+          "correct_rate": 0.8383333333333334,
+          "wrong_rate": 0.008333333333333333,
+          "far": 0.412,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 485,
+          "wrong": 2,
+          "false": 139,
+          "idle_false": 0,
+          "correct_rate": 0.8083333333333333,
+          "wrong_rate": 0.0033333333333333335,
+          "far": 0.278,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 497,
+          "wrong": 2,
+          "false": 92,
+          "idle_false": 0,
+          "correct_rate": 0.8283333333333334,
+          "wrong_rate": 0.0033333333333333335,
+          "far": 0.184,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 480,
+          "wrong": 0,
+          "false": 131,
+          "idle_false": 0,
+          "correct_rate": 0.8,
+          "wrong_rate": 0.0,
+          "far": 0.262,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 462,
+          "wrong": 4,
+          "false": 93,
+          "idle_false": 0,
+          "correct_rate": 0.77,
+          "wrong_rate": 0.006666666666666667,
+          "far": 0.186,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 438,
+          "wrong": 5,
+          "false": 191,
+          "idle_false": 0,
+          "correct_rate": 0.73,
+          "wrong_rate": 0.008333333333333333,
+          "far": 0.382,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 5,
+      "h": 2,
+      "known": 500,
+      "unknown": 500,
+      "idle": 0,
+      "eligible": 771,
+      "changed_head": 248,
+      "changed_decisions": 123,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 489,
+          "wrong": 5,
+          "false": 277,
+          "idle_false": 0,
+          "correct_rate": 0.978,
+          "wrong_rate": 0.01,
+          "far": 0.554,
+          "idle_far": null
+        },
+        "host_plus_distance": {
+          "correct": 485,
+          "wrong": 4,
+          "false": 247,
+          "idle_false": 0,
+          "correct_rate": 0.97,
+          "wrong_rate": 0.008,
+          "far": 0.494,
+          "idle_far": null
+        },
+        "proposed_plus_distance": {
+          "correct": 459,
+          "wrong": 1,
+          "false": 167,
+          "idle_false": 0,
+          "correct_rate": 0.918,
+          "wrong_rate": 0.002,
+          "far": 0.334,
+          "idle_far": null
+        },
+        "distance": {
+          "correct": 479,
+          "wrong": 0,
+          "false": 125,
+          "idle_false": 0,
+          "correct_rate": 0.958,
+          "wrong_rate": 0.0,
+          "far": 0.25,
+          "idle_far": null
+        },
+        "proposed_head": {
+          "correct": 454,
+          "wrong": 2,
+          "false": 174,
+          "idle_false": 0,
+          "correct_rate": 0.908,
+          "wrong_rate": 0.004,
+          "far": 0.348,
+          "idle_far": null
+        },
+        "host_head": {
+          "correct": 484,
+          "wrong": 4,
+          "false": 257,
+          "idle_false": 0,
+          "correct_rate": 0.968,
+          "wrong_rate": 0.008,
+          "far": 0.514,
+          "idle_far": null
+        }
+      }
+    },
+    {
+      "case": 5,
+      "h": 3,
+      "known": 600,
+      "unknown": 500,
+      "idle": 100,
+      "eligible": 937,
+      "changed_head": 393,
+      "changed_decisions": 148,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 434,
+          "wrong": 110,
+          "false": 393,
+          "idle_false": 0,
+          "correct_rate": 0.7233333333333334,
+          "wrong_rate": 0.18333333333333332,
+          "far": 0.786,
+          "idle_far": 0.0
+        },
+        "host_plus_distance": {
+          "correct": 424,
+          "wrong": 100,
+          "false": 327,
+          "idle_false": 0,
+          "correct_rate": 0.7066666666666667,
+          "wrong_rate": 0.16666666666666666,
+          "far": 0.654,
+          "idle_far": 0.0
+        },
+        "proposed_plus_distance": {
+          "correct": 429,
+          "wrong": 110,
+          "false": 302,
+          "idle_false": 0,
+          "correct_rate": 0.715,
+          "wrong_rate": 0.18333333333333332,
+          "far": 0.604,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 433,
+          "wrong": 110,
+          "false": 374,
+          "idle_false": 0,
+          "correct_rate": 0.7216666666666667,
+          "wrong_rate": 0.18333333333333332,
+          "far": 0.748,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 428,
+          "wrong": 110,
+          "false": 306,
+          "idle_false": 0,
+          "correct_rate": 0.7133333333333334,
+          "wrong_rate": 0.18333333333333332,
+          "far": 0.612,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 413,
+          "wrong": 84,
+          "false": 310,
+          "idle_false": 0,
+          "correct_rate": 0.6883333333333334,
+          "wrong_rate": 0.14,
+          "far": 0.62,
+          "idle_far": 0.0
+        }
+      }
+    },
+    {
+      "case": 5,
+      "h": 4,
+      "known": 600,
+      "unknown": 500,
+      "idle": 100,
+      "eligible": 1182,
+      "changed_head": 601,
+      "changed_decisions": 755,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 500,
+          "wrong": 82,
+          "false": 500,
+          "idle_false": 100,
+          "correct_rate": 0.8333333333333334,
+          "wrong_rate": 0.13666666666666666,
+          "far": 1.0,
+          "idle_far": 1.0
+        },
+        "host_plus_distance": {
+          "correct": 496,
+          "wrong": 79,
+          "false": 500,
+          "idle_false": 100,
+          "correct_rate": 0.8266666666666667,
+          "wrong_rate": 0.13166666666666665,
+          "far": 1.0,
+          "idle_far": 1.0
+        },
+        "proposed_plus_distance": {
+          "correct": 298,
+          "wrong": 0,
+          "false": 124,
+          "idle_false": 0,
+          "correct_rate": 0.49666666666666665,
+          "wrong_rate": 0.0,
+          "far": 0.248,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 275,
+          "wrong": 0,
+          "false": 145,
+          "idle_false": 65,
+          "correct_rate": 0.4583333333333333,
+          "wrong_rate": 0.0,
+          "far": 0.29,
+          "idle_far": 0.65
+        },
+        "proposed_head": {
+          "correct": 405,
+          "wrong": 50,
+          "false": 291,
+          "idle_false": 0,
+          "correct_rate": 0.675,
+          "wrong_rate": 0.08333333333333333,
+          "far": 0.582,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 499,
+          "wrong": 82,
+          "false": 500,
+          "idle_false": 100,
+          "correct_rate": 0.8316666666666667,
+          "wrong_rate": 0.13666666666666666,
+          "far": 1.0,
+          "idle_far": 1.0
+        }
+      }
+    },
+    {
+      "case": 5,
+      "h": 5,
+      "known": 600,
+      "unknown": 500,
+      "idle": 100,
+      "eligible": 1056,
+      "changed_head": 454,
+      "changed_decisions": 82,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 552,
+          "wrong": 5,
+          "false": 488,
+          "idle_false": 11,
+          "correct_rate": 0.92,
+          "wrong_rate": 0.008333333333333333,
+          "far": 0.976,
+          "idle_far": 0.11
+        },
+        "host_plus_distance": {
+          "correct": 547,
+          "wrong": 5,
+          "false": 463,
+          "idle_false": 3,
+          "correct_rate": 0.9116666666666666,
+          "wrong_rate": 0.008333333333333333,
+          "far": 0.926,
+          "idle_far": 0.03
+        },
+        "proposed_plus_distance": {
+          "correct": 550,
+          "wrong": 4,
+          "false": 417,
+          "idle_false": 1,
+          "correct_rate": 0.9166666666666666,
+          "wrong_rate": 0.006666666666666667,
+          "far": 0.834,
+          "idle_far": 0.01
+        },
+        "distance": {
+          "correct": 552,
+          "wrong": 4,
+          "false": 486,
+          "idle_false": 11,
+          "correct_rate": 0.92,
+          "wrong_rate": 0.006666666666666667,
+          "far": 0.972,
+          "idle_far": 0.11
+        },
+        "proposed_head": {
+          "correct": 550,
+          "wrong": 4,
+          "false": 417,
+          "idle_false": 1,
+          "correct_rate": 0.9166666666666666,
+          "wrong_rate": 0.006666666666666667,
+          "far": 0.834,
+          "idle_far": 0.01
+        },
+        "host_head": {
+          "correct": 538,
+          "wrong": 5,
+          "false": 462,
+          "idle_false": 2,
+          "correct_rate": 0.8966666666666666,
+          "wrong_rate": 0.008333333333333333,
+          "far": 0.924,
+          "idle_far": 0.02
+        }
+      }
+    },
+    {
+      "case": 5,
+      "h": 6,
+      "known": 600,
+      "unknown": 400,
+      "idle": 100,
+      "eligible": 563,
+      "changed_head": 199,
+      "changed_decisions": 89,
+      "class_support": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "arms": {
+        "blanket": {
+          "correct": 369,
+          "wrong": 24,
+          "false": 169,
+          "idle_false": 1,
+          "correct_rate": 0.615,
+          "wrong_rate": 0.04,
+          "far": 0.4225,
+          "idle_far": 0.01
+        },
+        "host_plus_distance": {
+          "correct": 350,
+          "wrong": 13,
+          "false": 97,
+          "idle_false": 1,
+          "correct_rate": 0.5833333333333334,
+          "wrong_rate": 0.021666666666666667,
+          "far": 0.2425,
+          "idle_far": 0.01
+        },
+        "proposed_plus_distance": {
+          "correct": 334,
+          "wrong": 8,
+          "false": 66,
+          "idle_false": 0,
+          "correct_rate": 0.5566666666666666,
+          "wrong_rate": 0.013333333333333334,
+          "far": 0.165,
+          "idle_far": 0.0
+        },
+        "distance": {
+          "correct": 309,
+          "wrong": 2,
+          "false": 48,
+          "idle_false": 0,
+          "correct_rate": 0.515,
+          "wrong_rate": 0.0033333333333333335,
+          "far": 0.12,
+          "idle_far": 0.0
+        },
+        "proposed_head": {
+          "correct": 348,
+          "wrong": 16,
+          "false": 107,
+          "idle_false": 0,
+          "correct_rate": 0.58,
+          "wrong_rate": 0.02666666666666667,
+          "far": 0.2675,
+          "idle_far": 0.0
+        },
+        "host_head": {
+          "correct": 367,
+          "wrong": 24,
+          "false": 163,
+          "idle_false": 1,
+          "correct_rate": 0.6116666666666667,
+          "wrong_rate": 0.04,
+          "far": 0.4075,
+          "idle_far": 0.01
+        }
+      }
+    }
+  ],
+  "primary": {
+    "rates": {
+      "blanket": {
+        "correct_rate": 0.8884166666666666,
+        "wrong_rate": 0.023000000000000003,
+        "far": 0.3752222222222222
+      },
+      "host_plus_distance": {
+        "correct_rate": 0.8395833333333332,
+        "wrong_rate": 0.010916666666666667,
+        "far": 0.2927222222222223
+      },
+      "proposed_plus_distance": {
+        "correct_rate": 0.8379166666666666,
+        "wrong_rate": 0.010166666666666666,
+        "far": 0.19294444444444447
+      },
+      "distance": {
+        "correct_rate": 0.8119166666666667,
+        "wrong_rate": 0.006583333333333333,
+        "far": 0.2273333333333334
+      },
+      "proposed_head": {
+        "correct_rate": 0.8423333333333334,
+        "wrong_rate": 0.01725,
+        "far": 0.22133333333333335
+      },
+      "host_head": {
+        "correct_rate": 0.85425,
+        "wrong_rate": 0.02266666666666667,
+        "far": 0.35761111111111116
+      }
+    },
+    "comparison": {
+      "blanket": {
+        "correct_rate": {
+          "paired": [
+            -0.04800000000000004,
+            -0.0050000000000000044,
+            -0.03599999999999992,
+            -0.136,
+            -0.008000000000000007,
+            -0.06999999999999995
+          ],
+          "mean": -0.05049999999999999,
+          "wins": 0,
+          "worst": -0.136
+        },
+        "wrong_rate": {
+          "paired": [
+            0.0,
+            -0.005,
+            -0.004,
+            -0.066,
+            0.0,
+            -0.002
+          ],
+          "mean": -0.012833333333333335,
+          "wins": 4,
+          "worst": 0.0
+        },
+        "far": {
+          "paired": [
+            -0.010000000000000002,
+            -0.08999999999999997,
+            -0.2933333333333333,
+            -0.355,
+            -0.2833333333333333,
+            -0.062
+          ],
+          "mean": -0.1822777777777778,
+          "wins": 6,
+          "worst": -0.010000000000000002
+        }
+      },
+      "host_plus_distance": {
+        "correct_rate": {
+          "paired": [
+            0.01200000000000001,
+            0.0,
+            -0.02199999999999991,
+            -0.02200000000000002,
+            0.006000000000000005,
+            0.016000000000000014
+          ],
+          "mean": -0.0016666666666666496,
+          "wins": 3,
+          "worst": -0.02200000000000002
+        },
+        "wrong_rate": {
+          "paired": [
+            0.0,
+            -0.0024999999999999996,
+            0.0020000000000000018,
+            -0.008,
+            0.0,
+            0.004
+          ],
+          "mean": -0.0007499999999999995,
+          "wins": 2,
+          "worst": 0.004
+        },
+        "far": {
+          "paired": [
+            0.0,
+            -0.020000000000000018,
+            -0.1983333333333333,
+            -0.07166666666666668,
+            -0.2666666666666667,
+            -0.04200000000000001
+          ],
+          "mean": -0.0997777777777778,
+          "wins": 5,
+          "worst": 0.0
+        }
+      },
+      "distance": {
+        "correct_rate": {
+          "paired": [
+            -0.010000000000000009,
+            0.0,
+            0.006000000000000005,
+            0.026000000000000023,
+            -0.008000000000000007,
+            0.14200000000000002
+          ],
+          "mean": 0.026000000000000006,
+          "wins": 3,
+          "worst": -0.010000000000000009
+        },
+        "wrong_rate": {
+          "paired": [
+            0.0,
+            -0.0024999999999999996,
+            0.022,
+            0.0,
+            0.0,
+            0.002
+          ],
+          "mean": 0.003583333333333333,
+          "wins": 1,
+          "worst": 0.022
+        },
+        "far": {
+          "paired": [
+            0.0016666666666666635,
+            -0.06,
+            0.0,
+            -0.051666666666666666,
+            -0.09833333333333338,
+            0.001999999999999988
+          ],
+          "mean": -0.03438888888888889,
+          "wins": 3,
+          "worst": 0.001999999999999988
+        }
+      },
+      "proposed_head": {
+        "correct_rate": {
+          "paired": [
+            0.01200000000000001,
+            0.02750000000000008,
+            -0.0020000000000000018,
+            -0.02400000000000002,
+            0.010000000000000009,
+            -0.04999999999999993
+          ],
+          "mean": -0.0044166666666666425,
+          "wins": 3,
+          "worst": -0.04999999999999993
+        },
+        "wrong_rate": {
+          "paired": [
+            0.0,
+            -0.0024999999999999996,
+            -0.004,
+            -0.034,
+            0.0,
+            -0.002
+          ],
+          "mean": -0.007083333333333334,
+          "wins": 4,
+          "worst": 0.0
+        },
+        "far": {
+          "paired": [
+            0.0,
+            0.0,
+            -0.09499999999999997,
+            -0.05666666666666667,
+            -0.006666666666666654,
+            -0.01200000000000001
+          ],
+          "mean": -0.028388888888888884,
+          "wins": 4,
+          "worst": 0.0
+        }
+      },
+      "host_head": {
+        "correct_rate": {
+          "paired": [
+            0.025999999999999912,
+            0.020000000000000018,
+            -0.008000000000000007,
+            -0.10599999999999998,
+            0.02200000000000002,
+            -0.051999999999999935
+          ],
+          "mean": -0.016333333333333328,
+          "wins": 3,
+          "worst": -0.10599999999999998
+        },
+        "wrong_rate": {
+          "paired": [
+            0.0,
+            -0.005,
+            -0.004,
+            -0.064,
+            0.0,
+            -0.002
+          ],
+          "mean": -0.012500000000000002,
+          "wins": 4,
+          "worst": 0.0
+        },
+        "far": {
+          "paired": [
+            0.0,
+            -0.043333333333333335,
+            -0.27166666666666667,
+            -0.3333333333333333,
+            -0.28166666666666673,
+            -0.057999999999999996
+          ],
+          "mean": -0.16466666666666666,
+          "wins": 5,
+          "worst": 0.0
+        }
+      }
+    },
+    "wins_over_both": 3,
+    "gate": false
+  },
+  "transport": {
+    "rates": {
+      "blanket": {
+        "correct_rate": 0.8309166666666665,
+        "wrong_rate": 0.037203703703703704,
+        "far": 0.5613611111111111
+      },
+      "host_plus_distance": {
+        "correct_rate": 0.7796759259259259,
+        "wrong_rate": 0.0267037037037037,
+        "far": 0.45362037037037045
+      },
+      "proposed_plus_distance": {
+        "correct_rate": 0.7563796296296297,
+        "wrong_rate": 0.018953703703703705,
+        "far": 0.31477777777777777
+      },
+      "distance": {
+        "correct_rate": 0.7428611111111111,
+        "wrong_rate": 0.01762962962962963,
+        "far": 0.35309259259259257
+      },
+      "proposed_head": {
+        "correct_rate": 0.7825555555555556,
+        "wrong_rate": 0.03153703703703704,
+        "far": 0.37906481481481474
+      },
+      "host_head": {
+        "correct_rate": 0.795212962962963,
+        "wrong_rate": 0.03468518518518519,
+        "far": 0.5349907407407407
+      }
+    },
+    "comparison": {
+      "blanket": {
+        "correct_rate": {
+          "paired": [
+            -0.051999999999999824,
+            -0.02499999999999991,
+            -0.004777777777777881,
+            -0.24155555555555563,
+            -0.007777777777777883,
+            -0.11611111111111105
+          ],
+          "mean": -0.07453703703703703,
+          "wins": 0,
+          "worst": -0.24155555555555563
+        },
+        "wrong_rate": {
+          "paired": [
+            -0.0016666666666666663,
+            -0.004166666666666666,
+            -0.0006666666666666626,
+            -0.08422222222222221,
+            -0.0018888888888888896,
+            -0.01688888888888889
+          ],
+          "mean": -0.01825,
+          "wins": 6,
+          "worst": -0.0006666666666666626
+        },
+        "far": {
+          "paired": [
+            -0.1682222222222222,
+            -0.29533333333333334,
+            -0.13622222222222224,
+            -0.5706666666666667,
+            -0.18788888888888888,
+            -0.12116666666666667
+          ],
+          "mean": -0.24658333333333335,
+          "wins": 6,
+          "worst": -0.12116666666666667
+        }
+      },
+      "host_plus_distance": {
+        "correct_rate": {
+          "paired": [
+            -0.017999999999999794,
+            -0.010666666666666824,
+            0.018777777777777782,
+            -0.1299999999999999,
+            0.0043333333333333,
+            -0.004222222222222349
+          ],
+          "mean": -0.023296296296296298,
+          "wins": 2,
+          "worst": -0.1299999999999999
+        },
+        "wrong_rate": {
+          "paired": [
+            0.0,
+            -0.00283333333333333,
+            0.004888888888888887,
+            -0.04455555555555555,
+            -0.0005555555555555557,
+            -0.0034444444444444444
+          ],
+          "mean": -0.00775,
+          "wins": 4,
+          "worst": 0.004888888888888887
+        },
+        "far": {
+          "paired": [
+            -0.08577777777777779,
+            -0.2476666666666666,
+            -0.05666666666666664,
+            -0.33399999999999996,
+            -0.08177777777777784,
+            -0.027166666666666672
+          ],
+          "mean": -0.13884259259259257,
+          "wins": 6,
+          "worst": -0.027166666666666672
+        }
+      },
+      "distance": {
+        "correct_rate": {
+          "paired": [
+            -0.0032222222222220154,
+            -0.018333333333333424,
+            -0.000888888888888939,
+            0.06544444444444442,
+            -0.007777777777777883,
+            0.045888888888888923
+          ],
+          "mean": 0.013518518518518513,
+          "wins": 2,
+          "worst": -0.018333333333333424
+        },
+        "wrong_rate": {
+          "paired": [
+            0.001777777777777778,
+            0.001500000000000003,
+            0.0020000000000000018,
+            0.0,
+            -0.0006666666666666678,
+            0.003333333333333333
+          ],
+          "mean": 0.0013240740740740747,
+          "wins": 1,
+          "worst": 0.003333333333333333
+        },
+        "far": {
+          "paired": [
+            -0.04377777777777778,
+            -0.07455555555555549,
+            0.0025555555555555887,
+            -0.050111111111111106,
+            -0.11433333333333329,
+            0.05033333333333333
+          ],
+          "mean": -0.03831481481481478,
+          "wins": 4,
+          "worst": 0.05033333333333333
+        }
+      },
+      "proposed_head": {
+        "correct_rate": {
+          "paired": [
+            0.05277777777777792,
+            0.004166666666666541,
+            0.0038888888888888307,
+            -0.14811111111111108,
+            0.0013333333333332975,
+            -0.07111111111111112
+          ],
+          "mean": -0.026175925925925936,
+          "wins": 4,
+          "worst": -0.14811111111111108
+        },
+        "wrong_rate": {
+          "paired": [
+            -0.0011111111111111107,
+            -0.0014999999999999944,
+            0.0,
+            -0.060444444444444446,
+            -0.0006666666666666678,
+            -0.011777777777777776
+          ],
+          "mean": -0.01258333333333333,
+          "wins": 5,
+          "worst": 0.0
+        },
+        "far": {
+          "paired": [
+            0.004333333333333328,
+            -0.04244444444444434,
+            -0.01488888888888884,
+            -0.25355555555555553,
+            -0.025000000000000022,
+            -0.05416666666666667
+          ],
+          "mean": -0.06428703703703702,
+          "wins": 5,
+          "worst": 0.004333333333333328
+        }
+      },
+      "host_head": {
+        "correct_rate": {
+          "paired": [
+            0.014111111111111185,
+            0.012666666666666604,
+            0.039555555555555455,
+            -0.2336666666666667,
+            0.023333333333333206,
+            -0.08900000000000008
+          ],
+          "mean": -0.038833333333333386,
+          "wins": 4,
+          "worst": -0.2336666666666667
+        },
+        "wrong_rate": {
+          "paired": [
+            -0.0016666666666666663,
+            -0.003499999999999996,
+            0.013777777777777764,
+            -0.08422222222222221,
+            -0.0018888888888888896,
+            -0.01688888888888889
+          ],
+          "mean": -0.01573148148148148,
+          "wins": 5,
+          "worst": 0.013777777777777764
+        },
+        "far": {
+          "paired": [
+            -0.14933333333333335,
+            -0.2653333333333333,
+            -0.0775555555555556,
+            -0.5545555555555556,
+            -0.15833333333333333,
+            -0.1161666666666667
+          ],
+          "mean": -0.22021296296296297,
+          "wins": 6,
+          "worst": -0.0775555555555556
+        }
+      }
+    },
+    "wins_over_both": 4,
+    "gate": false
+  },
+  "wall_cpu": [
+    0.15750277903862298,
+    0.153686435
+  ]
+}
