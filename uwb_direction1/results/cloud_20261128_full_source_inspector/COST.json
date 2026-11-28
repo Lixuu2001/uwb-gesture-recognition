@@ -1,0 +1,39 @@
+{
+  "pilot": [
+    11.703567242017016,
+    19.133308751
+  ],
+  "stage1": [
+    733.8490123245865,
+    1214.8473563950001
+  ],
+  "stage2": [
+    232.72759650601074,
+    452.83822095000016
+  ],
+  "production": [
+    1042.3834420177154,
+    1805.054775391
+  ],
+  "replay": [
+    88.10026668081991,
+    160.61762862900002
+  ],
+  "learned_controls": [
+    323.6929592359811,
+    323.317191979
+  ],
+  "latency_check": [
+    1.9174208920449018,
+    2.5766118249999996
+  ],
+  "production_after_training": [
+    75.80683318711817,
+    137.36919804599972
+  ],
+  "total_timed_work": [
+    1467.7976560685784,
+    2310.699516575
+  ],
+  "units": "seconds [wall, process CPU]. Wall summed over tasks includes concurrent controls. Excludes input restoration, process start, audit, archive and network I/O."
+}

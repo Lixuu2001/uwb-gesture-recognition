@@ -1,3 +1,7 @@
+## 2026-11-28 — Stronger original host, same attached rejection module
+
+On the full-source, case-1 Inspector, the echo gate moved equal-person open-set classification rate (OSCR) from 67.21% to 69.23% (+2.02 percentage points, 5/6 people improved). Unknown false acceptance moved from 65.34% to 54.81%. Correctly accepted known gestures moved from 72.69% to 72.54%. The configuration met the preregistered spending rule. Native known top-1 reached 73.94%. Lock the existing gate and test its transport to the other four published known/unknown class partitions using identical original hosts per comparison. Treat any repeated-person evidence as developmental. [Paired results and controls](../results/cloud_20261128_full_source_inspector/RUN_REPORT.md)
+
 ## 2026-11-28 — Attach the distance signal to the original decision
 
 The user clarified that a new criterion should augment the existing system. The fitted module now takes the original predicted class and confidence plus a training-echo distance. A six-user original Inspector integration run increased OSCR by 2.55 pp and reduced unknown false acceptance by 6.34 pp at a cost of 0.41 pp correctly accepted known gestures. Its short-training budget limits generalization. The original OSNN host gained 4.23 OSCR points; the frozen fixed-tail host had no coverage-point benefit. Evaluate a stronger original Inspector without searching the fusion rule on these users. [Paired report and implementation](../results/cloud_20261128_attached_distance/RUN_REPORT.md)
