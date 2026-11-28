@@ -1,3 +1,7 @@
+## 2026-11-28 — User broadens success to open-set and cross-person utility
+
+Prioritize measurable user-relevant gains under open-set or subject shift, including rejection and the cost to known gestures. Closed-set native top-1 improvement is optional. Six-person LOSO × five class splits completed. Absolute nearest distance reached 79.09% OSCR versus 77.09% for the distance ratio; unknown false acceptance fell 20.77 pp with 1.81 pp fewer known gestures correctly accepted. The preregistered second-person rule failed. Check transfer to a strong known-class-only encoder. [Study and controls](../results/cloud_20261128_open_person_support/RUN_REPORT.md)
+
 ## 2026-11-28 — Articulation observability and six-person clutter inverse
 
 The two-link simulation closed after matching range spread reduced ideal-observer discrimination to 56.09–63.02% at 20 dB. On 6,900 real gesture clips, causal inverse recognition reached 93.8823%, versus 93.9030% for the anti-causal control and 93.8432% for the matched GAP ridge. Both studies completed independent replay, private readback and a single score release. The next feasibility question is whether a sparse foreground can recover a moving echo without erasing a dwelling hand. [Simulation](../results/cloud_20261128_articulation/RUN_REPORT.md) · [Recognition and next evidence](../results/cloud_20261128_centered_inverse/RUN_REPORT.md)

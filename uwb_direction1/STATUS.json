@@ -3,7 +3,7 @@
   "timezone_client": "Asia/Shanghai",
   "repository": "Lixuu2001/uwb-gesture-recognition",
   "branch": "codex/uwb-direction1-cloud-20260930",
-  "state": "centered_inverse_six_person_and_articulation_simulation_closed",
+  "state": "open_set_loso_person_support_closed_absolute_distance_secondary_gain",
   "original_source_remote_commit": "c735e9454ba3d5168d931eb0158f2bb0fcf12808",
   "original_source_manifest_file_count": 789,
   "original_source_accessible_on_github": true,
@@ -15,7 +15,7 @@
   "paper_fulltext_review_complete": false,
   "background_training_running": false,
   "next_required_input": null,
-  "remaining_user_goal": "Find a materially different, literature-grounded contribution with reproducible cross-person gains.",
+  "remaining_user_goal": "Find reproducible gains on a well-motivated endpoint, including open-set rejection and cross-person utility; native closed-set accuracy gain is optional. Distinguish practical evidence from originality.",
   "original_source_files_in_cloud": 789,
   "original_source_complete_snapshot_in_cloud": true,
   "data_restore_sha256_verified": true,
@@ -32,7 +32,7 @@
   "cloud_continuation_automation_enabled": true,
   "cloud_continuation_frequency": "hourly",
   "direct_dot_handoff": false,
-  "latest_report": "results/cloud_20261128_centered_inverse/RUN_REPORT.md",
+  "latest_report": "results/cloud_20261128_open_person_support/RUN_REPORT.md",
   "latest_test_joint_kernel": [
     0.9380795454545455,
     0.9377121212121213
@@ -63,7 +63,7 @@
   "signal_results_path": "/workspace/uwb-circular-runs-20260930",
   "background_training_observed_unix": 1794272490.943695,
   "background_training_pid": null,
-  "background_training_status_note": "Both new studies completed, independently replayed, privately read back and jointly scored within study. No training running.",
+  "background_training_status_note": "Five open-set partitions crossed with six held people complete and scored. No training running.",
   "signal_protocol_commit": "d9f80720f46f83e61c3b2da68dedbdd3d422f6f7",
   "signal_protocol_sha256": "3c5b74ea244899c53677f397995bb50d25daa268d94f846400696e59b4d71476",
   "signal_checkpoint_observed": {
@@ -133,7 +133,7 @@
   "moment_guided_private_backup_file_id": "101EUg3JZQ6dfT_zh5lVOK6H_MUha9xlb",
   "moment_guided_private_backup_verified": true,
   "moment_guided_private_backup_sha256": "e6e05f1c00051533cfc87d52d721adfb9d96201affdc9b5a4de32556c083814d",
-  "next_candidate": "Freeze a moving-versus-dwelling planted echo test of per-clip low-rank and sparse separation on training-person empty recordings. An analytic pulse fixture exposed a failure case for the sparse-only readout. No human recognition or separation run launched for this lead.",
+  "next_candidate": "Independently test whether absolute support distance retains an open-set advantage on a stronger encoder fitted exclusively to known gestures of each source fold; compare OSNN and MSP and record the known coverage tradeoff.",
   "last_completed_update_utc": "2026-11-09T03:01:22.887556+00:00",
   "latest_environment_preflight": {
     "observed_at_utc": "2026-11-02T11:06:42.648917+00:00",
