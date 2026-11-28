@@ -3,7 +3,7 @@ import hashlib
 import tarfile
 import numpy as np
 from benchmark import ARMS,ARCHIVE,HERE,ROOT,TRAINED,previous,read,sha,write
-from prefix_worker import HOST
+from prefix_worker import HOST,IDS
 
 
 def archive_check(case,h):
@@ -55,6 +55,7 @@ def main():
         for name,expected in {**freeze['files'],'freeze.json':sha(ROOT/'freeze.json')}.items():
             assert sha(ROOT/name)==expected==hashlib.sha256(tar.extractfile(name).read()).hexdigest()
     (ROOT/'release_once.lock').touch(exist_ok=False)
+    assert sha(IDS)==freeze['inputs']['ids']
     rows=[]
     for h in range(1,7):
         with np.load(ROOT/f'fold{h}.npz') as f:
@@ -68,7 +69,14 @@ def main():
             replay_equal=all(np.array_equal(f[a+'1_aux'],f[a+'2_aux']) for a in ARMS)
             valid=all(np.isfinite(f[f'{a}{j}_aux']).all() for a in ARMS for j in (1,2))
             gap=f['bound1_aux']-f['full1_aux']
-            rows.append(dict(person=h,n=n,skipped=int(skipped.sum()),skip_rate=float(skipped.mean()),
+            with np.load(IDS) as manifest:
+                held=manifest['users']==h
+                np.testing.assert_array_equal(manifest['ids'][held],f['ids'])
+                y=manifest['labels'][held]
+            known=np.isin(y,[1,4,5,7,10])
+            strata={key:dict(n=int(mask.sum()),skipped=int((skipped & mask).sum()))
+                    for key,mask in [('known_active',known),('unknown',(y!=11)&~known),('idle',y==11)]}
+            rows.append(dict(person=h,n=n,strata=strata,skipped=int(skipped.sum()),skip_rate=float(skipped.mean()),
                 idle_shortcuts=int(f['idle1_aux'].sum()),cpu_seconds=cpu,wall_seconds=wall,
                 cpu_ms={k:v*1000/n for k,v in cpu.items()},wall_ms={k:v*1000/n for k,v in wall.items()},
                 saving_vs_faster=1-cpu['bound']/min(cpu['full'],cpu['idle']),saving_vs_full=1-cpu['bound']/cpu['full'],
