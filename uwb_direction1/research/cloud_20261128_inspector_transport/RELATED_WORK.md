@@ -1,0 +1,9 @@
+# Evidence relevant to the echo rejection module
+
+Eom, Jeon and Jeong separate known-gesture classification from deep inspection in impulse UWB. The present experiment uses the project's three-view implementation of this workflow, extended at its output. The paper's architecture and the project's bounded training schedule have different budgets. [Eom et al., IEEE Internet of Things Journal, 2025](https://doi.org/10.1109/JIOT.2025.3556901)
+
+Stadelmayer et al. studied distance-based out-of-distribution detection in radar hand gestures and found that the composition of the known classes affected detection. This motivates holding the gate fixed and including every remaining published vocabulary. [Stadelmayer et al., IEEE RWS, 2023](https://cris.fau.de/publications/292081324/)
+
+Janjua et al.'s JEDAN combines autoencoder reconstruction error and distance to learned class centroids for radar gesture rejection. This is a direct radar-domain precedent for using two complementary scores, including distance. NNGuide provides an additional precedent for adding neighbor evidence to a frozen host. The distinctive empirical question here is whether nearest support in fixed time–range energy and correlation descriptors improves an existing Inspector under subject and vocabulary changes. These literature records alone cannot establish priority for the exact construction. The JEDAN figures use different data and operating conditions. [JEDAN, IEEE Access, 2024](https://cris.fau.de/publications/334416966/) · [NNGuide and pinned implementation](../cloud_20261128_full_source_inspector/COMPARATORS.md)
+
+This check used institutional abstracts for the radar papers and the previously inspected author implementation for NNGuide. The study directly evaluates NNGuide; it includes no measured JEDAN comparison.
