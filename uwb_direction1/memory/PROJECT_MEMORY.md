@@ -1,3 +1,7 @@
+## 2026-11-28 — Articulation observability and six-person clutter inverse
+
+The two-link simulation closed after matching range spread reduced ideal-observer discrimination to 56.09–63.02% at 20 dB. On 6,900 real gesture clips, causal inverse recognition reached 93.8823%, versus 93.9030% for the anti-causal control and 93.8432% for the matched GAP ridge. Both studies completed independent replay, private readback and a single score release. The next feasibility question is whether a sparse foreground can recover a moving echo without erasing a dwelling hand. [Simulation](../results/cloud_20261128_articulation/RUN_REPORT.md) · [Recognition and next evidence](../results/cloud_20261128_centered_inverse/RUN_REPORT.md)
+
 ## 2026-11-28 — Local reference recognition and cross-person conjunctions
 
 The same-frame local range reference achieved 93.9944% vs 94.1114% with a time-averaged local reference and 93.9899% with a frame-wide reference. Four-source-person worst-person rule selection reached 64.89% vs 66.93% for single conditions alone. Both configurations closed. [Reports and next candidate](../results/cloud_20261128_local_reference/RUN_REPORT.md)

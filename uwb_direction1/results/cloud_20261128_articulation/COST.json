@@ -1,0 +1,30 @@
+{
+  "pilot": {
+    "wall_cpu": [
+      0.15174649888649583,
+      0.151754108
+    ],
+    "geometries_per_split": 16
+  },
+  "production": {
+    "wall_cpu": [
+      1.7592774850782007,
+      1.753544173
+    ],
+    "geometries_per_split": 256
+  },
+  "replay": {
+    "wall_cpu": [
+      1.799299217062071,
+      1.7932514780000002
+    ],
+    "geometries_per_split": 256
+  },
+  "admission": {
+    "projected": [
+      26.069859955459833,
+      26.07016432
+    ],
+    "limit": 600
+  }
+}
