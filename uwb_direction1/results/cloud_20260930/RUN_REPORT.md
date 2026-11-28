@@ -1,3 +1,7 @@
+## 2026-11-28 — Training-record influence transfers for squared loss, recognition configuration closed
+
+Source-only exact case deletion had an adjusted correlation of 0.1389 across two recipient people, positive in 6/6 training pairs. Guided removal lowered proxy loss by 0.01985 relative to keeping all examples. On 6,900 held clips the guided GAP readout reached 93.8407%, versus 93.8432% with all records, 2 wins / 3 ties / 1 loss. Both stages passed reproduction and private byte checks. No new validated recognition contribution. Synthetic time-series pretraining is the next lead. Direct MantisPlus weight retrieval returned HTTP 403. [Full report](../cloud_20261128_recipient_influence/RUN_REPORT.md)
+
 ## 2026-11-28 — Separated range-band sparse prediction closed
 
 On 880 real clips from four training people, three-exemplar OMP reached 35.8145 normalized waveform error. One exemplar reached 15.0420, rank-three regression 1.6567 and zero prediction 1.0000. All four people lost against these three controls. The paired dictionary beat within-gesture target exchange for 3/4 people. The source gate failed. Independent replay and private readback completed. No new recognition score. The next lead is transfer of exact training-example deletion effects between source people. [Full report](../cloud_20261128_separated_bands/RUN_REPORT.md)
