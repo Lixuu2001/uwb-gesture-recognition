@@ -76,7 +76,7 @@ def main():
     clean,corrupt=[averages[state]["competitor"] for state in ("clean","corrupt")]
     write(OUT/"SUMMARY.json",dict(means=averages,by_person=by_person,by_case=by_case,paired=paired,rows=rows,
             detection=corrupt["localized"]>=.60 and clean["false_delete"]<=.10,
-            practical=clears("ordinary",.01) and np.mean(paired["clean"]["ordinary"])>=-.005,
+            practical=clears("ordinary",.01) and bool(np.mean(paired["clean"]["ordinary"])>=-.005),
             specificity=all(clears(a,.005) for a in ("medoid","blind","within"))))
 
 
