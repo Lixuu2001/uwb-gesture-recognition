@@ -97,7 +97,7 @@ def evaluate(f,truth):
     stats['stratified']=dict(rmse=float(np.sqrt(stratvar)))
     known=np.isin(labels,f['base'])&(labels!=11)
     return dict(n=len(ids),errors=int(sum(err)),true_fraction=float(target),methods=stats,
-                wrong_known=int(np.sum(err[known])),unknown=int(sum(~np.isin(labels,f['base']))),
+                wrong_known=int(np.sum(err[known])),unknown=int(np.sum((~np.isin(labels,f['base']))&(labels!=11))),
                 idle=int(sum(labels==11)),support=np.bincount(labels,minlength=12).tolist())
 
 
