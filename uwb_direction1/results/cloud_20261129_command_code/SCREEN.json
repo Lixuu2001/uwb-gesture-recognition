@@ -1,0 +1,142 @@
+{
+  "person": 3,
+  "anchors": 50,
+  "common": 50,
+  "active_support": {
+    "1": 100,
+    "4": 100,
+    "5": 100,
+    "7": 100,
+    "10": 100
+  },
+  "per_class_anchors": {
+    "1": 10,
+    "4": 10,
+    "5": 10,
+    "7": 10,
+    "10": 10
+  },
+  "arms": {
+    "repeat": {
+      "available": 50,
+      "correct": 36,
+      "missing": 0,
+      "correct_common": 36,
+      "wrong_common": 1,
+      "known_rate": 0.72,
+      "lower": 0.72,
+      "upper": 0.72,
+      "same_unknown": {
+        "n": 300,
+        "issued": 0,
+        "rate": 0.0
+      },
+      "different_unknown": {
+        "n": 300,
+        "issued": 0,
+        "rate": 0.0
+      },
+      "unknown_known": {
+        "n": 240,
+        "issued": 1,
+        "rate": 0.004166666666666667
+      },
+      "idle": {
+        "n": 50,
+        "issued": 0,
+        "rate": 0.0
+      }
+    },
+    "delimiter": {
+      "available": 50,
+      "correct": 40,
+      "missing": 0,
+      "correct_common": 40,
+      "wrong_common": 4,
+      "known_rate": 0.8,
+      "lower": 0.8,
+      "upper": 0.8,
+      "same_unknown": {
+        "n": 300,
+        "issued": 0,
+        "rate": 0.0
+      },
+      "different_unknown": {
+        "n": 300,
+        "issued": 0,
+        "rate": 0.0
+      },
+      "unknown_known": {
+        "n": 240,
+        "issued": 0,
+        "rate": 0.0
+      },
+      "idle": {
+        "n": 50,
+        "issued": 0,
+        "rate": 0.0
+      }
+    },
+    "cyclic": {
+      "available": 50,
+      "correct": 32,
+      "missing": 0,
+      "correct_common": 32,
+      "wrong_common": 0,
+      "known_rate": 0.64,
+      "lower": 0.64,
+      "upper": 0.64,
+      "same_unknown": {
+        "n": 300,
+        "issued": 0,
+        "rate": 0.0
+      },
+      "different_unknown": {
+        "n": 300,
+        "issued": 0,
+        "rate": 0.0
+      },
+      "unknown_known": {
+        "n": 240,
+        "issued": 1,
+        "rate": 0.004166666666666667
+      },
+      "idle": {
+        "n": 50,
+        "issued": 0,
+        "rate": 0.0
+      }
+    },
+    "designed": {
+      "available": 50,
+      "correct": 33,
+      "missing": 0,
+      "correct_common": 33,
+      "wrong_common": 0,
+      "known_rate": 0.66,
+      "lower": 0.66,
+      "upper": 0.66,
+      "same_unknown": {
+        "n": 300,
+        "issued": 0,
+        "rate": 0.0
+      },
+      "different_unknown": {
+        "n": 300,
+        "issued": 0,
+        "rate": 0.0
+      },
+      "unknown_known": {
+        "n": 240,
+        "issued": 1,
+        "rate": 0.004166666666666667
+      },
+      "idle": {
+        "n": 50,
+        "issued": 0,
+        "rate": 0.0
+      }
+    }
+  },
+  "pass_screen": false
+}

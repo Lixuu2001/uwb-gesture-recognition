@@ -1,0 +1,22 @@
+# Two-gesture dispatch on the frozen open-set recognizer
+
+A command-specific second gesture correctly released **33 of 50** intended commands in the preregistered source screen. Repeating the command released **36**, and using a single shared confirmation gesture released **40**. The primary false-release comparison had no room for a measured improvement. Repetition already issued zero commands on the 300 repeated-unknown pairs. The protocol closed this configuration at the screen. No held fold was scored for this module. [Preregistration](../../research/cloud_20261129_command_code/PROTOCOL.md) · [Exact screen counts](SCREEN.json)
+
+| Two movements per attempt | Correct command / 50 | Wrong command / 50 | Silent / 50 | Same unknown / 300 | Distinct unknowns / 300 | Unknown then known / 240 | Idle pairs / 50 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Repeat first gesture | 36 | 1 | 13 | 0 | 0 | 1 | 0 |
+| Shared confirmation gesture | 40 | 4 | 6 | 0 | 0 | 0 | 0 |
+| Fixed cycle | 32 | 0 | 18 | 0 | 0 | 1 | 0 |
+| Source-designed confirmation | 33 | 0 | 17 | 0 | 0 | 1 | 0 |
+
+The last four columns count false commands. In the intentional trials all arms had the same 50 first movements, ten for each active command. The paired second recording depended on the gesture requested by that arm. All five commands had full support. The four arms saw identical negative pairs. No recording was reused within a given scenario and arm. Cross-scenario reuse means the columns should not be added as independent trials. These were pairs of recorded clips. Real two-movement completion time, recall of the code and continuous false activations per hour remain unmeasured.
+
+The adapter holds the original Inspector + JEDAN output until the second gesture. Only a matching active confirmation releases the pending command. The five active IDs in order were 1, 4, 5, 7 and 10. The designed second IDs were 7, 5, 10, 1 and 4. The shared gesture was 1. The design used 480 annotated active recordings from people 4–6. The policy screen used person 3, whose recordings had previously been available to the original recognizer during training. It tests source feasibility. The correct-release floor of 40% was satisfied, but strict improvement in repeated-unknown false release was not. An observed 0/300 does not establish a population rate of zero. No configuration was selected from the comparison, and people 7–8 were excluded. [Adapter](../../research/cloud_20261129_command_code/commands.py) · [Codebook](MAPS.json)
+
+Source inference, fitting and screen evaluation took 16.40 s wall and 16.35 s CPU after input verification. The private archive contains the individual fitting and screen IDs, native predictions, confusion matrix, maps and all pair assignments. A raw readback matched all 10,190 bytes. A separate audit verified the stored hashes, assignment objectives and per-arm outcomes. [Cost](COST.json) · [Archive manifest](FREEZE.json) · [Private readback receipt](PRIVATE_READBACK.json) · [Independent audit](../../research/cloud_20261129_command_code/audit.py)
+
+Delimiter gestures have precedent in mobile interaction. DoubleFlip studied a physical delimiter and real incidental motion. Its results cannot supply a false-trigger rate for paired UWB clips. The current screen supplies neither a practical advantage for the designed code nor evidence of method priority. [Ruiz and Li, DoubleFlip](https://www.ruizlab.org/publications/doubleflip-a-motion-gesture-delimiter-for-mobile-interaction/)
+
+## Next research question
+
+Can the frozen recognizer recover from a receiver that delivers the three radar streams in the wrong order? A receiver-side module could compare per-stream range profiles from a small unlabeled startup batch against source templates and reorder the inputs once. Compare with the received order and a scalar-energy template, including correctly wired inputs. Separate startup and command evaluation IDs, report the calibration cost, and compare both correct known releases and unknown false commands. Sensor-location inference already has precedent. The same-corpus view study establishes a reason to examine directional differences. Synthetic stream reordering would specifically test a wiring fault under fixed physical acquisition. [Kunze et al., sensor-location recognition](https://www.dfki.de/en/web/research/projects-and-publications/publication/6534) · [Earlier same-corpus view review](../cloud_20261010_view_symmetry_fulltext/RUN_REPORT.md)
