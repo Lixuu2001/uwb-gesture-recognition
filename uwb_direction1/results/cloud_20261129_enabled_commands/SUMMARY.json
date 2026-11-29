@@ -1,0 +1,3970 @@
+{
+  "rows": {
+    "case2_held1": {
+      "clips": 1200,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        1,
+        4,
+        5,
+        7,
+        10
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 6000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1240,
+            "enabled_wrong": 68,
+            "accuracy": 10932,
+            "disabled": 204,
+            "unknown": 104,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.62,
+            "macro": 0.62,
+            "enabled_wrong": 0.034,
+            "accuracy": 0.911,
+            "disabled": 0.068,
+            "unknown": 0.017333333333333333,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1397,
+            "enabled_wrong": 115,
+            "accuracy": 8869,
+            "disabled": 2268,
+            "unknown": 260,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.6985,
+            "macro": 0.6984999999999999,
+            "enabled_wrong": 0.0575,
+            "accuracy": 0.7390833333333333,
+            "disabled": 0.756,
+            "unknown": 0.043333333333333335,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1444,
+            "enabled_wrong": 68,
+            "accuracy": 8916,
+            "disabled": 2268,
+            "unknown": 260,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.722,
+            "macro": 0.722,
+            "enabled_wrong": 0.034,
+            "accuracy": 0.743,
+            "disabled": 0.756,
+            "unknown": 0.043333333333333335,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1444,
+            "enabled_wrong": 68,
+            "accuracy": 11118,
+            "disabled": 204,
+            "unknown": 122,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.722,
+            "macro": 0.722,
+            "enabled_wrong": 0.034,
+            "accuracy": 0.9265,
+            "disabled": 0.068,
+            "unknown": 0.02033333333333333,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1417,
+            "enabled_wrong": 68,
+            "accuracy": 11094,
+            "disabled": 204,
+            "unknown": 119,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.7085,
+            "macro": 0.7085,
+            "enabled_wrong": 0.034,
+            "accuracy": 0.9245,
+            "disabled": 0.068,
+            "unknown": 0.019833333333333335,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case2_held2": {
+      "clips": 1000,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "active": [
+        1,
+        4,
+        5,
+        7,
+        10
+      ],
+      "opportunities": {
+        "enabled": 1600,
+        "disabled": 2400,
+        "unknown": 6000,
+        "idle": 0
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1432,
+            "enabled_wrong": 39,
+            "accuracy": 8875,
+            "disabled": 117,
+            "unknown": 840,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.895,
+            "macro": 0.895,
+            "enabled_wrong": 0.024375,
+            "accuracy": 0.8875,
+            "disabled": 0.04875,
+            "unknown": 0.14,
+            "idle": null
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1529,
+            "enabled_wrong": 59,
+            "accuracy": 5447,
+            "disabled": 2382,
+            "unknown": 2100,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.955625,
+            "macro": 0.955625,
+            "enabled_wrong": 0.036875,
+            "accuracy": 0.5447,
+            "disabled": 0.9925,
+            "unknown": 0.35,
+            "idle": null
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1545,
+            "enabled_wrong": 43,
+            "accuracy": 5463,
+            "disabled": 2382,
+            "unknown": 2100,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.965625,
+            "macro": 0.965625,
+            "enabled_wrong": 0.026875,
+            "accuracy": 0.5463,
+            "disabled": 0.9925,
+            "unknown": 0.35,
+            "idle": null
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1543,
+            "enabled_wrong": 39,
+            "accuracy": 8605,
+            "disabled": 123,
+            "unknown": 1215,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.964375,
+            "macro": 0.964375,
+            "enabled_wrong": 0.024375,
+            "accuracy": 0.8605,
+            "disabled": 0.05125,
+            "unknown": 0.2025,
+            "idle": null
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1495,
+            "enabled_wrong": 39,
+            "accuracy": 8782,
+            "disabled": 117,
+            "unknown": 996,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.934375,
+            "macro": 0.934375,
+            "enabled_wrong": 0.024375,
+            "accuracy": 0.8782,
+            "disabled": 0.04875,
+            "unknown": 0.166,
+            "idle": null
+          }
+        }
+      }
+    },
+    "case2_held3": {
+      "clips": 1200,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        1,
+        4,
+        5,
+        7,
+        10
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 6000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1488,
+            "enabled_wrong": 122,
+            "accuracy": 9754,
+            "disabled": 366,
+            "unknown": 1368,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.744,
+            "macro": 0.744,
+            "enabled_wrong": 0.061,
+            "accuracy": 0.8128333333333333,
+            "disabled": 0.122,
+            "unknown": 0.228,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1796,
+            "enabled_wrong": 180,
+            "accuracy": 5412,
+            "disabled": 2964,
+            "unknown": 3420,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.898,
+            "macro": 0.898,
+            "enabled_wrong": 0.09,
+            "accuracy": 0.451,
+            "disabled": 0.988,
+            "unknown": 0.57,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1852,
+            "enabled_wrong": 124,
+            "accuracy": 5468,
+            "disabled": 2964,
+            "unknown": 3420,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.926,
+            "macro": 0.9259999999999999,
+            "enabled_wrong": 0.062,
+            "accuracy": 0.45566666666666666,
+            "disabled": 0.988,
+            "unknown": 0.57,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1812,
+            "enabled_wrong": 124,
+            "accuracy": 9285,
+            "disabled": 376,
+            "unknown": 2151,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.906,
+            "macro": 0.906,
+            "enabled_wrong": 0.062,
+            "accuracy": 0.77375,
+            "disabled": 0.12533333333333332,
+            "unknown": 0.3585,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1761,
+            "enabled_wrong": 123,
+            "accuracy": 9590,
+            "disabled": 374,
+            "unknown": 1797,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.8805,
+            "macro": 0.8805,
+            "enabled_wrong": 0.0615,
+            "accuracy": 0.7991666666666667,
+            "disabled": 0.12466666666666666,
+            "unknown": 0.2995,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case2_held4": {
+      "clips": 1200,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        1,
+        4,
+        5,
+        7,
+        10
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 6000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1516,
+            "enabled_wrong": 100,
+            "accuracy": 10128,
+            "disabled": 300,
+            "unknown": 1088,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.758,
+            "macro": 0.7580000000000001,
+            "enabled_wrong": 0.05,
+            "accuracy": 0.844,
+            "disabled": 0.1,
+            "unknown": 0.18133333333333335,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1765,
+            "enabled_wrong": 151,
+            "accuracy": 6171,
+            "disabled": 2874,
+            "unknown": 2720,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.8825,
+            "macro": 0.8825,
+            "enabled_wrong": 0.0755,
+            "accuracy": 0.51425,
+            "disabled": 0.958,
+            "unknown": 0.4533333333333333,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1761,
+            "enabled_wrong": 155,
+            "accuracy": 6167,
+            "disabled": 2874,
+            "unknown": 2720,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.8805,
+            "macro": 0.8805,
+            "enabled_wrong": 0.0775,
+            "accuracy": 0.5139166666666667,
+            "disabled": 0.958,
+            "unknown": 0.4533333333333333,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1693,
+            "enabled_wrong": 108,
+            "accuracy": 9842,
+            "disabled": 328,
+            "unknown": 1523,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.8465,
+            "macro": 0.8465000000000001,
+            "enabled_wrong": 0.054,
+            "accuracy": 0.8201666666666667,
+            "disabled": 0.10933333333333334,
+            "unknown": 0.25383333333333336,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1612,
+            "enabled_wrong": 100,
+            "accuracy": 10224,
+            "disabled": 300,
+            "unknown": 1088,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.806,
+            "macro": 0.806,
+            "enabled_wrong": 0.05,
+            "accuracy": 0.852,
+            "disabled": 0.1,
+            "unknown": 0.18133333333333335,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case2_held5": {
+      "clips": 1200,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        1,
+        4,
+        5,
+        7,
+        10
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 6000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1296,
+            "enabled_wrong": 132,
+            "accuracy": 9252,
+            "disabled": 396,
+            "unknown": 1648,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.648,
+            "macro": 0.648,
+            "enabled_wrong": 0.066,
+            "accuracy": 0.771,
+            "disabled": 0.132,
+            "unknown": 0.27466666666666667,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1643,
+            "enabled_wrong": 181,
+            "accuracy": 4787,
+            "disabled": 2736,
+            "unknown": 4120,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.8215,
+            "macro": 0.8215,
+            "enabled_wrong": 0.0905,
+            "accuracy": 0.39891666666666664,
+            "disabled": 0.912,
+            "unknown": 0.6866666666666666,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1692,
+            "enabled_wrong": 132,
+            "accuracy": 4836,
+            "disabled": 2736,
+            "unknown": 4120,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.846,
+            "macro": 0.8459999999999999,
+            "enabled_wrong": 0.066,
+            "accuracy": 0.403,
+            "disabled": 0.912,
+            "unknown": 0.6866666666666666,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1692,
+            "enabled_wrong": 132,
+            "accuracy": 9099,
+            "disabled": 396,
+            "unknown": 2197,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.846,
+            "macro": 0.8459999999999999,
+            "enabled_wrong": 0.066,
+            "accuracy": 0.75825,
+            "disabled": 0.132,
+            "unknown": 0.36616666666666664,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1686,
+            "enabled_wrong": 132,
+            "accuracy": 9414,
+            "disabled": 396,
+            "unknown": 1876,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.843,
+            "macro": 0.843,
+            "enabled_wrong": 0.066,
+            "accuracy": 0.7845,
+            "disabled": 0.132,
+            "unknown": 0.31266666666666665,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case2_held6": {
+      "clips": 1100,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        1,
+        4,
+        5,
+        7,
+        10
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 5000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1340,
+            "enabled_wrong": 96,
+            "accuracy": 9756,
+            "disabled": 288,
+            "unknown": 296,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.67,
+            "macro": 0.67,
+            "enabled_wrong": 0.048,
+            "accuracy": 0.8869090909090909,
+            "disabled": 0.096,
+            "unknown": 0.0592,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1522,
+            "enabled_wrong": 202,
+            "accuracy": 7196,
+            "disabled": 2586,
+            "unknown": 740,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.761,
+            "macro": 0.761,
+            "enabled_wrong": 0.101,
+            "accuracy": 0.6541818181818182,
+            "disabled": 0.862,
+            "unknown": 0.148,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1628,
+            "enabled_wrong": 96,
+            "accuracy": 7302,
+            "disabled": 2586,
+            "unknown": 740,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.814,
+            "macro": 0.8139999999999998,
+            "enabled_wrong": 0.048,
+            "accuracy": 0.6638181818181819,
+            "disabled": 0.862,
+            "unknown": 0.148,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1628,
+            "enabled_wrong": 96,
+            "accuracy": 9954,
+            "disabled": 297,
+            "unknown": 377,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.814,
+            "macro": 0.8139999999999998,
+            "enabled_wrong": 0.048,
+            "accuracy": 0.9049090909090909,
+            "disabled": 0.099,
+            "unknown": 0.0754,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1511,
+            "enabled_wrong": 96,
+            "accuracy": 9924,
+            "disabled": 291,
+            "unknown": 296,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.7555,
+            "macro": 0.7555,
+            "enabled_wrong": 0.048,
+            "accuracy": 0.9021818181818182,
+            "disabled": 0.097,
+            "unknown": 0.0592,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case3_held1": {
+      "clips": 1200,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 6000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1312,
+            "enabled_wrong": 141,
+            "accuracy": 9801,
+            "disabled": 423,
+            "unknown": 1088,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.656,
+            "macro": 0.6559999999999999,
+            "enabled_wrong": 0.0705,
+            "accuracy": 0.81675,
+            "disabled": 0.141,
+            "unknown": 0.18133333333333335,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1628,
+            "enabled_wrong": 248,
+            "accuracy": 6094,
+            "disabled": 2814,
+            "unknown": 2720,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.814,
+            "macro": 0.8139999999999998,
+            "enabled_wrong": 0.124,
+            "accuracy": 0.5078333333333334,
+            "disabled": 0.938,
+            "unknown": 0.4533333333333333,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1735,
+            "enabled_wrong": 141,
+            "accuracy": 6201,
+            "disabled": 2814,
+            "unknown": 2720,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.8675,
+            "macro": 0.8674999999999999,
+            "enabled_wrong": 0.0705,
+            "accuracy": 0.51675,
+            "disabled": 0.938,
+            "unknown": 0.4533333333333333,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1732,
+            "enabled_wrong": 141,
+            "accuracy": 9573,
+            "disabled": 423,
+            "unknown": 1736,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.866,
+            "macro": 0.866,
+            "enabled_wrong": 0.0705,
+            "accuracy": 0.79775,
+            "disabled": 0.141,
+            "unknown": 0.28933333333333333,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1687,
+            "enabled_wrong": 141,
+            "accuracy": 10047,
+            "disabled": 423,
+            "unknown": 1217,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.8435,
+            "macro": 0.8434999999999999,
+            "enabled_wrong": 0.0705,
+            "accuracy": 0.83725,
+            "disabled": 0.141,
+            "unknown": 0.20283333333333334,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case3_held2": {
+      "clips": 1000,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "active": [
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 5000,
+        "idle": 0
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1504,
+            "enabled_wrong": 120,
+            "accuracy": 7860,
+            "disabled": 360,
+            "unknown": 1284,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.752,
+            "macro": 0.752,
+            "enabled_wrong": 0.06,
+            "accuracy": 0.786,
+            "disabled": 0.12,
+            "unknown": 0.2568,
+            "idle": null
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1740,
+            "enabled_wrong": 244,
+            "accuracy": 3554,
+            "disabled": 2976,
+            "unknown": 3210,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.87,
+            "macro": 0.8699999999999999,
+            "enabled_wrong": 0.122,
+            "accuracy": 0.3554,
+            "disabled": 0.992,
+            "unknown": 0.642,
+            "idle": null
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1847,
+            "enabled_wrong": 137,
+            "accuracy": 3661,
+            "disabled": 2976,
+            "unknown": 3210,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.9235,
+            "macro": 0.9235,
+            "enabled_wrong": 0.0685,
+            "accuracy": 0.3661,
+            "disabled": 0.992,
+            "unknown": 0.642,
+            "idle": null
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1774,
+            "enabled_wrong": 130,
+            "accuracy": 7617,
+            "disabled": 374,
+            "unknown": 1783,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.887,
+            "macro": 0.8869999999999999,
+            "enabled_wrong": 0.065,
+            "accuracy": 0.7617,
+            "disabled": 0.12466666666666666,
+            "unknown": 0.3566,
+            "idle": null
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1798,
+            "enabled_wrong": 120,
+            "accuracy": 8079,
+            "disabled": 360,
+            "unknown": 1359,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.899,
+            "macro": 0.899,
+            "enabled_wrong": 0.06,
+            "accuracy": 0.8079,
+            "disabled": 0.12,
+            "unknown": 0.2718,
+            "idle": null
+          }
+        }
+      }
+    },
+    "case3_held3": {
+      "clips": 1200,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 6000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 772,
+            "enabled_wrong": 112,
+            "accuracy": 9728,
+            "disabled": 336,
+            "unknown": 708,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.386,
+            "macro": 0.386,
+            "enabled_wrong": 0.056,
+            "accuracy": 0.8106666666666666,
+            "disabled": 0.112,
+            "unknown": 0.118,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1061,
+            "enabled_wrong": 159,
+            "accuracy": 7461,
+            "disabled": 1830,
+            "unknown": 1770,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.5305,
+            "macro": 0.5305000000000001,
+            "enabled_wrong": 0.0795,
+            "accuracy": 0.62175,
+            "disabled": 0.61,
+            "unknown": 0.295,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1096,
+            "enabled_wrong": 124,
+            "accuracy": 7496,
+            "disabled": 1830,
+            "unknown": 1770,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.548,
+            "macro": 0.548,
+            "enabled_wrong": 0.062,
+            "accuracy": 0.6246666666666667,
+            "disabled": 0.61,
+            "unknown": 0.295,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1090,
+            "enabled_wrong": 113,
+            "accuracy": 9615,
+            "disabled": 341,
+            "unknown": 1134,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.545,
+            "macro": 0.545,
+            "enabled_wrong": 0.0565,
+            "accuracy": 0.80125,
+            "disabled": 0.11366666666666667,
+            "unknown": 0.189,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1036,
+            "enabled_wrong": 112,
+            "accuracy": 9959,
+            "disabled": 336,
+            "unknown": 741,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.518,
+            "macro": 0.518,
+            "enabled_wrong": 0.056,
+            "accuracy": 0.8299166666666666,
+            "disabled": 0.112,
+            "unknown": 0.1235,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case3_held4": {
+      "clips": 1200,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 6000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1484,
+            "enabled_wrong": 126,
+            "accuracy": 9218,
+            "disabled": 378,
+            "unknown": 1888,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.742,
+            "macro": 0.742,
+            "enabled_wrong": 0.063,
+            "accuracy": 0.7681666666666667,
+            "disabled": 0.126,
+            "unknown": 0.31466666666666665,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1813,
+            "enabled_wrong": 175,
+            "accuracy": 4111,
+            "disabled": 2982,
+            "unknown": 4720,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.9065,
+            "macro": 0.9065,
+            "enabled_wrong": 0.0875,
+            "accuracy": 0.34258333333333335,
+            "disabled": 0.994,
+            "unknown": 0.7866666666666666,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1838,
+            "enabled_wrong": 150,
+            "accuracy": 4136,
+            "disabled": 2982,
+            "unknown": 4720,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.919,
+            "macro": 0.9189999999999999,
+            "enabled_wrong": 0.075,
+            "accuracy": 0.3446666666666667,
+            "disabled": 0.994,
+            "unknown": 0.7866666666666666,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1817,
+            "enabled_wrong": 136,
+            "accuracy": 8229,
+            "disabled": 473,
+            "unknown": 3115,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.9085,
+            "macro": 0.9085000000000001,
+            "enabled_wrong": 0.068,
+            "accuracy": 0.68575,
+            "disabled": 0.15766666666666668,
+            "unknown": 0.5191666666666667,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1733,
+            "enabled_wrong": 126,
+            "accuracy": 9161,
+            "disabled": 378,
+            "unknown": 2194,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.8665,
+            "macro": 0.8664999999999999,
+            "enabled_wrong": 0.063,
+            "accuracy": 0.7634166666666666,
+            "disabled": 0.126,
+            "unknown": 0.36566666666666664,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case3_held5": {
+      "clips": 1200,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 6000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1156,
+            "enabled_wrong": 194,
+            "accuracy": 8750,
+            "disabled": 582,
+            "unknown": 1824,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.578,
+            "macro": 0.5780000000000001,
+            "enabled_wrong": 0.097,
+            "accuracy": 0.7291666666666666,
+            "disabled": 0.194,
+            "unknown": 0.304,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1618,
+            "enabled_wrong": 314,
+            "accuracy": 4160,
+            "disabled": 2898,
+            "unknown": 4560,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.809,
+            "macro": 0.8089999999999999,
+            "enabled_wrong": 0.157,
+            "accuracy": 0.3466666666666667,
+            "disabled": 0.966,
+            "unknown": 0.76,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1735,
+            "enabled_wrong": 197,
+            "accuracy": 4277,
+            "disabled": 2898,
+            "unknown": 4560,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.8675,
+            "macro": 0.8675,
+            "enabled_wrong": 0.0985,
+            "accuracy": 0.35641666666666666,
+            "disabled": 0.966,
+            "unknown": 0.76,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1722,
+            "enabled_wrong": 195,
+            "accuracy": 8605,
+            "disabled": 584,
+            "unknown": 2533,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.861,
+            "macro": 0.861,
+            "enabled_wrong": 0.0975,
+            "accuracy": 0.7170833333333333,
+            "disabled": 0.19466666666666665,
+            "unknown": 0.4221666666666667,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1720,
+            "enabled_wrong": 195,
+            "accuracy": 8730,
+            "disabled": 584,
+            "unknown": 2406,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.86,
+            "macro": 0.86,
+            "enabled_wrong": 0.0975,
+            "accuracy": 0.7275,
+            "disabled": 0.19466666666666665,
+            "unknown": 0.401,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case3_held6": {
+      "clips": 1100,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 5000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 772,
+            "enabled_wrong": 103,
+            "accuracy": 9355,
+            "disabled": 309,
+            "unknown": 108,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.386,
+            "macro": 0.386,
+            "enabled_wrong": 0.0515,
+            "accuracy": 0.8504545454545455,
+            "disabled": 0.103,
+            "unknown": 0.0216,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1030,
+            "enabled_wrong": 154,
+            "accuracy": 7984,
+            "disabled": 1776,
+            "unknown": 270,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.515,
+            "macro": 0.515,
+            "enabled_wrong": 0.077,
+            "accuracy": 0.7258181818181818,
+            "disabled": 0.592,
+            "unknown": 0.054,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1071,
+            "enabled_wrong": 113,
+            "accuracy": 8025,
+            "disabled": 1776,
+            "unknown": 270,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.5355,
+            "macro": 0.5355,
+            "enabled_wrong": 0.0565,
+            "accuracy": 0.7295454545454545,
+            "disabled": 0.592,
+            "unknown": 0.054,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1060,
+            "enabled_wrong": 104,
+            "accuracy": 9599,
+            "disabled": 311,
+            "unknown": 150,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.53,
+            "macro": 0.53,
+            "enabled_wrong": 0.052,
+            "accuracy": 0.8726363636363637,
+            "disabled": 0.10366666666666667,
+            "unknown": 0.03,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 814,
+            "enabled_wrong": 103,
+            "accuracy": 9391,
+            "disabled": 309,
+            "unknown": 114,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.407,
+            "macro": 0.40700000000000003,
+            "enabled_wrong": 0.0515,
+            "accuracy": 0.8537272727272728,
+            "disabled": 0.103,
+            "unknown": 0.0228,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case4_held1": {
+      "clips": 1200,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        0,
+        1,
+        7,
+        8,
+        10
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 6000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1284,
+            "enabled_wrong": 104,
+            "accuracy": 10912,
+            "disabled": 312,
+            "unknown": 60,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.642,
+            "macro": 0.642,
+            "enabled_wrong": 0.052,
+            "accuracy": 0.9093333333333333,
+            "disabled": 0.104,
+            "unknown": 0.01,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1505,
+            "enabled_wrong": 195,
+            "accuracy": 8805,
+            "disabled": 2550,
+            "unknown": 150,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.7525,
+            "macro": 0.7525000000000001,
+            "enabled_wrong": 0.0975,
+            "accuracy": 0.73375,
+            "disabled": 0.85,
+            "unknown": 0.025,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1596,
+            "enabled_wrong": 104,
+            "accuracy": 8896,
+            "disabled": 2550,
+            "unknown": 150,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.798,
+            "macro": 0.798,
+            "enabled_wrong": 0.052,
+            "accuracy": 0.7413333333333333,
+            "disabled": 0.85,
+            "unknown": 0.025,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1596,
+            "enabled_wrong": 104,
+            "accuracy": 11221,
+            "disabled": 312,
+            "unknown": 63,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.798,
+            "macro": 0.798,
+            "enabled_wrong": 0.052,
+            "accuracy": 0.9350833333333334,
+            "disabled": 0.104,
+            "unknown": 0.0105,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1410,
+            "enabled_wrong": 104,
+            "accuracy": 11038,
+            "disabled": 312,
+            "unknown": 60,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.705,
+            "macro": 0.705,
+            "enabled_wrong": 0.052,
+            "accuracy": 0.9198333333333333,
+            "disabled": 0.104,
+            "unknown": 0.01,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case4_held2": {
+      "clips": 1000,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "active": [
+        0,
+        1,
+        7,
+        8,
+        10
+      ],
+      "opportunities": {
+        "enabled": 1600,
+        "disabled": 2400,
+        "unknown": 6000,
+        "idle": 0
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1104,
+            "enabled_wrong": 103,
+            "accuracy": 7299,
+            "disabled": 309,
+            "unknown": 1896,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.69,
+            "macro": 0.69,
+            "enabled_wrong": 0.064375,
+            "accuracy": 0.7299,
+            "disabled": 0.12875,
+            "unknown": 0.316,
+            "idle": null
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1385,
+            "enabled_wrong": 131,
+            "accuracy": 2771,
+            "disabled": 2274,
+            "unknown": 4740,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.865625,
+            "macro": 0.8656250000000001,
+            "enabled_wrong": 0.081875,
+            "accuracy": 0.2771,
+            "disabled": 0.9475,
+            "unknown": 0.79,
+            "idle": null
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1413,
+            "enabled_wrong": 103,
+            "accuracy": 2799,
+            "disabled": 2274,
+            "unknown": 4740,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.883125,
+            "macro": 0.8831249999999999,
+            "enabled_wrong": 0.064375,
+            "accuracy": 0.2799,
+            "disabled": 0.9475,
+            "unknown": 0.79,
+            "idle": null
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1410,
+            "enabled_wrong": 103,
+            "accuracy": 7008,
+            "disabled": 312,
+            "unknown": 2490,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.88125,
+            "macro": 0.88125,
+            "enabled_wrong": 0.064375,
+            "accuracy": 0.7008,
+            "disabled": 0.13,
+            "unknown": 0.415,
+            "idle": null
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1407,
+            "enabled_wrong": 103,
+            "accuracy": 7392,
+            "disabled": 312,
+            "unknown": 2103,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.879375,
+            "macro": 0.879375,
+            "enabled_wrong": 0.064375,
+            "accuracy": 0.7392,
+            "disabled": 0.13,
+            "unknown": 0.3505,
+            "idle": null
+          }
+        }
+      }
+    },
+    "case4_held3": {
+      "clips": 1200,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        0,
+        1,
+        7,
+        8,
+        10
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 6000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1408,
+            "enabled_wrong": 135,
+            "accuracy": 9079,
+            "disabled": 405,
+            "unknown": 1920,
+            "idle": 4
+          },
+          "rates": {
+            "enabled": 0.704,
+            "macro": 0.704,
+            "enabled_wrong": 0.0675,
+            "accuracy": 0.7565833333333334,
+            "disabled": 0.135,
+            "unknown": 0.32,
+            "idle": 0.004
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1769,
+            "enabled_wrong": 179,
+            "accuracy": 4037,
+            "disabled": 2922,
+            "unknown": 4800,
+            "idle": 10
+          },
+          "rates": {
+            "enabled": 0.8845,
+            "macro": 0.8844999999999998,
+            "enabled_wrong": 0.0895,
+            "accuracy": 0.33641666666666664,
+            "disabled": 0.974,
+            "unknown": 0.8,
+            "idle": 0.01
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1808,
+            "enabled_wrong": 140,
+            "accuracy": 4076,
+            "disabled": 2922,
+            "unknown": 4800,
+            "idle": 10
+          },
+          "rates": {
+            "enabled": 0.904,
+            "macro": 0.9039999999999999,
+            "enabled_wrong": 0.07,
+            "accuracy": 0.3396666666666667,
+            "disabled": 0.974,
+            "unknown": 0.8,
+            "idle": 0.01
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1696,
+            "enabled_wrong": 140,
+            "accuracy": 8821,
+            "disabled": 409,
+            "unknown": 2462,
+            "idle": 4
+          },
+          "rates": {
+            "enabled": 0.848,
+            "macro": 0.8480000000000001,
+            "enabled_wrong": 0.07,
+            "accuracy": 0.7350833333333333,
+            "disabled": 0.13633333333333333,
+            "unknown": 0.4103333333333333,
+            "idle": 0.004
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1627,
+            "enabled_wrong": 139,
+            "accuracy": 8867,
+            "disabled": 413,
+            "unknown": 2343,
+            "idle": 4
+          },
+          "rates": {
+            "enabled": 0.8135,
+            "macro": 0.8135,
+            "enabled_wrong": 0.0695,
+            "accuracy": 0.7389166666666667,
+            "disabled": 0.13766666666666666,
+            "unknown": 0.3905,
+            "idle": 0.004
+          }
+        }
+      }
+    },
+    "case4_held4": {
+      "clips": 1200,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        0,
+        1,
+        7,
+        8,
+        10
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 6000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 764,
+            "enabled_wrong": 178,
+            "accuracy": 9406,
+            "disabled": 534,
+            "unknown": 824,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.382,
+            "macro": 0.382,
+            "enabled_wrong": 0.089,
+            "accuracy": 0.7838333333333334,
+            "disabled": 0.178,
+            "unknown": 0.13733333333333334,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1243,
+            "enabled_wrong": 233,
+            "accuracy": 6969,
+            "disabled": 2214,
+            "unknown": 2060,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.6215,
+            "macro": 0.6214999999999999,
+            "enabled_wrong": 0.1165,
+            "accuracy": 0.58075,
+            "disabled": 0.738,
+            "unknown": 0.3433333333333333,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1289,
+            "enabled_wrong": 187,
+            "accuracy": 7015,
+            "disabled": 2214,
+            "unknown": 2060,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.6445,
+            "macro": 0.6445000000000001,
+            "enabled_wrong": 0.0935,
+            "accuracy": 0.5845833333333333,
+            "disabled": 0.738,
+            "unknown": 0.3433333333333333,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1259,
+            "enabled_wrong": 184,
+            "accuracy": 9463,
+            "disabled": 561,
+            "unknown": 1235,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.6295,
+            "macro": 0.6295,
+            "enabled_wrong": 0.092,
+            "accuracy": 0.7885833333333333,
+            "disabled": 0.187,
+            "unknown": 0.20583333333333334,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1082,
+            "enabled_wrong": 178,
+            "accuracy": 9724,
+            "disabled": 534,
+            "unknown": 824,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.541,
+            "macro": 0.541,
+            "enabled_wrong": 0.089,
+            "accuracy": 0.8103333333333333,
+            "disabled": 0.178,
+            "unknown": 0.13733333333333334,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case4_held5": {
+      "clips": 1200,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        0,
+        1,
+        7,
+        8,
+        10
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 6000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1596,
+            "enabled_wrong": 89,
+            "accuracy": 9581,
+            "disabled": 267,
+            "unknown": 1744,
+            "idle": 4
+          },
+          "rates": {
+            "enabled": 0.798,
+            "macro": 0.798,
+            "enabled_wrong": 0.0445,
+            "accuracy": 0.7984166666666667,
+            "disabled": 0.089,
+            "unknown": 0.2906666666666667,
+            "idle": 0.004
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1819,
+            "enabled_wrong": 133,
+            "accuracy": 4521,
+            "disabled": 2928,
+            "unknown": 4360,
+            "idle": 10
+          },
+          "rates": {
+            "enabled": 0.9095,
+            "macro": 0.9094999999999999,
+            "enabled_wrong": 0.0665,
+            "accuracy": 0.37675,
+            "disabled": 0.976,
+            "unknown": 0.7266666666666667,
+            "idle": 0.01
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1863,
+            "enabled_wrong": 89,
+            "accuracy": 4565,
+            "disabled": 2928,
+            "unknown": 4360,
+            "idle": 10
+          },
+          "rates": {
+            "enabled": 0.9315,
+            "macro": 0.9315,
+            "enabled_wrong": 0.0445,
+            "accuracy": 0.3804166666666667,
+            "disabled": 0.976,
+            "unknown": 0.7266666666666667,
+            "idle": 0.01
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1863,
+            "enabled_wrong": 89,
+            "accuracy": 9357,
+            "disabled": 267,
+            "unknown": 2235,
+            "idle": 4
+          },
+          "rates": {
+            "enabled": 0.9315,
+            "macro": 0.9315,
+            "enabled_wrong": 0.0445,
+            "accuracy": 0.77975,
+            "disabled": 0.089,
+            "unknown": 0.3725,
+            "idle": 0.004
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1854,
+            "enabled_wrong": 89,
+            "accuracy": 9290,
+            "disabled": 267,
+            "unknown": 2293,
+            "idle": 4
+          },
+          "rates": {
+            "enabled": 0.927,
+            "macro": 0.9269999999999999,
+            "enabled_wrong": 0.0445,
+            "accuracy": 0.7741666666666667,
+            "disabled": 0.089,
+            "unknown": 0.38216666666666665,
+            "idle": 0.004
+          }
+        }
+      }
+    },
+    "case4_held6": {
+      "clips": 1100,
+      "menus": 10,
+      "support": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        0,
+        1,
+        7,
+        8,
+        10
+      ],
+      "opportunities": {
+        "enabled": 2000,
+        "disabled": 3000,
+        "unknown": 5000,
+        "idle": 1000
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1036,
+            "enabled_wrong": 118,
+            "accuracy": 9126,
+            "disabled": 354,
+            "unknown": 556,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.518,
+            "macro": 0.518,
+            "enabled_wrong": 0.059,
+            "accuracy": 0.8296363636363636,
+            "disabled": 0.118,
+            "unknown": 0.1112,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1359,
+            "enabled_wrong": 149,
+            "accuracy": 6707,
+            "disabled": 2262,
+            "unknown": 1390,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.6795,
+            "macro": 0.6795,
+            "enabled_wrong": 0.0745,
+            "accuracy": 0.6097272727272727,
+            "disabled": 0.754,
+            "unknown": 0.278,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1389,
+            "enabled_wrong": 119,
+            "accuracy": 6737,
+            "disabled": 2262,
+            "unknown": 1390,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.6945,
+            "macro": 0.6945,
+            "enabled_wrong": 0.0595,
+            "accuracy": 0.6124545454545455,
+            "disabled": 0.754,
+            "unknown": 0.278,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1387,
+            "enabled_wrong": 119,
+            "accuracy": 9220,
+            "disabled": 371,
+            "unknown": 796,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.6935,
+            "macro": 0.6935,
+            "enabled_wrong": 0.0595,
+            "accuracy": 0.8381818181818181,
+            "disabled": 0.12366666666666666,
+            "unknown": 0.1592,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1315,
+            "enabled_wrong": 118,
+            "accuracy": 9396,
+            "disabled": 354,
+            "unknown": 565,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.6575,
+            "macro": 0.6575,
+            "enabled_wrong": 0.059,
+            "accuracy": 0.8541818181818182,
+            "disabled": 0.118,
+            "unknown": 0.113,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case5_held1": {
+      "clips": 1200,
+      "menus": 15,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "opportunities": {
+        "enabled": 3000,
+        "disabled": 6000,
+        "unknown": 7500,
+        "idle": 1500
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1900,
+            "enabled_wrong": 128,
+            "accuracy": 15358,
+            "disabled": 512,
+            "unknown": 1030,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.6333333333333333,
+            "macro": 0.6333333333333333,
+            "enabled_wrong": 0.042666666666666665,
+            "accuracy": 0.8532222222222222,
+            "disabled": 0.08533333333333333,
+            "unknown": 0.13733333333333334,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 2375,
+            "enabled_wrong": 165,
+            "accuracy": 9205,
+            "disabled": 5080,
+            "unknown": 3090,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.7916666666666666,
+            "macro": 0.7916666666666666,
+            "enabled_wrong": 0.055,
+            "accuracy": 0.5113888888888889,
+            "disabled": 0.8466666666666667,
+            "unknown": 0.412,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 2409,
+            "enabled_wrong": 131,
+            "accuracy": 9239,
+            "disabled": 5080,
+            "unknown": 3090,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.803,
+            "macro": 0.8029999999999999,
+            "enabled_wrong": 0.043666666666666666,
+            "accuracy": 0.5132777777777778,
+            "disabled": 0.8466666666666667,
+            "unknown": 0.412,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 2392,
+            "enabled_wrong": 130,
+            "accuracy": 15288,
+            "disabled": 518,
+            "unknown": 1586,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.7973333333333333,
+            "macro": 0.7973333333333334,
+            "enabled_wrong": 0.043333333333333335,
+            "accuracy": 0.8493333333333334,
+            "disabled": 0.08633333333333333,
+            "unknown": 0.21146666666666666,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 2236,
+            "enabled_wrong": 128,
+            "accuracy": 15662,
+            "disabled": 512,
+            "unknown": 1062,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.7453333333333333,
+            "macro": 0.7453333333333334,
+            "enabled_wrong": 0.042666666666666665,
+            "accuracy": 0.8701111111111111,
+            "disabled": 0.08533333333333333,
+            "unknown": 0.1416,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case5_held2": {
+      "clips": 1000,
+      "menus": 15,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "active": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "opportunities": {
+        "enabled": 2500,
+        "disabled": 5000,
+        "unknown": 7500,
+        "idle": 0
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1745,
+            "enabled_wrong": 145,
+            "accuracy": 12280,
+            "disabled": 580,
+            "unknown": 1385,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.698,
+            "macro": 0.698,
+            "enabled_wrong": 0.058,
+            "accuracy": 0.8186666666666667,
+            "disabled": 0.116,
+            "unknown": 0.18466666666666667,
+            "idle": null
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 2090,
+            "enabled_wrong": 380,
+            "accuracy": 5495,
+            "disabled": 4940,
+            "unknown": 4155,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.836,
+            "macro": 0.836,
+            "enabled_wrong": 0.152,
+            "accuracy": 0.36633333333333334,
+            "disabled": 0.988,
+            "unknown": 0.554,
+            "idle": null
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 2321,
+            "enabled_wrong": 149,
+            "accuracy": 5726,
+            "disabled": 4940,
+            "unknown": 4155,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.9284,
+            "macro": 0.9283999999999999,
+            "enabled_wrong": 0.0596,
+            "accuracy": 0.3817333333333333,
+            "disabled": 0.988,
+            "unknown": 0.554,
+            "idle": null
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 2102,
+            "enabled_wrong": 145,
+            "accuracy": 12563,
+            "disabled": 580,
+            "unknown": 1459,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.8408,
+            "macro": 0.8408,
+            "enabled_wrong": 0.058,
+            "accuracy": 0.8375333333333334,
+            "disabled": 0.116,
+            "unknown": 0.19453333333333334,
+            "idle": null
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 2102,
+            "enabled_wrong": 145,
+            "accuracy": 12637,
+            "disabled": 580,
+            "unknown": 1385,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.8408,
+            "macro": 0.8408,
+            "enabled_wrong": 0.058,
+            "accuracy": 0.8424666666666667,
+            "disabled": 0.116,
+            "unknown": 0.18466666666666667,
+            "idle": null
+          }
+        }
+      }
+    },
+    "case5_held3": {
+      "clips": 1200,
+      "menus": 15,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "opportunities": {
+        "enabled": 3000,
+        "disabled": 6000,
+        "unknown": 7500,
+        "idle": 1500
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1560,
+            "enabled_wrong": 232,
+            "accuracy": 13667,
+            "disabled": 928,
+            "unknown": 1965,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.52,
+            "macro": 0.52,
+            "enabled_wrong": 0.07733333333333334,
+            "accuracy": 0.7592777777777778,
+            "disabled": 0.15466666666666667,
+            "unknown": 0.262,
+            "idle": 0.0
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 2165,
+            "enabled_wrong": 555,
+            "accuracy": 5830,
+            "disabled": 5440,
+            "unknown": 5895,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.7216666666666667,
+            "macro": 0.7216666666666667,
+            "enabled_wrong": 0.185,
+            "accuracy": 0.3238888888888889,
+            "disabled": 0.9066666666666666,
+            "unknown": 0.786,
+            "idle": 0.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 2319,
+            "enabled_wrong": 401,
+            "accuracy": 5984,
+            "disabled": 5440,
+            "unknown": 5895,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.773,
+            "macro": 0.773,
+            "enabled_wrong": 0.13366666666666666,
+            "accuracy": 0.33244444444444443,
+            "disabled": 0.9066666666666666,
+            "unknown": 0.786,
+            "idle": 0.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 2020,
+            "enabled_wrong": 309,
+            "accuracy": 13265,
+            "disabled": 1163,
+            "unknown": 2592,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.6733333333333333,
+            "macro": 0.6733333333333333,
+            "enabled_wrong": 0.103,
+            "accuracy": 0.7369444444444444,
+            "disabled": 0.19383333333333333,
+            "unknown": 0.3456,
+            "idle": 0.0
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1940,
+            "enabled_wrong": 309,
+            "accuracy": 13420,
+            "disabled": 1163,
+            "unknown": 2357,
+            "idle": 0
+          },
+          "rates": {
+            "enabled": 0.6466666666666666,
+            "macro": 0.6466666666666666,
+            "enabled_wrong": 0.103,
+            "accuracy": 0.7455555555555555,
+            "disabled": 0.19383333333333333,
+            "unknown": 0.3142666666666667,
+            "idle": 0.0
+          }
+        }
+      }
+    },
+    "case5_held4": {
+      "clips": 1200,
+      "menus": 15,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "opportunities": {
+        "enabled": 3000,
+        "disabled": 6000,
+        "unknown": 7500,
+        "idle": 1500
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1700,
+            "enabled_wrong": 242,
+            "accuracy": 12732,
+            "disabled": 968,
+            "unknown": 2500,
+            "idle": 500
+          },
+          "rates": {
+            "enabled": 0.5666666666666667,
+            "macro": 0.5666666666666667,
+            "enabled_wrong": 0.08066666666666666,
+            "accuracy": 0.7073333333333334,
+            "disabled": 0.16133333333333333,
+            "unknown": 0.3333333333333333,
+            "idle": 0.3333333333333333
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 2411,
+            "enabled_wrong": 499,
+            "accuracy": 2591,
+            "disabled": 5820,
+            "unknown": 7500,
+            "idle": 1500
+          },
+          "rates": {
+            "enabled": 0.8036666666666666,
+            "macro": 0.8036666666666666,
+            "enabled_wrong": 0.16633333333333333,
+            "accuracy": 0.14394444444444446,
+            "disabled": 0.97,
+            "unknown": 1.0,
+            "idle": 1.0
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 2546,
+            "enabled_wrong": 364,
+            "accuracy": 2726,
+            "disabled": 5820,
+            "unknown": 7500,
+            "idle": 1500
+          },
+          "rates": {
+            "enabled": 0.8486666666666667,
+            "macro": 0.8486666666666668,
+            "enabled_wrong": 0.12133333333333333,
+            "accuracy": 0.15144444444444444,
+            "disabled": 0.97,
+            "unknown": 1.0,
+            "idle": 1.0
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 2456,
+            "enabled_wrong": 280,
+            "accuracy": 11878,
+            "disabled": 1198,
+            "unknown": 3880,
+            "idle": 500
+          },
+          "rates": {
+            "enabled": 0.8186666666666667,
+            "macro": 0.8186666666666667,
+            "enabled_wrong": 0.09333333333333334,
+            "accuracy": 0.6598888888888889,
+            "disabled": 0.19966666666666666,
+            "unknown": 0.5173333333333333,
+            "idle": 0.3333333333333333
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1944,
+            "enabled_wrong": 242,
+            "accuracy": 12896,
+            "disabled": 968,
+            "unknown": 2580,
+            "idle": 500
+          },
+          "rates": {
+            "enabled": 0.648,
+            "macro": 0.648,
+            "enabled_wrong": 0.08066666666666666,
+            "accuracy": 0.7164444444444444,
+            "disabled": 0.16133333333333333,
+            "unknown": 0.344,
+            "idle": 0.3333333333333333
+          }
+        }
+      }
+    },
+    "case5_held5": {
+      "clips": 1200,
+      "menus": 15,
+      "support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "opportunities": {
+        "enabled": 3000,
+        "disabled": 6000,
+        "unknown": 7500,
+        "idle": 1500
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1850,
+            "enabled_wrong": 187,
+            "accuracy": 13607,
+            "disabled": 748,
+            "unknown": 2440,
+            "idle": 55
+          },
+          "rates": {
+            "enabled": 0.6166666666666667,
+            "macro": 0.6166666666666667,
+            "enabled_wrong": 0.06233333333333333,
+            "accuracy": 0.7559444444444444,
+            "disabled": 0.12466666666666666,
+            "unknown": 0.3253333333333333,
+            "idle": 0.03666666666666667
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 2480,
+            "enabled_wrong": 305,
+            "accuracy": 4425,
+            "disabled": 5570,
+            "unknown": 7320,
+            "idle": 165
+          },
+          "rates": {
+            "enabled": 0.8266666666666667,
+            "macro": 0.8266666666666667,
+            "enabled_wrong": 0.10166666666666667,
+            "accuracy": 0.24583333333333332,
+            "disabled": 0.9283333333333333,
+            "unknown": 0.976,
+            "idle": 0.11
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 2596,
+            "enabled_wrong": 189,
+            "accuracy": 4541,
+            "disabled": 5570,
+            "unknown": 7320,
+            "idle": 165
+          },
+          "rates": {
+            "enabled": 0.8653333333333333,
+            "macro": 0.8653333333333332,
+            "enabled_wrong": 0.063,
+            "accuracy": 0.25227777777777777,
+            "disabled": 0.9283333333333333,
+            "unknown": 0.976,
+            "idle": 0.11
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 2538,
+            "enabled_wrong": 187,
+            "accuracy": 14135,
+            "disabled": 748,
+            "unknown": 2600,
+            "idle": 55
+          },
+          "rates": {
+            "enabled": 0.846,
+            "macro": 0.846,
+            "enabled_wrong": 0.06233333333333333,
+            "accuracy": 0.7852777777777777,
+            "disabled": 0.12466666666666666,
+            "unknown": 0.3466666666666667,
+            "idle": 0.03666666666666667
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 2541,
+            "enabled_wrong": 187,
+            "accuracy": 14190,
+            "disabled": 748,
+            "unknown": 2548,
+            "idle": 55
+          },
+          "rates": {
+            "enabled": 0.847,
+            "macro": 0.847,
+            "enabled_wrong": 0.06233333333333333,
+            "accuracy": 0.7883333333333333,
+            "disabled": 0.12466666666666666,
+            "unknown": 0.33973333333333333,
+            "idle": 0.03666666666666667
+          }
+        }
+      }
+    },
+    "case5_held6": {
+      "clips": 1100,
+      "menus": 15,
+      "support": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "active": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "opportunities": {
+        "enabled": 3000,
+        "disabled": 6000,
+        "unknown": 6000,
+        "idle": 1500
+      },
+      "stats": {
+        "suppress": {
+          "counts": {
+            "enabled": 1605,
+            "enabled_wrong": 72,
+            "accuracy": 13967,
+            "disabled": 288,
+            "unknown": 845,
+            "idle": 5
+          },
+          "rates": {
+            "enabled": 0.535,
+            "macro": 0.535,
+            "enabled_wrong": 0.024,
+            "accuracy": 0.8464848484848485,
+            "disabled": 0.048,
+            "unknown": 0.14083333333333334,
+            "idle": 0.0033333333333333335
+          }
+        },
+        "host": {
+          "counts": {
+            "enabled": 1827,
+            "enabled_wrong": 138,
+            "accuracy": 8847,
+            "disabled": 3930,
+            "unknown": 2535,
+            "idle": 15
+          },
+          "rates": {
+            "enabled": 0.609,
+            "macro": 0.609,
+            "enabled_wrong": 0.046,
+            "accuracy": 0.5361818181818182,
+            "disabled": 0.655,
+            "unknown": 0.4225,
+            "idle": 0.01
+          }
+        },
+        "nearest": {
+          "counts": {
+            "enabled": 1880,
+            "enabled_wrong": 85,
+            "accuracy": 8900,
+            "disabled": 3930,
+            "unknown": 2535,
+            "idle": 15
+          },
+          "rates": {
+            "enabled": 0.6266666666666667,
+            "macro": 0.6266666666666666,
+            "enabled_wrong": 0.028333333333333332,
+            "accuracy": 0.5393939393939394,
+            "disabled": 0.655,
+            "unknown": 0.4225,
+            "idle": 0.01
+          }
+        },
+        "gap": {
+          "counts": {
+            "enabled": 1853,
+            "enabled_wrong": 77,
+            "accuracy": 13672,
+            "disabled": 359,
+            "unknown": 1313,
+            "idle": 9
+          },
+          "rates": {
+            "enabled": 0.6176666666666667,
+            "macro": 0.6176666666666667,
+            "enabled_wrong": 0.025666666666666667,
+            "accuracy": 0.8286060606060606,
+            "disabled": 0.059833333333333336,
+            "unknown": 0.21883333333333332,
+            "idle": 0.006
+          }
+        },
+        "radius": {
+          "counts": {
+            "enabled": 1709,
+            "enabled_wrong": 72,
+            "accuracy": 14007,
+            "disabled": 296,
+            "unknown": 901,
+            "idle": 5
+          },
+          "rates": {
+            "enabled": 0.5696666666666667,
+            "macro": 0.5696666666666667,
+            "enabled_wrong": 0.024,
+            "accuracy": 0.848909090909091,
+            "disabled": 0.04933333333333333,
+            "unknown": 0.15016666666666667,
+            "idle": 0.0033333333333333335
+          }
+        }
+      }
+    }
+  },
+  "primary": {
+    "persons": [
+      {
+        "suppress": {
+          "enabled": 0.62,
+          "macro": 0.62,
+          "enabled_wrong": 0.034,
+          "accuracy": 0.911,
+          "disabled": 0.068,
+          "unknown": 0.017333333333333333,
+          "idle": 0.0
+        },
+        "host": {
+          "enabled": 0.6985,
+          "macro": 0.6984999999999999,
+          "enabled_wrong": 0.0575,
+          "accuracy": 0.7390833333333333,
+          "disabled": 0.756,
+          "unknown": 0.043333333333333335,
+          "idle": 0.0
+        },
+        "nearest": {
+          "enabled": 0.722,
+          "macro": 0.722,
+          "enabled_wrong": 0.034,
+          "accuracy": 0.743,
+          "disabled": 0.756,
+          "unknown": 0.043333333333333335,
+          "idle": 0.0
+        },
+        "gap": {
+          "enabled": 0.722,
+          "macro": 0.722,
+          "enabled_wrong": 0.034,
+          "accuracy": 0.9265,
+          "disabled": 0.068,
+          "unknown": 0.02033333333333333,
+          "idle": 0.0
+        },
+        "radius": {
+          "enabled": 0.7085,
+          "macro": 0.7085,
+          "enabled_wrong": 0.034,
+          "accuracy": 0.9245,
+          "disabled": 0.068,
+          "unknown": 0.019833333333333335,
+          "idle": 0.0
+        }
+      },
+      {
+        "suppress": {
+          "enabled": 0.895,
+          "macro": 0.895,
+          "enabled_wrong": 0.024375,
+          "accuracy": 0.8875,
+          "disabled": 0.04875,
+          "unknown": 0.14,
+          "idle": null
+        },
+        "host": {
+          "enabled": 0.955625,
+          "macro": 0.955625,
+          "enabled_wrong": 0.036875,
+          "accuracy": 0.5447,
+          "disabled": 0.9925,
+          "unknown": 0.35,
+          "idle": null
+        },
+        "nearest": {
+          "enabled": 0.965625,
+          "macro": 0.965625,
+          "enabled_wrong": 0.026875,
+          "accuracy": 0.5463,
+          "disabled": 0.9925,
+          "unknown": 0.35,
+          "idle": null
+        },
+        "gap": {
+          "enabled": 0.964375,
+          "macro": 0.964375,
+          "enabled_wrong": 0.024375,
+          "accuracy": 0.8605,
+          "disabled": 0.05125,
+          "unknown": 0.2025,
+          "idle": null
+        },
+        "radius": {
+          "enabled": 0.934375,
+          "macro": 0.934375,
+          "enabled_wrong": 0.024375,
+          "accuracy": 0.8782,
+          "disabled": 0.04875,
+          "unknown": 0.166,
+          "idle": null
+        }
+      },
+      {
+        "suppress": {
+          "enabled": 0.744,
+          "macro": 0.744,
+          "enabled_wrong": 0.061,
+          "accuracy": 0.8128333333333333,
+          "disabled": 0.122,
+          "unknown": 0.228,
+          "idle": 0.0
+        },
+        "host": {
+          "enabled": 0.898,
+          "macro": 0.898,
+          "enabled_wrong": 0.09,
+          "accuracy": 0.451,
+          "disabled": 0.988,
+          "unknown": 0.57,
+          "idle": 0.0
+        },
+        "nearest": {
+          "enabled": 0.926,
+          "macro": 0.9259999999999999,
+          "enabled_wrong": 0.062,
+          "accuracy": 0.45566666666666666,
+          "disabled": 0.988,
+          "unknown": 0.57,
+          "idle": 0.0
+        },
+        "gap": {
+          "enabled": 0.906,
+          "macro": 0.906,
+          "enabled_wrong": 0.062,
+          "accuracy": 0.77375,
+          "disabled": 0.12533333333333332,
+          "unknown": 0.3585,
+          "idle": 0.0
+        },
+        "radius": {
+          "enabled": 0.8805,
+          "macro": 0.8805,
+          "enabled_wrong": 0.0615,
+          "accuracy": 0.7991666666666667,
+          "disabled": 0.12466666666666666,
+          "unknown": 0.2995,
+          "idle": 0.0
+        }
+      },
+      {
+        "suppress": {
+          "enabled": 0.758,
+          "macro": 0.7580000000000001,
+          "enabled_wrong": 0.05,
+          "accuracy": 0.844,
+          "disabled": 0.1,
+          "unknown": 0.18133333333333335,
+          "idle": 0.0
+        },
+        "host": {
+          "enabled": 0.8825,
+          "macro": 0.8825,
+          "enabled_wrong": 0.0755,
+          "accuracy": 0.51425,
+          "disabled": 0.958,
+          "unknown": 0.4533333333333333,
+          "idle": 0.0
+        },
+        "nearest": {
+          "enabled": 0.8805,
+          "macro": 0.8805,
+          "enabled_wrong": 0.0775,
+          "accuracy": 0.5139166666666667,
+          "disabled": 0.958,
+          "unknown": 0.4533333333333333,
+          "idle": 0.0
+        },
+        "gap": {
+          "enabled": 0.8465,
+          "macro": 0.8465000000000001,
+          "enabled_wrong": 0.054,
+          "accuracy": 0.8201666666666667,
+          "disabled": 0.10933333333333334,
+          "unknown": 0.25383333333333336,
+          "idle": 0.0
+        },
+        "radius": {
+          "enabled": 0.806,
+          "macro": 0.806,
+          "enabled_wrong": 0.05,
+          "accuracy": 0.852,
+          "disabled": 0.1,
+          "unknown": 0.18133333333333335,
+          "idle": 0.0
+        }
+      },
+      {
+        "suppress": {
+          "enabled": 0.648,
+          "macro": 0.648,
+          "enabled_wrong": 0.066,
+          "accuracy": 0.771,
+          "disabled": 0.132,
+          "unknown": 0.27466666666666667,
+          "idle": 0.0
+        },
+        "host": {
+          "enabled": 0.8215,
+          "macro": 0.8215,
+          "enabled_wrong": 0.0905,
+          "accuracy": 0.39891666666666664,
+          "disabled": 0.912,
+          "unknown": 0.6866666666666666,
+          "idle": 0.0
+        },
+        "nearest": {
+          "enabled": 0.846,
+          "macro": 0.8459999999999999,
+          "enabled_wrong": 0.066,
+          "accuracy": 0.403,
+          "disabled": 0.912,
+          "unknown": 0.6866666666666666,
+          "idle": 0.0
+        },
+        "gap": {
+          "enabled": 0.846,
+          "macro": 0.8459999999999999,
+          "enabled_wrong": 0.066,
+          "accuracy": 0.75825,
+          "disabled": 0.132,
+          "unknown": 0.36616666666666664,
+          "idle": 0.0
+        },
+        "radius": {
+          "enabled": 0.843,
+          "macro": 0.843,
+          "enabled_wrong": 0.066,
+          "accuracy": 0.7845,
+          "disabled": 0.132,
+          "unknown": 0.31266666666666665,
+          "idle": 0.0
+        }
+      },
+      {
+        "suppress": {
+          "enabled": 0.67,
+          "macro": 0.67,
+          "enabled_wrong": 0.048,
+          "accuracy": 0.8869090909090909,
+          "disabled": 0.096,
+          "unknown": 0.0592,
+          "idle": 0.0
+        },
+        "host": {
+          "enabled": 0.761,
+          "macro": 0.761,
+          "enabled_wrong": 0.101,
+          "accuracy": 0.6541818181818182,
+          "disabled": 0.862,
+          "unknown": 0.148,
+          "idle": 0.0
+        },
+        "nearest": {
+          "enabled": 0.814,
+          "macro": 0.8139999999999998,
+          "enabled_wrong": 0.048,
+          "accuracy": 0.6638181818181819,
+          "disabled": 0.862,
+          "unknown": 0.148,
+          "idle": 0.0
+        },
+        "gap": {
+          "enabled": 0.814,
+          "macro": 0.8139999999999998,
+          "enabled_wrong": 0.048,
+          "accuracy": 0.9049090909090909,
+          "disabled": 0.099,
+          "unknown": 0.0754,
+          "idle": 0.0
+        },
+        "radius": {
+          "enabled": 0.7555,
+          "macro": 0.7555,
+          "enabled_wrong": 0.048,
+          "accuracy": 0.9021818181818182,
+          "disabled": 0.097,
+          "unknown": 0.0592,
+          "idle": 0.0
+        }
+      }
+    ],
+    "means": {
+      "suppress": {
+        "enabled": 0.7225000000000001,
+        "macro": 0.7225000000000001,
+        "enabled_wrong": 0.04722916666666666,
+        "accuracy": 0.8522070707070708,
+        "disabled": 0.09445833333333332,
+        "unknown": 0.15008888888888888,
+        "idle": 0.0
+      },
+      "host": {
+        "enabled": 0.8361875,
+        "macro": 0.8361875,
+        "enabled_wrong": 0.07522916666666667,
+        "accuracy": 0.550355303030303,
+        "disabled": 0.9114166666666667,
+        "unknown": 0.3752222222222222,
+        "idle": 0.0
+      },
+      "nearest": {
+        "enabled": 0.8590208333333332,
+        "macro": 0.8590208333333332,
+        "enabled_wrong": 0.052395833333333336,
+        "accuracy": 0.5542835858585858,
+        "disabled": 0.9114166666666667,
+        "unknown": 0.3752222222222222,
+        "idle": 0.0
+      },
+      "gap": {
+        "enabled": 0.8498125000000001,
+        "macro": 0.8498125000000001,
+        "enabled_wrong": 0.0480625,
+        "accuracy": 0.840679292929293,
+        "disabled": 0.0974861111111111,
+        "unknown": 0.2127888888888889,
+        "idle": 0.0
+      },
+      "radius": {
+        "enabled": 0.8213125,
+        "macro": 0.8213125,
+        "enabled_wrong": 0.0473125,
+        "accuracy": 0.8567580808080807,
+        "disabled": 0.09506944444444444,
+        "unknown": 0.17308888888888888,
+        "idle": 0.0
+      }
+    },
+    "diffs": {
+      "suppress": {
+        "enabled": {
+          "n": 6,
+          "mean": 0.09881249999999997,
+          "min": 0.03937499999999994,
+          "max": 0.19499999999999995,
+          "wins": 6
+        },
+        "macro": {
+          "n": 6,
+          "mean": 0.09881249999999996,
+          "min": 0.03937499999999994,
+          "max": 0.19499999999999995,
+          "wins": 6
+        },
+        "enabled_wrong": {
+          "n": 6,
+          "mean": 8.333333333333341e-05,
+          "min": 0.0,
+          "max": 0.0005000000000000004,
+          "wins": 1
+        },
+        "accuracy": {
+          "n": 6,
+          "mean": 0.004551010101010111,
+          "min": -0.013666666666666605,
+          "max": 0.015272727272727327,
+          "wins": 4
+        },
+        "disabled": {
+          "n": 6,
+          "mean": 0.0006111111111111109,
+          "min": 0.0,
+          "max": 0.0026666666666666644,
+          "wins": 2
+        },
+        "unknown": {
+          "n": 6,
+          "mean": 0.022999999999999993,
+          "min": 0.0,
+          "max": 0.07149999999999998,
+          "wins": 4
+        },
+        "idle": {
+          "n": 5,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "wins": 0
+        }
+      },
+      "gap": {
+        "enabled": {
+          "n": 6,
+          "mean": -0.028500000000000008,
+          "min": -0.058499999999999996,
+          "max": -0.0030000000000000027,
+          "wins": 0
+        },
+        "macro": {
+          "n": 6,
+          "mean": -0.028499999999999987,
+          "min": -0.058499999999999885,
+          "max": -0.0029999999999998916,
+          "wins": 0
+        },
+        "enabled_wrong": {
+          "n": 6,
+          "mean": -0.0007499999999999995,
+          "min": -0.003999999999999997,
+          "max": 0.0,
+          "wins": 0
+        },
+        "accuracy": {
+          "n": 6,
+          "mean": 0.01607878787878786,
+          "min": -0.0027272727272726893,
+          "max": 0.03183333333333327,
+          "wins": 4
+        },
+        "disabled": {
+          "n": 6,
+          "mean": -0.0024166666666666655,
+          "min": -0.009333333333333332,
+          "max": 0.0,
+          "wins": 0
+        },
+        "unknown": {
+          "n": 6,
+          "mean": -0.0397,
+          "min": -0.07250000000000001,
+          "max": -0.000499999999999997,
+          "wins": 0
+        },
+        "idle": {
+          "n": 5,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "wins": 0
+        }
+      }
+    },
+    "practical": false,
+    "radius_increment": true
+  },
+  "transfer": {
+    "persons": [
+      {
+        "suppress": {
+          "enabled": 0.6437777777777778,
+          "macro": 0.6437777777777778,
+          "enabled_wrong": 0.05505555555555555,
+          "accuracy": 0.8597685185185185,
+          "disabled": 0.1101111111111111,
+          "unknown": 0.10955555555555556,
+          "idle": 0.0
+        },
+        "host": {
+          "enabled": 0.7860555555555555,
+          "macro": 0.7860555555555555,
+          "enabled_wrong": 0.09216666666666667,
+          "accuracy": 0.584324074074074,
+          "disabled": 0.8782222222222221,
+          "unknown": 0.29677777777777775,
+          "idle": 0.0
+        },
+        "nearest": {
+          "enabled": 0.8228333333333334,
+          "macro": 0.8228333333333332,
+          "enabled_wrong": 0.05538888888888888,
+          "accuracy": 0.5904537037037038,
+          "disabled": 0.8782222222222221,
+          "unknown": 0.29677777777777775,
+          "idle": 0.0
+        },
+        "gap": {
+          "enabled": 0.8204444444444445,
+          "macro": 0.8204444444444445,
+          "enabled_wrong": 0.05527777777777778,
+          "accuracy": 0.8607222222222223,
+          "disabled": 0.11044444444444444,
+          "unknown": 0.17043333333333333,
+          "idle": 0.0
+        },
+        "radius": {
+          "enabled": 0.764611111111111,
+          "macro": 0.764611111111111,
+          "enabled_wrong": 0.05505555555555555,
+          "accuracy": 0.8757314814814814,
+          "disabled": 0.1101111111111111,
+          "unknown": 0.11814444444444445,
+          "idle": 0.0
+        }
+      },
+      {
+        "suppress": {
+          "enabled": 0.7133333333333333,
+          "macro": 0.7133333333333333,
+          "enabled_wrong": 0.06079166666666667,
+          "accuracy": 0.7781888888888888,
+          "disabled": 0.12158333333333333,
+          "unknown": 0.2524888888888889,
+          "idle": null
+        },
+        "host": {
+          "enabled": 0.8572083333333333,
+          "macro": 0.8572083333333333,
+          "enabled_wrong": 0.118625,
+          "accuracy": 0.3329444444444445,
+          "disabled": 0.9758333333333334,
+          "unknown": 0.662,
+          "idle": null
+        },
+        "nearest": {
+          "enabled": 0.9116749999999999,
+          "macro": 0.9116749999999999,
+          "enabled_wrong": 0.06415833333333333,
+          "accuracy": 0.3425777777777777,
+          "disabled": 0.9758333333333334,
+          "unknown": 0.662,
+          "idle": null
+        },
+        "gap": {
+          "enabled": 0.8696833333333333,
+          "macro": 0.8696833333333333,
+          "enabled_wrong": 0.06245833333333334,
+          "accuracy": 0.7666777777777778,
+          "disabled": 0.12355555555555554,
+          "unknown": 0.3220444444444444,
+          "idle": null
+        },
+        "radius": {
+          "enabled": 0.8730583333333334,
+          "macro": 0.8730583333333334,
+          "enabled_wrong": 0.06079166666666667,
+          "accuracy": 0.7965222222222222,
+          "disabled": 0.122,
+          "unknown": 0.2689888888888889,
+          "idle": null
+        }
+      },
+      {
+        "suppress": {
+          "enabled": 0.5366666666666666,
+          "macro": 0.5366666666666666,
+          "enabled_wrong": 0.06694444444444445,
+          "accuracy": 0.7755092592592593,
+          "disabled": 0.1338888888888889,
+          "unknown": 0.2333333333333333,
+          "idle": 0.0013333333333333333
+        },
+        "host": {
+          "enabled": 0.7122222222222222,
+          "macro": 0.7122222222222222,
+          "enabled_wrong": 0.118,
+          "accuracy": 0.4273518518518518,
+          "disabled": 0.8302222222222223,
+          "unknown": 0.627,
+          "idle": 0.0033333333333333335
+        },
+        "nearest": {
+          "enabled": 0.7416666666666667,
+          "macro": 0.7416666666666667,
+          "enabled_wrong": 0.08855555555555555,
+          "accuracy": 0.4322592592592593,
+          "disabled": 0.8302222222222223,
+          "unknown": 0.627,
+          "idle": 0.0033333333333333335
+        },
+        "gap": {
+          "enabled": 0.6887777777777778,
+          "macro": 0.6887777777777778,
+          "enabled_wrong": 0.0765,
+          "accuracy": 0.7577592592592591,
+          "disabled": 0.14794444444444443,
+          "unknown": 0.31497777777777775,
+          "idle": 0.0013333333333333333
+        },
+        "radius": {
+          "enabled": 0.6593888888888889,
+          "macro": 0.6593888888888889,
+          "enabled_wrong": 0.07616666666666666,
+          "accuracy": 0.7714629629629629,
+          "disabled": 0.14783333333333334,
+          "unknown": 0.2760888888888889,
+          "idle": 0.0013333333333333333
+        }
+      },
+      {
+        "suppress": {
+          "enabled": 0.5635555555555556,
+          "macro": 0.5635555555555556,
+          "enabled_wrong": 0.07755555555555556,
+          "accuracy": 0.7531111111111111,
+          "disabled": 0.15511111111111112,
+          "unknown": 0.2617777777777777,
+          "idle": 0.1111111111111111
+        },
+        "host": {
+          "enabled": 0.7772222222222221,
+          "macro": 0.7772222222222221,
+          "enabled_wrong": 0.12344444444444445,
+          "accuracy": 0.3557592592592593,
+          "disabled": 0.9006666666666666,
+          "unknown": 0.71,
+          "idle": 0.3333333333333333
+        },
+        "nearest": {
+          "enabled": 0.8040555555555556,
+          "macro": 0.8040555555555556,
+          "enabled_wrong": 0.0966111111111111,
+          "accuracy": 0.3602314814814815,
+          "disabled": 0.9006666666666666,
+          "unknown": 0.71,
+          "idle": 0.3333333333333333
+        },
+        "gap": {
+          "enabled": 0.7855555555555555,
+          "macro": 0.7855555555555555,
+          "enabled_wrong": 0.08444444444444445,
+          "accuracy": 0.7114074074074074,
+          "disabled": 0.18144444444444444,
+          "unknown": 0.4141111111111111,
+          "idle": 0.1111111111111111
+        },
+        "radius": {
+          "enabled": 0.6851666666666668,
+          "macro": 0.6851666666666666,
+          "enabled_wrong": 0.07755555555555556,
+          "accuracy": 0.7633981481481481,
+          "disabled": 0.15511111111111112,
+          "unknown": 0.2823333333333333,
+          "idle": 0.1111111111111111
+        }
+      },
+      {
+        "suppress": {
+          "enabled": 0.6642222222222222,
+          "macro": 0.6642222222222223,
+          "enabled_wrong": 0.06794444444444445,
+          "accuracy": 0.7611759259259259,
+          "disabled": 0.1358888888888889,
+          "unknown": 0.30666666666666664,
+          "idle": 0.013555555555555557
+        },
+        "host": {
+          "enabled": 0.848388888888889,
+          "macro": 0.8483888888888887,
+          "enabled_wrong": 0.10838888888888888,
+          "accuracy": 0.32308333333333333,
+          "disabled": 0.9567777777777778,
+          "unknown": 0.8208888888888889,
+          "idle": 0.04
+        },
+        "nearest": {
+          "enabled": 0.8881111111111112,
+          "macro": 0.888111111111111,
+          "enabled_wrong": 0.06866666666666667,
+          "accuracy": 0.32970370370370367,
+          "disabled": 0.9567777777777778,
+          "unknown": 0.8208888888888889,
+          "idle": 0.04
+        },
+        "gap": {
+          "enabled": 0.8795000000000001,
+          "macro": 0.8795000000000001,
+          "enabled_wrong": 0.06811111111111111,
+          "accuracy": 0.7607037037037037,
+          "disabled": 0.1361111111111111,
+          "unknown": 0.3804444444444444,
+          "idle": 0.013555555555555557
+        },
+        "radius": {
+          "enabled": 0.878,
+          "macro": 0.878,
+          "enabled_wrong": 0.06811111111111111,
+          "accuracy": 0.7633333333333333,
+          "disabled": 0.1361111111111111,
+          "unknown": 0.3743,
+          "idle": 0.013555555555555557
+        }
+      },
+      {
+        "suppress": {
+          "enabled": 0.4796666666666667,
+          "macro": 0.4796666666666667,
+          "enabled_wrong": 0.04483333333333333,
+          "accuracy": 0.8421919191919192,
+          "disabled": 0.08966666666666666,
+          "unknown": 0.09121111111111112,
+          "idle": 0.0011111111111111111
+        },
+        "host": {
+          "enabled": 0.6011666666666667,
+          "macro": 0.6011666666666667,
+          "enabled_wrong": 0.06583333333333334,
+          "accuracy": 0.6239090909090909,
+          "disabled": 0.6670000000000001,
+          "unknown": 0.2515,
+          "idle": 0.0033333333333333335
+        },
+        "nearest": {
+          "enabled": 0.6188888888888889,
+          "macro": 0.6188888888888888,
+          "enabled_wrong": 0.048111111111111104,
+          "accuracy": 0.6271313131313132,
+          "disabled": 0.6670000000000001,
+          "unknown": 0.2515,
+          "idle": 0.0033333333333333335
+        },
+        "gap": {
+          "enabled": 0.6137222222222222,
+          "macro": 0.6137222222222222,
+          "enabled_wrong": 0.04572222222222222,
+          "accuracy": 0.8464747474747475,
+          "disabled": 0.09572222222222222,
+          "unknown": 0.1360111111111111,
+          "idle": 0.002
+        },
+        "radius": {
+          "enabled": 0.5447222222222222,
+          "macro": 0.5447222222222222,
+          "enabled_wrong": 0.04483333333333333,
+          "accuracy": 0.8522727272727272,
+          "disabled": 0.0901111111111111,
+          "unknown": 0.09532222222222224,
+          "idle": 0.0011111111111111111
+        }
+      }
+    ],
+    "means": {
+      "suppress": {
+        "enabled": 0.6002037037037037,
+        "macro": 0.6002037037037038,
+        "enabled_wrong": 0.0621875,
+        "accuracy": 0.7949909371492705,
+        "disabled": 0.124375,
+        "unknown": 0.2091722222222222,
+        "idle": 0.025422222222222225
+      },
+      "host": {
+        "enabled": 0.7637106481481482,
+        "macro": 0.763710648148148,
+        "enabled_wrong": 0.10440972222222222,
+        "accuracy": 0.4412286756453423,
+        "disabled": 0.8681203703703703,
+        "unknown": 0.5613611111111111,
+        "idle": 0.076
+      },
+      "nearest": {
+        "enabled": 0.7978717592592592,
+        "macro": 0.7978717592592592,
+        "enabled_wrong": 0.07024861111111111,
+        "accuracy": 0.4470595398428732,
+        "disabled": 0.8681203703703703,
+        "unknown": 0.5613611111111111,
+        "idle": 0.076
+      },
+      "gap": {
+        "enabled": 0.7762805555555555,
+        "macro": 0.7762805555555555,
+        "enabled_wrong": 0.06541898148148148,
+        "accuracy": 0.7839575196408529,
+        "disabled": 0.13253703703703704,
+        "unknown": 0.2896703703703703,
+        "idle": 0.0256
+      },
+      "radius": {
+        "enabled": 0.7341578703703705,
+        "macro": 0.7341578703703703,
+        "enabled_wrong": 0.06375231481481482,
+        "accuracy": 0.8037868125701458,
+        "disabled": 0.12687962962962962,
+        "unknown": 0.23586296296296297,
+        "idle": 0.025422222222222225
+      }
+    },
+    "diffs": {
+      "suppress": {
+        "enabled": {
+          "n": 6,
+          "mean": 0.1339541666666667,
+          "min": 0.06505555555555553,
+          "max": 0.21377777777777784,
+          "wins": 6
+        },
+        "macro": {
+          "n": 6,
+          "mean": 0.13395416666666665,
+          "min": 0.06505555555555553,
+          "max": 0.21377777777777773,
+          "wins": 6
+        },
+        "enabled_wrong": {
+          "n": 6,
+          "mean": 0.001564814814814813,
+          "min": 0.0,
+          "max": 0.009222222222222215,
+          "wins": 2
+        },
+        "accuracy": {
+          "n": 6,
+          "mean": 0.008795875420875399,
+          "min": -0.004046296296296381,
+          "max": 0.018333333333333424,
+          "wins": 5
+        },
+        "disabled": {
+          "n": 6,
+          "mean": 0.0025046296296296275,
+          "min": 0.0,
+          "max": 0.013944444444444454,
+          "wins": 4
+        },
+        "unknown": {
+          "n": 6,
+          "mean": 0.026690740740740765,
+          "min": 0.004111111111111121,
+          "max": 0.06763333333333338,
+          "wins": 6
+        },
+        "idle": {
+          "n": 5,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "wins": 0
+        }
+      },
+      "gap": {
+        "enabled": {
+          "n": 6,
+          "mean": -0.04212268518518516,
+          "min": -0.10038888888888864,
+          "max": 0.003375000000000128,
+          "wins": 1
+        },
+        "macro": {
+          "n": 6,
+          "mean": -0.042122685185185194,
+          "min": -0.10038888888888886,
+          "max": 0.003375000000000128,
+          "wins": 1
+        },
+        "enabled_wrong": {
+          "n": 6,
+          "mean": -0.0016666666666666694,
+          "min": -0.006888888888888889,
+          "max": 0.0,
+          "wins": 0
+        },
+        "accuracy": {
+          "n": 6,
+          "mean": 0.0198292929292929,
+          "min": 0.0026296296296296484,
+          "max": 0.051990740740740726,
+          "wins": 6
+        },
+        "disabled": {
+          "n": 6,
+          "mean": -0.005657407407407403,
+          "min": -0.02633333333333332,
+          "max": 0.0,
+          "wins": 0
+        },
+        "unknown": {
+          "n": 6,
+          "mean": -0.05380740740740739,
+          "min": -0.13177777777777777,
+          "max": -0.006144444444444397,
+          "wins": 0
+        },
+        "idle": {
+          "n": 5,
+          "mean": -0.00017777777777777779,
+          "min": -0.0008888888888888889,
+          "max": 0.0,
+          "wins": 0
+        }
+      }
+    },
+    "practical": false,
+    "radius_increment": true
+  },
+  "practical": false,
+  "radius_gate": false,
+  "audit_wall_cpu": [
+    1.3332831468433142,
+    1.3333173059999996
+  ],
+  "score_wall_cpu": [
+    0.06862120400182903,
+    0.0686247179999997
+  ]
+}
