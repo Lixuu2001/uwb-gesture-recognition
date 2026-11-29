@@ -1,3 +1,7 @@
+## 2026-11-29 — Detecting a mispaired radar recording
+
+The integrity filter reduced releases on synthetically mispaired recordings from 41.11% to 35.85%, improving on all six people. It flagged 19.27% of correctly paired recordings. At equal flag counts, aligned timing improved fault recall by 0.27 pp over activity and semantic agreement alone. Both prespecified gates failed. Screen a fixed-budget module that selects silent events to discover distinct unknown gestures. Include uniform, confidence-only and ordinary farthest-first controls; report wasted reviews and class discovery at equal budget. [Report](../cloud_20261129_trial_pairing/RUN_REPORT.md)
+
 ## 2026-11-29 — Cross-person enrollment of nuisance gestures
 
 With five source examples, the two-view veto reduced false commands on the enrolled nuisance from 51.48% to 30.68% and reduced correct known release from 63.08% to 61.18%. At the same veto count its additional nuisance reduction versus nearest exemplar was -2.55 pp (1/6 strict person wins). The practical gate passed and the incremental gate failed. Screen recording integrity when one radar stream is inadvertently paired to a different trial. Use simulated label-blind within-person swaps, natural clean triples and same-gesture donor diagnostics; compare timing agreement against activity-only and semantic-agreement controls. [Report](../cloud_20261129_nuisance_veto/RUN_REPORT.md)
