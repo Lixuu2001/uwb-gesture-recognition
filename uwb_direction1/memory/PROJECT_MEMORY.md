@@ -1,3 +1,7 @@
+## 2026-11-29 — One-example search of native silent recordings
+
+One source example retrieved 3.66 true matches per eight reviewed records (45.78% precision), versus 3.70 with ordinary mean cosine and 0.86 expected from uniform selection. On target-deleted galleries the validation-calibrated rule returned a false list for 29.53% of queries. Practical enrichment passed, the density-correction increment failed, and the return-or-abstain gate failed. Screen unlabeled estimation of the out-of-vocabulary active fraction across all incoming events. Use source-only proxy unknowns disjoint in gesture identity from evaluation unknowns, fixed mixture scenarios, raw rejection and confusion-corrected baselines. [Report](../results/cloud_20261129_query_search/RUN_REPORT.md)
+
 ## 2026-11-29 — Unknown gesture discovery at a fixed review budget
 
 Eight reviews of silent recordings yielded 3.67 distinct unknown active gestures on average with weighted per-view coverage, versus 2.92 in exact uniform expectation, 1.79 for lowest knownness and 3.62 for farthest-first selection. The comparison to uniform passed; the joint incremental test failed. Screen cross-person query-by-example search for one specified novel gesture among silent events. Freeze source examples and target-absent evaluations; compare ordinary nearest neighbors with density correction and per-view ablations at fixed review cost. [Report](../results/cloud_20261129_unknown_discovery/RUN_REPORT.md)
