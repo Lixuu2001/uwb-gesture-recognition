@@ -1,0 +1,84 @@
+{
+  "n": 400,
+  "arms": {
+    "base": {
+      "agreement": 0.955,
+      "different": 18,
+      "requests": 0,
+      "rescues": 0,
+      "breaks": 0,
+      "bytes": 8104800
+    },
+    "four": {
+      "agreement": 0.99,
+      "different": 4,
+      "requests": 0,
+      "rescues": 0,
+      "breaks": 0,
+      "bytes": 10695200
+    },
+    "mixed": {
+      "agreement": 0.975,
+      "different": 10,
+      "requests": 0,
+      "rescues": 0,
+      "breaks": 0,
+      "bytes": 8623200
+    },
+    "select": {
+      "agreement": 0.9925,
+      "different": 3,
+      "requests": 79,
+      "rescues": 16,
+      "breaks": 1,
+      "bytes": 8618300
+    },
+    "margin": {
+      "agreement": 0.9825,
+      "different": 7,
+      "requests": 80,
+      "rescues": 12,
+      "breaks": 1,
+      "bytes": 8624800
+    },
+    "random": {
+      "agreement": 0.965,
+      "different": 14,
+      "requests": 79,
+      "rescues": 5,
+      "breaks": 1,
+      "bytes": 8618300
+    }
+  },
+  "packet_sizes": [
+    20262,
+    6492,
+    8,
+    21558,
+    26738
+  ],
+  "net_rescues": 15,
+  "random_expected_net": 2.765,
+  "random_expected_agreement": 0.9619125,
+  "beneficial_available": 16,
+  "harmful_available": 2,
+  "source_n": 96,
+  "source_wall_cpu": [
+    4.266560264863074,
+    4.227925773000001
+  ],
+  "validation_wall_cpu": [
+    15.845683072926477,
+    15.827624688999999
+  ],
+  "pass_screen": true,
+  "cuts": [
+    0.1275,
+    0.2025
+  ],
+  "users": {
+    "source": 3,
+    "validation": 2
+  },
+  "held_processed": false
+}

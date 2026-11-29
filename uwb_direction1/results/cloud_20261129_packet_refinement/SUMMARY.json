@@ -1,0 +1,837 @@
+{
+  "mechanism": {
+    "mean": {
+      "absolute_margin": 0.006631313131313155,
+      "logit_gap": 0.004148989898989912,
+      "unconditional_min": -0.0021085858585858466
+    },
+    "paired": {
+      "absolute_margin": [
+        0.0016666666666667052,
+        0.006000000000000005,
+        0.011666666666666714,
+        0.0050000000000000044,
+        0.010000000000000009,
+        0.00545454545454549
+      ],
+      "logit_gap": [
+        0.008333333333333415,
+        -0.0020000000000000018,
+        0.0050000000000000044,
+        0.008333333333333304,
+        0.0024999999999999467,
+        0.0027272727272728003
+      ],
+      "unconditional_min": [
+        -0.0008333333333332416,
+        -0.0050000000000000044,
+        -0.0033333333333332993,
+        -0.0016666666666667052,
+        0.0,
+        -0.0018181818181818299
+      ]
+    },
+    "wins_all": 0,
+    "pass_gate": false
+  },
+  "rows": [
+    {
+      "n": 1200,
+      "arms": {
+        "base": {
+          "agreement": 0.9741666666666666,
+          "different": 31,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 24314400,
+          "correct_known": 0.63,
+          "unknown_false": 0.051666666666666666,
+          "idle_false": 0.0
+        },
+        "four": {
+          "agreement": 0.9925,
+          "different": 9,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 32085600,
+          "correct_known": 0.616,
+          "unknown_false": 0.045,
+          "idle_false": 0.0
+        },
+        "mixed": {
+          "agreement": 0.9775,
+          "different": 27,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 25869600,
+          "correct_known": 0.638,
+          "unknown_false": 0.05,
+          "idle_false": 0.0
+        },
+        "select": {
+          "agreement": 0.9925,
+          "different": 9,
+          "requests": 293,
+          "rescues": 26,
+          "breaks": 4,
+          "bytes": 26218900,
+          "correct_known": 0.614,
+          "unknown_false": 0.043333333333333335,
+          "idle_false": 0.0
+        },
+        "margin": {
+          "agreement": 0.99,
+          "different": 12,
+          "requests": 320,
+          "rescues": 23,
+          "breaks": 4,
+          "bytes": 26394400,
+          "correct_known": 0.62,
+          "unknown_false": 0.043333333333333335,
+          "idle_false": 0.0
+        },
+        "random": {
+          "agreement": 0.9808333333333333,
+          "different": 23,
+          "requests": 293,
+          "rescues": 9,
+          "breaks": 1,
+          "bytes": 26218900,
+          "correct_known": 0.622,
+          "unknown_false": 0.051666666666666666,
+          "idle_false": 0.0
+        }
+      },
+      "packet_sizes": [
+        20262,
+        6492,
+        8,
+        21558,
+        26738
+      ],
+      "net_rescues": 22,
+      "random_expected_net": 5.371666666666667,
+      "random_expected_agreement": 0.9786430555555555,
+      "beneficial_available": 27,
+      "harmful_available": 5,
+      "ablations": {
+        "absolute_margin": {
+          "agreement": 0.9908333333333333,
+          "requests": 293
+        },
+        "logit_gap": {
+          "agreement": 0.9841666666666666,
+          "requests": 293
+        },
+        "unconditional_min": {
+          "agreement": 0.9933333333333333,
+          "requests": 293
+        }
+      },
+      "h": 1,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cuts": [
+        0.1275,
+        0.2025
+      ],
+      "raw_correct_known": 0.62,
+      "raw_unknown_false": 0.043333333333333335
+    },
+    {
+      "n": 1000,
+      "arms": {
+        "base": {
+          "agreement": 0.963,
+          "different": 37,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 20262000,
+          "correct_known": 0.86,
+          "unknown_false": 0.3466666666666667,
+          "idle_false": null
+        },
+        "four": {
+          "agreement": 0.991,
+          "different": 9,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 26738000,
+          "correct_known": 0.89,
+          "unknown_false": 0.345,
+          "idle_false": null
+        },
+        "mixed": {
+          "agreement": 0.975,
+          "different": 25,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 21558000,
+          "correct_known": 0.88,
+          "unknown_false": 0.33666666666666667,
+          "idle_false": null
+        },
+        "select": {
+          "agreement": 0.984,
+          "different": 16,
+          "requests": 393,
+          "rescues": 25,
+          "breaks": 4,
+          "bytes": 22816500,
+          "correct_known": 0.8775,
+          "unknown_false": 0.3416666666666667,
+          "idle_false": null
+        },
+        "margin": {
+          "agreement": 0.978,
+          "different": 22,
+          "requests": 458,
+          "rescues": 19,
+          "breaks": 4,
+          "bytes": 23239000,
+          "correct_known": 0.865,
+          "unknown_false": 0.3416666666666667,
+          "idle_false": null
+        },
+        "random": {
+          "agreement": 0.972,
+          "different": 28,
+          "requests": 393,
+          "rescues": 10,
+          "breaks": 1,
+          "bytes": 22816500,
+          "correct_known": 0.87,
+          "unknown_false": 0.345,
+          "idle_false": null
+        }
+      },
+      "packet_sizes": [
+        20262,
+        6492,
+        8,
+        21558,
+        26738
+      ],
+      "net_rescues": 21,
+      "random_expected_net": 11.004000000000001,
+      "random_expected_agreement": 0.974004,
+      "beneficial_available": 32,
+      "harmful_available": 4,
+      "ablations": {
+        "absolute_margin": {
+          "agreement": 0.978,
+          "requests": 393
+        },
+        "logit_gap": {
+          "agreement": 0.986,
+          "requests": 393
+        },
+        "unconditional_min": {
+          "agreement": 0.989,
+          "requests": 393
+        }
+      },
+      "h": 2,
+      "known": 400,
+      "unknown": 600,
+      "idle": 0,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        0,
+        0
+      ],
+      "cuts": [
+        0.115,
+        0.20166666666666666
+      ],
+      "raw_correct_known": 0.895,
+      "raw_unknown_false": 0.35
+    },
+    {
+      "n": 1200,
+      "arms": {
+        "base": {
+          "agreement": 0.9483333333333334,
+          "different": 62,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 24314400,
+          "correct_known": 0.746,
+          "unknown_false": 0.5883333333333334,
+          "idle_false": 0.01
+        },
+        "four": {
+          "agreement": 0.9916666666666667,
+          "different": 10,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 32085600,
+          "correct_known": 0.742,
+          "unknown_false": 0.5733333333333334,
+          "idle_false": 0.0
+        },
+        "mixed": {
+          "agreement": 0.955,
+          "different": 54,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 25869600,
+          "correct_known": 0.738,
+          "unknown_false": 0.5833333333333334,
+          "idle_false": 0.0
+        },
+        "select": {
+          "agreement": 0.9858333333333333,
+          "different": 17,
+          "requests": 461,
+          "rescues": 47,
+          "breaks": 2,
+          "bytes": 27310900,
+          "correct_known": 0.742,
+          "unknown_false": 0.5633333333333334,
+          "idle_false": 0.0
+        },
+        "margin": {
+          "agreement": 0.9766666666666667,
+          "different": 28,
+          "requests": 562,
+          "rescues": 36,
+          "breaks": 2,
+          "bytes": 27967400,
+          "correct_known": 0.746,
+          "unknown_false": 0.5666666666666667,
+          "idle_false": 0.0
+        },
+        "random": {
+          "agreement": 0.97,
+          "different": 36,
+          "requests": 461,
+          "rescues": 26,
+          "breaks": 0,
+          "bytes": 27310900,
+          "correct_known": 0.74,
+          "unknown_false": 0.5816666666666667,
+          "idle_false": 0.0
+        }
+      },
+      "packet_sizes": [
+        20262,
+        6492,
+        8,
+        21558,
+        26738
+      ],
+      "net_rescues": 45,
+      "random_expected_net": 19.976666666666667,
+      "random_expected_agreement": 0.9649805555555556,
+      "beneficial_available": 54,
+      "harmful_available": 2,
+      "ablations": {
+        "absolute_margin": {
+          "agreement": 0.9741666666666666,
+          "requests": 461
+        },
+        "logit_gap": {
+          "agreement": 0.9808333333333333,
+          "requests": 461
+        },
+        "unconditional_min": {
+          "agreement": 0.9891666666666666,
+          "requests": 461
+        }
+      },
+      "h": 3,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cuts": [
+        0.11166666666666666,
+        0.20166666666666666
+      ],
+      "raw_correct_known": 0.744,
+      "raw_unknown_false": 0.57
+    },
+    {
+      "n": 1200,
+      "arms": {
+        "base": {
+          "agreement": 0.925,
+          "different": 90,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 24314400,
+          "correct_known": 0.74,
+          "unknown_false": 0.505,
+          "idle_false": 0.0
+        },
+        "four": {
+          "agreement": 0.9825,
+          "different": 21,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 32085600,
+          "correct_known": 0.762,
+          "unknown_false": 0.4666666666666667,
+          "idle_false": 0.0
+        },
+        "mixed": {
+          "agreement": 0.9383333333333334,
+          "different": 74,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 25869600,
+          "correct_known": 0.752,
+          "unknown_false": 0.48833333333333334,
+          "idle_false": 0.0
+        },
+        "select": {
+          "agreement": 0.9808333333333333,
+          "different": 23,
+          "requests": 697,
+          "rescues": 74,
+          "breaks": 7,
+          "bytes": 28844900,
+          "correct_known": 0.762,
+          "unknown_false": 0.465,
+          "idle_false": 0.0
+        },
+        "margin": {
+          "agreement": 0.9808333333333333,
+          "different": 23,
+          "requests": 780,
+          "rescues": 74,
+          "breaks": 7,
+          "bytes": 29384400,
+          "correct_known": 0.764,
+          "unknown_false": 0.4666666666666667,
+          "idle_false": 0.0
+        },
+        "random": {
+          "agreement": 0.96,
+          "different": 48,
+          "requests": 697,
+          "rescues": 47,
+          "breaks": 5,
+          "bytes": 28844900,
+          "correct_known": 0.752,
+          "unknown_false": 0.49,
+          "idle_false": 0.0
+        }
+      },
+      "packet_sizes": [
+        20262,
+        6492,
+        8,
+        21558,
+        26738
+      ],
+      "net_rescues": 67,
+      "random_expected_net": 40.0775,
+      "random_expected_agreement": 0.9583979166666667,
+      "beneficial_available": 76,
+      "harmful_available": 7,
+      "ablations": {
+        "absolute_margin": {
+          "agreement": 0.9758333333333333,
+          "requests": 697
+        },
+        "logit_gap": {
+          "agreement": 0.9725,
+          "requests": 697
+        },
+        "unconditional_min": {
+          "agreement": 0.9825,
+          "requests": 697
+        }
+      },
+      "h": 4,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cuts": [
+        0.12333333333333334,
+        0.20333333333333334
+      ],
+      "raw_correct_known": 0.758,
+      "raw_unknown_false": 0.4533333333333333
+    },
+    {
+      "n": 1200,
+      "arms": {
+        "base": {
+          "agreement": 0.9633333333333334,
+          "different": 44,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 24314400,
+          "correct_known": 0.672,
+          "unknown_false": 0.6833333333333333,
+          "idle_false": 0.0
+        },
+        "four": {
+          "agreement": 0.985,
+          "different": 18,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 32085600,
+          "correct_known": 0.654,
+          "unknown_false": 0.6883333333333334,
+          "idle_false": 0.0
+        },
+        "mixed": {
+          "agreement": 0.9633333333333334,
+          "different": 44,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 25869600,
+          "correct_known": 0.674,
+          "unknown_false": 0.6883333333333334,
+          "idle_false": 0.0
+        },
+        "select": {
+          "agreement": 0.9841666666666666,
+          "different": 19,
+          "requests": 273,
+          "rescues": 32,
+          "breaks": 7,
+          "bytes": 26088900,
+          "correct_known": 0.656,
+          "unknown_false": 0.68,
+          "idle_false": 0.0
+        },
+        "margin": {
+          "agreement": 0.975,
+          "different": 30,
+          "requests": 381,
+          "rescues": 20,
+          "breaks": 6,
+          "bytes": 26790900,
+          "correct_known": 0.672,
+          "unknown_false": 0.68,
+          "idle_false": 0.0
+        },
+        "random": {
+          "agreement": 0.9716666666666667,
+          "different": 34,
+          "requests": 273,
+          "rescues": 11,
+          "breaks": 1,
+          "bytes": 26088900,
+          "correct_known": 0.668,
+          "unknown_false": 0.685,
+          "idle_false": 0.0
+        }
+      },
+      "packet_sizes": [
+        20262,
+        6492,
+        8,
+        21558,
+        26738
+      ],
+      "net_rescues": 25,
+      "random_expected_net": 5.915,
+      "random_expected_agreement": 0.9682625,
+      "beneficial_available": 36,
+      "harmful_available": 10,
+      "ablations": {
+        "absolute_margin": {
+          "agreement": 0.9741666666666666,
+          "requests": 273
+        },
+        "logit_gap": {
+          "agreement": 0.9816666666666667,
+          "requests": 273
+        },
+        "unconditional_min": {
+          "agreement": 0.9841666666666666,
+          "requests": 273
+        }
+      },
+      "h": 5,
+      "known": 500,
+      "unknown": 600,
+      "idle": 100,
+      "class_support": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cuts": [
+        0.11666666666666667,
+        0.20166666666666666
+      ],
+      "raw_correct_known": 0.648,
+      "raw_unknown_false": 0.6866666666666666
+    },
+    {
+      "n": 1100,
+      "arms": {
+        "base": {
+          "agreement": 0.9690909090909091,
+          "different": 34,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 22288200,
+          "correct_known": 0.666,
+          "unknown_false": 0.15,
+          "idle_false": 0.0
+        },
+        "four": {
+          "agreement": 0.9918181818181818,
+          "different": 9,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 29411800,
+          "correct_known": 0.674,
+          "unknown_false": 0.148,
+          "idle_false": 0.0
+        },
+        "mixed": {
+          "agreement": 0.9736363636363636,
+          "different": 29,
+          "requests": 0,
+          "rescues": 0,
+          "breaks": 0,
+          "bytes": 23713800,
+          "correct_known": 0.668,
+          "unknown_false": 0.156,
+          "idle_false": 0.0
+        },
+        "select": {
+          "agreement": 0.9890909090909091,
+          "different": 12,
+          "requests": 398,
+          "rescues": 25,
+          "breaks": 3,
+          "bytes": 24875200,
+          "correct_known": 0.672,
+          "unknown_false": 0.142,
+          "idle_false": 0.0
+        },
+        "margin": {
+          "agreement": 0.9845454545454545,
+          "different": 17,
+          "requests": 524,
+          "rescues": 20,
+          "breaks": 3,
+          "bytes": 25694200,
+          "correct_known": 0.668,
+          "unknown_false": 0.144,
+          "idle_false": 0.0
+        },
+        "random": {
+          "agreement": 0.9754545454545455,
+          "different": 27,
+          "requests": 398,
+          "rescues": 8,
+          "breaks": 1,
+          "bytes": 24875200,
+          "correct_known": 0.666,
+          "unknown_false": 0.156,
+          "idle_false": 0.0
+        }
+      },
+      "packet_sizes": [
+        20262,
+        6492,
+        8,
+        21558,
+        26738
+      ],
+      "net_rescues": 22,
+      "random_expected_net": 9.045454545454545,
+      "random_expected_agreement": 0.9773140495867769,
+      "beneficial_available": 29,
+      "harmful_available": 4,
+      "ablations": {
+        "absolute_margin": {
+          "agreement": 0.9836363636363636,
+          "requests": 398
+        },
+        "logit_gap": {
+          "agreement": 0.9863636363636363,
+          "requests": 398
+        },
+        "unconditional_min": {
+          "agreement": 0.990909090909091,
+          "requests": 398
+        }
+      },
+      "h": 6,
+      "known": 500,
+      "unknown": 500,
+      "idle": 100,
+      "class_support": [
+        100,
+        100,
+        100,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "cuts": [
+        0.125,
+        0.205
+      ],
+      "raw_correct_known": 0.67,
+      "raw_unknown_false": 0.148
+    }
+  ],
+  "user_equal": {
+    "base": {
+      "agreement": 0.9571540404040405,
+      "correct_known": 0.719,
+      "unknown_false": 0.38749999999999996,
+      "bytes_per_clip": 20262.0,
+      "requests_per_clip": 0.0
+    },
+    "four": {
+      "agreement": 0.9890808080808081,
+      "correct_known": 0.723,
+      "unknown_false": 0.3777222222222223,
+      "bytes_per_clip": 26738.0,
+      "requests_per_clip": 0.0
+    },
+    "mixed": {
+      "agreement": 0.9638005050505051,
+      "correct_known": 0.725,
+      "unknown_false": 0.3837777777777778,
+      "bytes_per_clip": 21558.0,
+      "requests_per_clip": 0.0
+    },
+    "select": {
+      "agreement": 0.9860707070707071,
+      "correct_known": 0.7205833333333334,
+      "unknown_false": 0.37255555555555553,
+      "bytes_per_clip": 22636.108585858587,
+      "requests_per_clip": 0.36524747474747477
+    },
+    "margin": {
+      "agreement": 0.980840909090909,
+      "correct_known": 0.7225,
+      "unknown_false": 0.3737222222222223,
+      "bytes_per_clip": 23118.602272727276,
+      "requests_per_clip": 0.4394772727272727
+    },
+    "random": {
+      "agreement": 0.9716590909090909,
+      "correct_known": 0.7196666666666668,
+      "unknown_false": 0.3848888888888889,
+      "bytes_per_clip": 22636.108585858587,
+      "requests_per_clip": 0.36524747474747477
+    }
+  },
+  "practical": {
+    "savings": 0.15341055479622312,
+    "mean_agreement_change": -0.0030101010101010184,
+    "worst": -0.007000000000000006,
+    "known_change": -0.0024166666666666226,
+    "unknown_change": -0.005166666666666764,
+    "pass_gate": true
+  },
+  "added": {
+    "random_gain": 0.01580369417661461,
+    "paired": [
+      0.013856944444444519,
+      0.009996000000000005,
+      0.02085277777777772,
+      0.022435416666666597,
+      0.015904166666666608,
+      0.011776859504132209
+    ],
+    "wins": 6,
+    "mixed_gain": 0.022270202020202023,
+    "mixed_extra_bytes": 0.05000967556631353,
+    "pass_gate": false
+  },
+  "random_expected_agreement": 0.9702670128940926,
+  "audit_release_wall_cpu": [
+    0.13379464810714126,
+    0.1337394500000002
+  ]
+}
