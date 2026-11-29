@@ -1,0 +1,5284 @@
+{
+  "all_cases": {
+    "by_person": [
+      {
+        "view_weighted": {
+          "distinct": 4.5,
+          "fraction": 0.7833333333333334,
+          "known": 0.25,
+          "idle": 1.25,
+          "duplicate": 2.0,
+          "wasted": 3.5
+        },
+        "view_unweighted": {
+          "distinct": 4.5,
+          "fraction": 0.775,
+          "known": 0.75,
+          "idle": 1.0,
+          "duplicate": 1.75,
+          "wasted": 3.5
+        },
+        "pooled_weighted": {
+          "distinct": 4.5,
+          "fraction": 0.775,
+          "known": 0.5,
+          "idle": 1.0,
+          "duplicate": 2.0,
+          "wasted": 3.5
+        },
+        "farthest": {
+          "distinct": 4.5,
+          "fraction": 0.7833333333333334,
+          "known": 2.25,
+          "idle": 1.0,
+          "duplicate": 0.25,
+          "wasted": 3.5
+        },
+        "novelty": {
+          "distinct": 2.0,
+          "fraction": 0.3416666666666666,
+          "known": 0.5,
+          "idle": 1.75,
+          "duplicate": 3.75,
+          "wasted": 6.0
+        },
+        "uniform": {
+          "distinct": 4.25,
+          "fraction": 0.7333333333333334,
+          "known": 0.75,
+          "idle": 1.25,
+          "duplicate": 1.75,
+          "wasted": 3.75
+        },
+        "filtered": {
+          "distinct": 4.5,
+          "fraction": 0.775,
+          "known": 0.75,
+          "idle": 0.25,
+          "duplicate": 2.5,
+          "wasted": 3.5
+        },
+        "uniform_expected": {
+          "distinct": 3.6177884153076763,
+          "fraction": 0.6278494300045514,
+          "known": 1.0175781601377936,
+          "idle": 1.3616666573832865,
+          "duplicate": 2.002966767171244,
+          "wasted": 4.382211584692324
+        }
+      },
+      {
+        "view_weighted": {
+          "distinct": 4.25,
+          "fraction": 0.8083333333333333,
+          "known": 0.25,
+          "idle": 0.0,
+          "duplicate": 3.5,
+          "wasted": 3.75
+        },
+        "view_unweighted": {
+          "distinct": 4.0,
+          "fraction": 0.7666666666666666,
+          "known": 0.25,
+          "idle": 0.0,
+          "duplicate": 3.75,
+          "wasted": 4.0
+        },
+        "pooled_weighted": {
+          "distinct": 4.5,
+          "fraction": 0.8583333333333334,
+          "known": 0.5,
+          "idle": 0.0,
+          "duplicate": 3.0,
+          "wasted": 3.5
+        },
+        "farthest": {
+          "distinct": 4.5,
+          "fraction": 0.8583333333333334,
+          "known": 2.0,
+          "idle": 0.0,
+          "duplicate": 1.5,
+          "wasted": 3.5
+        },
+        "novelty": {
+          "distinct": 1.5,
+          "fraction": 0.29166666666666663,
+          "known": 0.25,
+          "idle": 0.0,
+          "duplicate": 6.25,
+          "wasted": 6.5
+        },
+        "uniform": {
+          "distinct": 4.0,
+          "fraction": 0.7500000000000001,
+          "known": 0.5,
+          "idle": 0.0,
+          "duplicate": 3.5,
+          "wasted": 4.0
+        },
+        "filtered": {
+          "distinct": 4.0,
+          "fraction": 0.7583333333333333,
+          "known": 0.5,
+          "idle": 0.0,
+          "duplicate": 3.5,
+          "wasted": 4.0
+        },
+        "uniform_expected": {
+          "distinct": 3.450176589010761,
+          "fraction": 0.6540454257873345,
+          "known": 0.3970990550062312,
+          "idle": 0.0,
+          "duplicate": 4.152724355983008,
+          "wasted": 4.549823410989239
+        }
+      },
+      {
+        "view_weighted": {
+          "distinct": 3.0,
+          "fraction": 0.5416666666666666,
+          "known": 1.5,
+          "idle": 1.5,
+          "duplicate": 2.0,
+          "wasted": 5.0
+        },
+        "view_unweighted": {
+          "distinct": 3.5,
+          "fraction": 0.6333333333333333,
+          "known": 2.0,
+          "idle": 1.5,
+          "duplicate": 1.0,
+          "wasted": 4.5
+        },
+        "pooled_weighted": {
+          "distinct": 3.75,
+          "fraction": 0.6833333333333332,
+          "known": 1.25,
+          "idle": 1.25,
+          "duplicate": 1.75,
+          "wasted": 4.25
+        },
+        "farthest": {
+          "distinct": 3.75,
+          "fraction": 0.675,
+          "known": 1.75,
+          "idle": 1.0,
+          "duplicate": 1.5,
+          "wasted": 4.25
+        },
+        "novelty": {
+          "distinct": 1.25,
+          "fraction": 0.21666666666666667,
+          "known": 0.25,
+          "idle": 1.75,
+          "duplicate": 4.75,
+          "wasted": 6.75
+        },
+        "uniform": {
+          "distinct": 2.5,
+          "fraction": 0.45,
+          "known": 0.75,
+          "idle": 3.5,
+          "duplicate": 1.25,
+          "wasted": 5.5
+        },
+        "filtered": {
+          "distinct": 3.5,
+          "fraction": 0.6333333333333334,
+          "known": 1.5,
+          "idle": 0.75,
+          "duplicate": 2.25,
+          "wasted": 4.5
+        },
+        "uniform_expected": {
+          "distinct": 2.8075186434497423,
+          "fraction": 0.5063228415043507,
+          "known": 1.1140669992574401,
+          "idle": 2.441906631110303,
+          "duplicate": 1.636507726182514,
+          "wasted": 5.192481356550258
+        }
+      },
+      {
+        "view_weighted": {
+          "distinct": 3.25,
+          "fraction": 0.7666666666666666,
+          "known": 2.5,
+          "idle": 1.0,
+          "duplicate": 1.25,
+          "wasted": 4.75
+        },
+        "view_unweighted": {
+          "distinct": 3.25,
+          "fraction": 0.7666666666666666,
+          "known": 2.5,
+          "idle": 1.5,
+          "duplicate": 0.75,
+          "wasted": 4.75
+        },
+        "pooled_weighted": {
+          "distinct": 3.25,
+          "fraction": 0.7666666666666666,
+          "known": 2.5,
+          "idle": 0.75,
+          "duplicate": 1.5,
+          "wasted": 4.75
+        },
+        "farthest": {
+          "distinct": 3.0,
+          "fraction": 0.7111111111111111,
+          "known": 3.5,
+          "idle": 0.75,
+          "duplicate": 0.75,
+          "wasted": 5.0
+        },
+        "novelty": {
+          "distinct": 2.0,
+          "fraction": 0.4666666666666666,
+          "known": 4.0,
+          "idle": 0.0,
+          "duplicate": 2.0,
+          "wasted": 6.0
+        },
+        "uniform": {
+          "distinct": 2.75,
+          "fraction": 0.6333333333333333,
+          "known": 2.5,
+          "idle": 1.25,
+          "duplicate": 1.5,
+          "wasted": 5.25
+        },
+        "filtered": {
+          "distinct": 3.25,
+          "fraction": 0.7666666666666666,
+          "known": 2.75,
+          "idle": 0.0,
+          "duplicate": 2.0,
+          "wasted": 4.75
+        },
+        "uniform_expected": {
+          "distinct": 2.312302226314168,
+          "fraction": 0.5394697854647413,
+          "known": 2.5387152286466317,
+          "idle": 1.631235164241846,
+          "duplicate": 1.5177473807973545,
+          "wasted": 5.687697773685832
+        }
+      },
+      {
+        "view_weighted": {
+          "distinct": 3.25,
+          "fraction": 0.6166666666666667,
+          "known": 2.0,
+          "idle": 1.5,
+          "duplicate": 1.25,
+          "wasted": 4.75
+        },
+        "view_unweighted": {
+          "distinct": 3.75,
+          "fraction": 0.7000000000000001,
+          "known": 1.5,
+          "idle": 1.75,
+          "duplicate": 1.0,
+          "wasted": 4.25
+        },
+        "pooled_weighted": {
+          "distinct": 3.5,
+          "fraction": 0.6583333333333334,
+          "known": 2.0,
+          "idle": 1.25,
+          "duplicate": 1.25,
+          "wasted": 4.5
+        },
+        "farthest": {
+          "distinct": 3.0,
+          "fraction": 0.6416666666666666,
+          "known": 2.75,
+          "idle": 1.5,
+          "duplicate": 0.75,
+          "wasted": 5.0
+        },
+        "novelty": {
+          "distinct": 1.5,
+          "fraction": 0.2583333333333333,
+          "known": 2.25,
+          "idle": 0.0,
+          "duplicate": 4.25,
+          "wasted": 6.5
+        },
+        "uniform": {
+          "distinct": 2.25,
+          "fraction": 0.44166666666666665,
+          "known": 1.5,
+          "idle": 3.0,
+          "duplicate": 1.25,
+          "wasted": 5.75
+        },
+        "filtered": {
+          "distinct": 3.25,
+          "fraction": 0.6166666666666667,
+          "known": 2.25,
+          "idle": 0.5,
+          "duplicate": 2.0,
+          "wasted": 4.75
+        },
+        "uniform_expected": {
+          "distinct": 2.3024047765555573,
+          "fraction": 0.43125971206524505,
+          "known": 1.0798233896925211,
+          "idle": 3.324804274569543,
+          "duplicate": 1.2929675591823786,
+          "wasted": 5.697595223444442
+        }
+      },
+      {
+        "view_weighted": {
+          "distinct": 3.75,
+          "fraction": 0.775,
+          "known": 1.25,
+          "idle": 0.75,
+          "duplicate": 2.25,
+          "wasted": 4.25
+        },
+        "view_unweighted": {
+          "distinct": 4.5,
+          "fraction": 0.9375,
+          "known": 1.0,
+          "idle": 1.0,
+          "duplicate": 1.5,
+          "wasted": 3.5
+        },
+        "pooled_weighted": {
+          "distinct": 4.25,
+          "fraction": 0.8875,
+          "known": 2.0,
+          "idle": 0.75,
+          "duplicate": 1.0,
+          "wasted": 3.75
+        },
+        "farthest": {
+          "distinct": 3.0,
+          "fraction": 0.6375,
+          "known": 3.5,
+          "idle": 0.75,
+          "duplicate": 0.75,
+          "wasted": 5.0
+        },
+        "novelty": {
+          "distinct": 2.5,
+          "fraction": 0.5375000000000001,
+          "known": 0.75,
+          "idle": 0.25,
+          "duplicate": 4.5,
+          "wasted": 5.5
+        },
+        "uniform": {
+          "distinct": 2.5,
+          "fraction": 0.5125,
+          "known": 2.75,
+          "idle": 1.75,
+          "duplicate": 1.0,
+          "wasted": 5.5
+        },
+        "filtered": {
+          "distinct": 4.5,
+          "fraction": 0.9375,
+          "known": 1.75,
+          "idle": 0.25,
+          "duplicate": 1.5,
+          "wasted": 3.5
+        },
+        "uniform_expected": {
+          "distinct": 3.0447207369795715,
+          "fraction": 0.6370039674296993,
+          "known": 1.9492118955884887,
+          "idle": 1.3047155484053101,
+          "duplicate": 1.7013518190266297,
+          "wasted": 4.9552792630204285
+        }
+      }
+    ],
+    "means": {
+      "view_weighted": {
+        "distinct": 3.6666666666666665,
+        "fraction": 0.7152777777777778,
+        "known": 1.2916666666666667,
+        "idle": 1.0,
+        "duplicate": 2.0416666666666665,
+        "wasted": 4.333333333333333
+      },
+      "view_unweighted": {
+        "distinct": 3.9166666666666665,
+        "fraction": 0.7631944444444444,
+        "known": 1.3333333333333333,
+        "idle": 1.125,
+        "duplicate": 1.625,
+        "wasted": 4.083333333333333
+      },
+      "pooled_weighted": {
+        "distinct": 3.9583333333333335,
+        "fraction": 0.7715277777777777,
+        "known": 1.4583333333333333,
+        "idle": 0.8333333333333334,
+        "duplicate": 1.75,
+        "wasted": 4.041666666666667
+      },
+      "farthest": {
+        "distinct": 3.625,
+        "fraction": 0.7178240740740741,
+        "known": 2.625,
+        "idle": 0.8333333333333334,
+        "duplicate": 0.9166666666666666,
+        "wasted": 4.375
+      },
+      "novelty": {
+        "distinct": 1.7916666666666667,
+        "fraction": 0.3520833333333333,
+        "known": 1.3333333333333333,
+        "idle": 0.625,
+        "duplicate": 4.25,
+        "wasted": 6.208333333333333
+      },
+      "uniform": {
+        "distinct": 3.0416666666666665,
+        "fraction": 0.5868055555555555,
+        "known": 1.4583333333333333,
+        "idle": 1.7916666666666667,
+        "duplicate": 1.7083333333333333,
+        "wasted": 4.958333333333333
+      },
+      "filtered": {
+        "distinct": 3.8333333333333335,
+        "fraction": 0.7479166666666667,
+        "known": 1.5833333333333333,
+        "idle": 0.2916666666666667,
+        "duplicate": 2.2916666666666665,
+        "wasted": 4.166666666666667
+      },
+      "uniform_expected": {
+        "distinct": 2.9224852312695795,
+        "fraction": 0.565991860375987,
+        "known": 1.3494157880548512,
+        "idle": 1.6773880459517148,
+        "duplicate": 2.050710934723855,
+        "wasted": 5.07751476873042
+      }
+    },
+    "paired": {
+      "view_weighted": {
+        "mean": 0.0,
+        "wins": 0,
+        "minimum": 0.0,
+        "per_person": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "view_unweighted": {
+        "mean": -0.25,
+        "wins": 1,
+        "minimum": -0.75,
+        "per_person": [
+          0.0,
+          0.25,
+          -0.5,
+          0.0,
+          -0.5,
+          -0.75
+        ]
+      },
+      "pooled_weighted": {
+        "mean": -0.2916666666666667,
+        "wins": 0,
+        "minimum": -0.75,
+        "per_person": [
+          0.0,
+          -0.25,
+          -0.75,
+          0.0,
+          -0.25,
+          -0.5
+        ]
+      },
+      "farthest": {
+        "mean": 0.041666666666666664,
+        "wins": 3,
+        "minimum": -0.75,
+        "per_person": [
+          0.0,
+          -0.25,
+          -0.75,
+          0.25,
+          0.25,
+          0.75
+        ]
+      },
+      "novelty": {
+        "mean": 1.875,
+        "wins": 6,
+        "minimum": 1.25,
+        "per_person": [
+          2.5,
+          2.75,
+          1.75,
+          1.25,
+          1.75,
+          1.25
+        ]
+      },
+      "uniform": {
+        "mean": 0.625,
+        "wins": 6,
+        "minimum": 0.25,
+        "per_person": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          1.0,
+          1.25
+        ]
+      },
+      "filtered": {
+        "mean": -0.16666666666666666,
+        "wins": 1,
+        "minimum": -0.75,
+        "per_person": [
+          0.0,
+          0.25,
+          -0.5,
+          0.0,
+          0.0,
+          -0.75
+        ]
+      },
+      "uniform_expected": {
+        "mean": 0.7441814353970871,
+        "wins": 6,
+        "minimum": 0.19248135655025767,
+        "per_person": [
+          0.8822115846923237,
+          0.799823410989239,
+          0.19248135655025767,
+          0.9376977736858318,
+          0.9475952234444427,
+          0.7052792630204285
+        ]
+      }
+    },
+    "practical": true,
+    "incremental": false
+  },
+  "by_case": {
+    "2": {
+      "by_person": [
+        {
+          "view_weighted": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "view_unweighted": {
+            "distinct": 6.0,
+            "fraction": 1.0,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 0.0,
+            "wasted": 2.0
+          },
+          "pooled_weighted": {
+            "distinct": 6.0,
+            "fraction": 1.0,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 2.0
+          },
+          "farthest": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 0.0,
+            "wasted": 3.0
+          },
+          "novelty": {
+            "distinct": 2.0,
+            "fraction": 0.3333333333333333,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 6.0,
+            "wasted": 6.0
+          },
+          "uniform": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "filtered": {
+            "distinct": 6.0,
+            "fraction": 1.0,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 2.0
+          },
+          "uniform_expected": {
+            "distinct": 3.8518981592921517,
+            "fraction": 0.641983026548692,
+            "known": 1.226130653266332,
+            "idle": 1.0050251256281406,
+            "duplicate": 1.9169460618133756,
+            "wasted": 4.148101840707849
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 3.0
+          },
+          "view_unweighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 4.0,
+            "wasted": 4.0
+          },
+          "pooled_weighted": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 3.0
+          },
+          "farthest": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "novelty": {
+            "distinct": 1.0,
+            "fraction": 0.16666666666666666,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 7.0,
+            "wasted": 7.0
+          },
+          "uniform": {
+            "distinct": 6.0,
+            "fraction": 1.0,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 2.0
+          },
+          "filtered": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 3.0
+          },
+          "uniform_expected": {
+            "distinct": 4.318787041778125,
+            "fraction": 0.7197978402963542,
+            "known": 0.06106870229007644,
+            "idle": 0.0,
+            "duplicate": 3.6201442559317982,
+            "wasted": 3.6812129582218747
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "view_unweighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 0.0,
+            "idle": 2.0,
+            "duplicate": 2.0,
+            "wasted": 4.0
+          },
+          "pooled_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "farthest": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 3.0
+          },
+          "novelty": {
+            "distinct": 2.0,
+            "fraction": 0.3333333333333333,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 6.0,
+            "wasted": 6.0
+          },
+          "uniform": {
+            "distinct": 3.0,
+            "fraction": 0.5,
+            "known": 0.0,
+            "idle": 4.0,
+            "duplicate": 1.0,
+            "wasted": 5.0
+          },
+          "filtered": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 3.0
+          },
+          "uniform_expected": {
+            "distinct": 3.3685552029562777,
+            "fraction": 0.5614258671593796,
+            "known": 0.1318681318681314,
+            "idle": 2.197802197802198,
+            "duplicate": 2.301774467373393,
+            "wasted": 4.631444797043722
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "view_unweighted": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 2.0,
+            "duplicate": 1.0,
+            "wasted": 3.0
+          },
+          "pooled_weighted": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "farthest": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "novelty": {
+            "distinct": 3.0,
+            "fraction": 0.5,
+            "known": 5.0,
+            "idle": 0.0,
+            "duplicate": 0.0,
+            "wasted": 5.0
+          },
+          "uniform": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 1.0,
+            "idle": 2.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "filtered": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 3.0
+          },
+          "uniform_expected": {
+            "distinct": 3.593828265648882,
+            "fraction": 0.598971377608147,
+            "known": 0.37416481069042296,
+            "idle": 1.78173719376392,
+            "duplicate": 2.2502697298967753,
+            "wasted": 4.406171734351118
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "view_unweighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "pooled_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 4.0
+          },
+          "farthest": {
+            "distinct": 2.0,
+            "fraction": 0.4,
+            "known": 3.0,
+            "idle": 2.0,
+            "duplicate": 1.0,
+            "wasted": 6.0
+          },
+          "novelty": {
+            "distinct": 1.0,
+            "fraction": 0.2,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 7.0,
+            "wasted": 7.0
+          },
+          "uniform": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 1.0,
+            "idle": 2.0,
+            "duplicate": 2.0,
+            "wasted": 5.0
+          },
+          "filtered": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "uniform_expected": {
+            "distinct": 2.9168139910928845,
+            "fraction": 0.583362798218577,
+            "known": 1.060240963855421,
+            "idle": 2.4096385542168677,
+            "duplicate": 1.6133064908348267,
+            "wasted": 5.0831860089071155
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "view_unweighted": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 3.0
+          },
+          "pooled_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "farthest": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 3.0,
+            "idle": 1.0,
+            "duplicate": 0.0,
+            "wasted": 4.0
+          },
+          "novelty": {
+            "distinct": 1.0,
+            "fraction": 0.2,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 7.0,
+            "wasted": 7.0
+          },
+          "uniform": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 4.0
+          },
+          "filtered": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "uniform_expected": {
+            "distinct": 3.5118599779972084,
+            "fraction": 0.7023719955994416,
+            "known": 0.9277310924369746,
+            "idle": 1.3445378151260505,
+            "duplicate": 2.2158711144397665,
+            "wasted": 4.488140022002792
+          }
+        }
+      ],
+      "means": {
+        "view_weighted": {
+          "distinct": 4.5,
+          "fraction": 0.7944444444444444,
+          "known": 0.5,
+          "idle": 0.6666666666666666,
+          "duplicate": 2.3333333333333335,
+          "wasted": 3.5
+        },
+        "view_unweighted": {
+          "distinct": 4.666666666666667,
+          "fraction": 0.8277777777777778,
+          "known": 0.6666666666666666,
+          "idle": 1.1666666666666667,
+          "duplicate": 1.5,
+          "wasted": 3.3333333333333335
+        },
+        "pooled_weighted": {
+          "distinct": 4.666666666666667,
+          "fraction": 0.8222222222222223,
+          "known": 0.5,
+          "idle": 0.8333333333333334,
+          "duplicate": 2.0,
+          "wasted": 3.3333333333333335
+        },
+        "farthest": {
+          "distinct": 4.166666666666667,
+          "fraction": 0.7277777777777777,
+          "known": 2.0,
+          "idle": 1.0,
+          "duplicate": 0.8333333333333334,
+          "wasted": 3.8333333333333335
+        },
+        "novelty": {
+          "distinct": 1.6666666666666667,
+          "fraction": 0.28888888888888886,
+          "known": 0.8333333333333334,
+          "idle": 0.0,
+          "duplicate": 5.5,
+          "wasted": 6.333333333333333
+        },
+        "uniform": {
+          "distinct": 4.166666666666667,
+          "fraction": 0.7333333333333334,
+          "known": 0.6666666666666666,
+          "idle": 1.5,
+          "duplicate": 1.6666666666666667,
+          "wasted": 3.8333333333333335
+        },
+        "filtered": {
+          "distinct": 5.0,
+          "fraction": 0.8833333333333334,
+          "known": 0.3333333333333333,
+          "idle": 0.0,
+          "duplicate": 2.6666666666666665,
+          "wasted": 3.0
+        },
+        "uniform_expected": {
+          "distinct": 3.593623773127588,
+          "fraction": 0.6346521509050985,
+          "known": 0.6302007257345598,
+          "idle": 1.456456814422863,
+          "duplicate": 2.3197186867149893,
+          "wasted": 4.406376226872412
+        }
+      },
+      "paired": {
+        "view_weighted": {
+          "mean": 0.0,
+          "wins": 0,
+          "minimum": 0.0,
+          "per_person": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "view_unweighted": {
+          "mean": -0.16666666666666666,
+          "wins": 1,
+          "minimum": -1.0,
+          "per_person": [
+            -1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "pooled_weighted": {
+          "mean": -0.16666666666666666,
+          "wins": 0,
+          "minimum": -1.0,
+          "per_person": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "farthest": {
+          "mean": 0.3333333333333333,
+          "wins": 2,
+          "minimum": -1.0,
+          "per_person": [
+            0.0,
+            0.0,
+            -1.0,
+            1.0,
+            2.0,
+            0.0
+          ]
+        },
+        "novelty": {
+          "mean": 2.8333333333333335,
+          "wins": 6,
+          "minimum": 2.0,
+          "per_person": [
+            3.0,
+            4.0,
+            2.0,
+            2.0,
+            3.0,
+            3.0
+          ]
+        },
+        "uniform": {
+          "mean": 0.3333333333333333,
+          "wins": 3,
+          "minimum": -1.0,
+          "per_person": [
+            0.0,
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        "filtered": {
+          "mean": -0.5,
+          "wins": 0,
+          "minimum": -1.0,
+          "per_person": [
+            -1.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "uniform_expected": {
+          "mean": 0.9063762268724117,
+          "wins": 6,
+          "minimum": 0.4881400220027916,
+          "per_person": [
+            1.1481018407078483,
+            0.6812129582218747,
+            0.6314447970437223,
+            1.4061717343511182,
+            1.0831860089071155,
+            0.4881400220027916
+          ]
+        }
+      },
+      "practical": true,
+      "incremental": false
+    },
+    "3": {
+      "by_person": [
+        {
+          "view_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "view_unweighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "pooled_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "farthest": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 3.0
+          },
+          "novelty": {
+            "distinct": 2.0,
+            "fraction": 0.3333333333333333,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 6.0,
+            "wasted": 6.0
+          },
+          "uniform": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 1.0,
+            "idle": 3.0,
+            "duplicate": 0.0,
+            "wasted": 4.0
+          },
+          "filtered": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 3.0
+          },
+          "uniform_expected": {
+            "distinct": 3.6245522840871827,
+            "fraction": 0.6040920473478638,
+            "known": 0.5403050108932457,
+            "idle": 1.7429193899782136,
+            "duplicate": 2.092223315041358,
+            "wasted": 4.375447715912817
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 5.0,
+            "wasted": 5.0
+          },
+          "view_unweighted": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 5.0,
+            "wasted": 5.0
+          },
+          "pooled_weighted": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 5.0,
+            "wasted": 5.0
+          },
+          "farthest": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 3.0,
+            "idle": 0.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "novelty": {
+            "distinct": 2.0,
+            "fraction": 0.4,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 6.0,
+            "wasted": 6.0
+          },
+          "uniform": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 5.0,
+            "wasted": 5.0
+          },
+          "filtered": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 5.0,
+            "wasted": 5.0
+          },
+          "uniform_expected": {
+            "distinct": 2.5886162169958493,
+            "fraction": 0.5177232433991699,
+            "known": 0.17486338797814227,
+            "idle": 0.0,
+            "duplicate": 5.236520395026009,
+            "wasted": 5.411383783004151
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 3.0,
+            "fraction": 0.5,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 5.0
+          },
+          "view_unweighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 3.0,
+            "idle": 1.0,
+            "duplicate": 0.0,
+            "wasted": 4.0
+          },
+          "pooled_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "farthest": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 4.0
+          },
+          "novelty": {
+            "distinct": 2.0,
+            "fraction": 0.3333333333333333,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 6.0,
+            "wasted": 6.0
+          },
+          "uniform": {
+            "distinct": 3.0,
+            "fraction": 0.5,
+            "known": 2.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 5.0
+          },
+          "filtered": {
+            "distinct": 3.0,
+            "fraction": 0.5,
+            "known": 2.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 5.0
+          },
+          "uniform_expected": {
+            "distinct": 3.253151259315461,
+            "fraction": 0.5421918765525768,
+            "known": 2.1727019498607243,
+            "idle": 1.1142061281337048,
+            "duplicate": 1.45994066269011,
+            "wasted": 4.746848740684539
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 0.0,
+            "idle": 2.0,
+            "duplicate": 2.0,
+            "wasted": 4.0
+          },
+          "view_unweighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 0.0,
+            "idle": 3.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "pooled_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "farthest": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 4.0
+          },
+          "novelty": {
+            "distinct": 2.0,
+            "fraction": 0.4,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 6.0,
+            "wasted": 6.0
+          },
+          "uniform": {
+            "distinct": 2.0,
+            "fraction": 0.4,
+            "known": 0.0,
+            "idle": 2.0,
+            "duplicate": 4.0,
+            "wasted": 6.0
+          },
+          "filtered": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 4.0,
+            "wasted": 4.0
+          },
+          "uniform_expected": {
+            "distinct": 2.3062361655433663,
+            "fraction": 0.46124723310867327,
+            "known": 0.10389610389610393,
+            "idle": 3.463203463203463,
+            "duplicate": 2.1266642673570666,
+            "wasted": 5.693763834456634
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "view_unweighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 1.0,
+            "idle": 2.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "pooled_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "farthest": {
+            "distinct": 3.0,
+            "fraction": 0.5,
+            "known": 2.0,
+            "idle": 2.0,
+            "duplicate": 1.0,
+            "wasted": 5.0
+          },
+          "novelty": {
+            "distinct": 3.0,
+            "fraction": 0.5,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 4.0,
+            "wasted": 5.0
+          },
+          "uniform": {
+            "distinct": 2.0,
+            "fraction": 0.3333333333333333,
+            "known": 0.0,
+            "idle": 5.0,
+            "duplicate": 1.0,
+            "wasted": 6.0
+          },
+          "filtered": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 2.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 4.0
+          },
+          "uniform_expected": {
+            "distinct": 2.526214229578361,
+            "fraction": 0.42103570492972686,
+            "known": 0.5210727969348659,
+            "idle": 3.0651340996168583,
+            "duplicate": 1.8875788738699146,
+            "wasted": 5.473785770421639
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "view_unweighted": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 3.0
+          },
+          "pooled_weighted": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "farthest": {
+            "distinct": 1.0,
+            "fraction": 0.2,
+            "known": 6.0,
+            "idle": 1.0,
+            "duplicate": 0.0,
+            "wasted": 7.0
+          },
+          "novelty": {
+            "distinct": 2.0,
+            "fraction": 0.4,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 6.0,
+            "wasted": 6.0
+          },
+          "uniform": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 2.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "filtered": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "uniform_expected": {
+            "distinct": 3.235462265747893,
+            "fraction": 0.6470924531495786,
+            "known": 2.1003861003861006,
+            "idle": 1.0296010296010296,
+            "duplicate": 1.6345506042649767,
+            "wasted": 4.764537734252107
+          }
+        }
+      ],
+      "means": {
+        "view_weighted": {
+          "distinct": 3.8333333333333335,
+          "fraction": 0.7055555555555554,
+          "known": 0.8333333333333334,
+          "idle": 0.8333333333333334,
+          "duplicate": 2.5,
+          "wasted": 4.166666666666667
+        },
+        "view_unweighted": {
+          "distinct": 4.0,
+          "fraction": 0.7333333333333334,
+          "known": 0.8333333333333334,
+          "idle": 1.3333333333333333,
+          "duplicate": 1.8333333333333333,
+          "wasted": 4.0
+        },
+        "pooled_weighted": {
+          "distinct": 4.0,
+          "fraction": 0.7333333333333334,
+          "known": 0.8333333333333334,
+          "idle": 0.6666666666666666,
+          "duplicate": 2.5,
+          "wasted": 4.0
+        },
+        "farthest": {
+          "distinct": 3.5,
+          "fraction": 0.6333333333333333,
+          "known": 2.3333333333333335,
+          "idle": 1.0,
+          "duplicate": 1.1666666666666667,
+          "wasted": 4.5
+        },
+        "novelty": {
+          "distinct": 2.1666666666666665,
+          "fraction": 0.39444444444444443,
+          "known": 0.16666666666666666,
+          "idle": 0.0,
+          "duplicate": 5.666666666666667,
+          "wasted": 5.833333333333333
+        },
+        "uniform": {
+          "distinct": 3.0,
+          "fraction": 0.5499999999999999,
+          "known": 0.6666666666666666,
+          "idle": 2.0,
+          "duplicate": 2.3333333333333335,
+          "wasted": 5.0
+        },
+        "filtered": {
+          "distinct": 4.0,
+          "fraction": 0.7333333333333334,
+          "known": 0.8333333333333334,
+          "idle": 0.0,
+          "duplicate": 3.1666666666666665,
+          "wasted": 4.0
+        },
+        "uniform_expected": {
+          "distinct": 2.9223720702113525,
+          "fraction": 0.5322304264145982,
+          "known": 0.9355375583248637,
+          "idle": 1.7358440184222115,
+          "duplicate": 2.4062463530415723,
+          "wasted": 5.0776279297886475
+        }
+      },
+      "paired": {
+        "view_weighted": {
+          "mean": 0.0,
+          "wins": 0,
+          "minimum": 0.0,
+          "per_person": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "view_unweighted": {
+          "mean": -0.16666666666666666,
+          "wins": 0,
+          "minimum": -1.0,
+          "per_person": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "pooled_weighted": {
+          "mean": -0.16666666666666666,
+          "wins": 0,
+          "minimum": -1.0,
+          "per_person": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "farthest": {
+          "mean": 0.3333333333333333,
+          "wins": 2,
+          "minimum": -1.0,
+          "per_person": [
+            -1.0,
+            -1.0,
+            -1.0,
+            0.0,
+            1.0,
+            4.0
+          ]
+        },
+        "novelty": {
+          "mean": 1.6666666666666667,
+          "wins": 6,
+          "minimum": 1.0,
+          "per_person": [
+            2.0,
+            1.0,
+            1.0,
+            2.0,
+            1.0,
+            3.0
+          ]
+        },
+        "uniform": {
+          "mean": 0.8333333333333334,
+          "wins": 3,
+          "minimum": 0.0,
+          "per_person": [
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            2.0,
+            1.0
+          ]
+        },
+        "filtered": {
+          "mean": -0.16666666666666666,
+          "wins": 0,
+          "minimum": -1.0,
+          "per_person": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "uniform_expected": {
+          "mean": 0.9109612631219811,
+          "wins": 5,
+          "minimum": -0.253151259315461,
+          "per_person": [
+            0.37544771591281734,
+            0.4113837830041507,
+            -0.253151259315461,
+            1.6937638344566337,
+            1.4737857704216388,
+            1.764537734252107
+          ]
+        }
+      },
+      "practical": true,
+      "incremental": false
+    },
+    "4": {
+      "by_person": [
+        {
+          "view_weighted": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "view_unweighted": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 3.0
+          },
+          "pooled_weighted": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "farthest": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 3.0,
+            "idle": 1.0,
+            "duplicate": 0.0,
+            "wasted": 4.0
+          },
+          "novelty": {
+            "distinct": 3.0,
+            "fraction": 0.5,
+            "known": 2.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 5.0
+          },
+          "uniform": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "filtered": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 4.0,
+            "wasted": 4.0
+          },
+          "uniform_expected": {
+            "distinct": 4.008539923458723,
+            "fraction": 0.6680899872431204,
+            "known": 0.7894736842105263,
+            "idle": 1.0526315789473684,
+            "duplicate": 2.1493548133833826,
+            "wasted": 3.9914600765412773
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "view_unweighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "pooled_weighted": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "farthest": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "novelty": {
+            "distinct": 1.0,
+            "fraction": 0.2,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 7.0,
+            "wasted": 7.0
+          },
+          "uniform": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "filtered": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "uniform_expected": {
+            "distinct": 3.11326107690905,
+            "fraction": 0.6226522153818099,
+            "known": 1.1428571428571432,
+            "idle": 0.0,
+            "duplicate": 3.743881780233807,
+            "wasted": 4.886738923090951
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "view_unweighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 2.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "pooled_weighted": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "farthest": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 5.0
+          },
+          "novelty": {
+            "distinct": 1.0,
+            "fraction": 0.2,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 7.0,
+            "wasted": 7.0
+          },
+          "uniform": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 0.0,
+            "idle": 4.0,
+            "duplicate": 1.0,
+            "wasted": 5.0
+          },
+          "filtered": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 2.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 4.0
+          },
+          "uniform_expected": {
+            "distinct": 2.715489720134352,
+            "fraction": 0.5430979440268704,
+            "known": 0.4482758620689653,
+            "idle": 3.413793103448276,
+            "duplicate": 1.422441314348407,
+            "wasted": 5.284510279865648
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "view_unweighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "pooled_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "farthest": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 3.0,
+            "idle": 1.0,
+            "duplicate": 0.0,
+            "wasted": 4.0
+          },
+          "novelty": {
+            "distinct": 3.0,
+            "fraction": 0.5,
+            "known": 3.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 5.0
+          },
+          "uniform": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 3.0
+          },
+          "filtered": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 3.0,
+            "idle": 0.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "uniform_expected": {
+            "distinct": 3.3491444740644236,
+            "fraction": 0.5581907456774039,
+            "known": 1.6768000000000003,
+            "idle": 1.28,
+            "duplicate": 1.694055525935576,
+            "wasted": 4.650855525935576
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "view_unweighted": {
+            "distinct": 6.0,
+            "fraction": 1.0,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 2.0
+          },
+          "pooled_weighted": {
+            "distinct": 5.0,
+            "fraction": 0.8333333333333334,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "farthest": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 3.0,
+            "idle": 1.0,
+            "duplicate": 0.0,
+            "wasted": 4.0
+          },
+          "novelty": {
+            "distinct": 2.0,
+            "fraction": 0.3333333333333333,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 6.0,
+            "wasted": 6.0
+          },
+          "uniform": {
+            "distinct": 3.0,
+            "fraction": 0.5,
+            "known": 1.0,
+            "idle": 2.0,
+            "duplicate": 2.0,
+            "wasted": 5.0
+          },
+          "filtered": {
+            "distinct": 4.0,
+            "fraction": 0.6666666666666666,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "uniform_expected": {
+            "distinct": 3.2093397004259105,
+            "fraction": 0.534889950070985,
+            "known": 0.34909090909090956,
+            "idle": 2.88,
+            "duplicate": 1.56156939048318,
+            "wasted": 4.790660299574089
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "view_unweighted": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 0.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "pooled_weighted": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 3.0
+          },
+          "farthest": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 4.0
+          },
+          "novelty": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "uniform": {
+            "distinct": 1.0,
+            "fraction": 0.2,
+            "known": 5.0,
+            "idle": 2.0,
+            "duplicate": 0.0,
+            "wasted": 7.0
+          },
+          "filtered": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "uniform_expected": {
+            "distinct": 3.186775101470381,
+            "fraction": 0.6373550202940762,
+            "known": 1.6849315068493154,
+            "idle": 1.36986301369863,
+            "duplicate": 1.7584303779816737,
+            "wasted": 4.813224898529619
+          }
+        }
+      ],
+      "means": {
+        "view_weighted": {
+          "distinct": 4.166666666666667,
+          "fraction": 0.7611111111111111,
+          "known": 0.5,
+          "idle": 0.8333333333333334,
+          "duplicate": 2.5,
+          "wasted": 3.8333333333333335
+        },
+        "view_unweighted": {
+          "distinct": 4.666666666666667,
+          "fraction": 0.85,
+          "known": 0.8333333333333334,
+          "idle": 1.0,
+          "duplicate": 1.5,
+          "wasted": 3.3333333333333335
+        },
+        "pooled_weighted": {
+          "distinct": 4.833333333333333,
+          "fraction": 0.8888888888888888,
+          "known": 0.6666666666666666,
+          "idle": 0.8333333333333334,
+          "duplicate": 1.6666666666666667,
+          "wasted": 3.1666666666666665
+        },
+        "farthest": {
+          "distinct": 4.0,
+          "fraction": 0.7333333333333333,
+          "known": 2.1666666666666665,
+          "idle": 0.8333333333333334,
+          "duplicate": 1.0,
+          "wasted": 4.0
+        },
+        "novelty": {
+          "distinct": 2.3333333333333335,
+          "fraction": 0.4222222222222222,
+          "known": 1.0,
+          "idle": 0.0,
+          "duplicate": 4.666666666666667,
+          "wasted": 5.666666666666667
+        },
+        "uniform": {
+          "distinct": 3.5,
+          "fraction": 0.6277777777777779,
+          "known": 1.3333333333333333,
+          "idle": 1.6666666666666667,
+          "duplicate": 1.5,
+          "wasted": 4.5
+        },
+        "filtered": {
+          "distinct": 4.166666666666667,
+          "fraction": 0.7666666666666666,
+          "known": 1.3333333333333333,
+          "idle": 0.0,
+          "duplicate": 2.5,
+          "wasted": 3.8333333333333335
+        },
+        "uniform_expected": {
+          "distinct": 3.263758332743807,
+          "fraction": 0.594045977115711,
+          "known": 1.0152381841794766,
+          "idle": 1.6660479493490457,
+          "duplicate": 2.054955533727671,
+          "wasted": 4.736241667256193
+        }
+      },
+      "paired": {
+        "view_weighted": {
+          "mean": 0.0,
+          "wins": 0,
+          "minimum": 0.0,
+          "per_person": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "view_unweighted": {
+          "mean": -0.5,
+          "wins": 0,
+          "minimum": -2.0,
+          "per_person": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -2.0,
+            -1.0
+          ]
+        },
+        "pooled_weighted": {
+          "mean": -0.6666666666666666,
+          "wins": 0,
+          "minimum": -1.0,
+          "per_person": [
+            0.0,
+            -1.0,
+            -1.0,
+            0.0,
+            -1.0,
+            -1.0
+          ]
+        },
+        "farthest": {
+          "mean": 0.16666666666666666,
+          "wins": 2,
+          "minimum": -1.0,
+          "per_person": [
+            1.0,
+            -1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "novelty": {
+          "mean": 1.8333333333333333,
+          "wins": 5,
+          "minimum": 0.0,
+          "per_person": [
+            2.0,
+            3.0,
+            3.0,
+            1.0,
+            2.0,
+            0.0
+          ]
+        },
+        "uniform": {
+          "mean": 0.6666666666666666,
+          "wins": 3,
+          "minimum": -1.0,
+          "per_person": [
+            0.0,
+            0.0,
+            1.0,
+            -1.0,
+            1.0,
+            3.0
+          ]
+        },
+        "filtered": {
+          "mean": 0.0,
+          "wins": 1,
+          "minimum": -1.0,
+          "per_person": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "uniform_expected": {
+          "mean": 0.9029083339228601,
+          "wins": 6,
+          "minimum": 0.6508555259355764,
+          "per_person": [
+            0.9914600765412773,
+            0.8867389230909501,
+            1.284510279865648,
+            0.6508555259355764,
+            0.7906602995740895,
+            0.8132248985296191
+          ]
+        }
+      },
+      "practical": true,
+      "incremental": false
+    },
+    "5": {
+      "by_person": [
+        {
+          "view_weighted": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 2.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "view_unweighted": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 3.0,
+            "wasted": 5.0
+          },
+          "pooled_weighted": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 5.0
+          },
+          "farthest": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 3.0,
+            "idle": 1.0,
+            "duplicate": 0.0,
+            "wasted": 4.0
+          },
+          "novelty": {
+            "distinct": 1.0,
+            "fraction": 0.2,
+            "known": 0.0,
+            "idle": 7.0,
+            "duplicate": 0.0,
+            "wasted": 7.0
+          },
+          "uniform": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 1.0,
+            "idle": 1.0,
+            "duplicate": 3.0,
+            "wasted": 5.0
+          },
+          "filtered": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 3.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 5.0
+          },
+          "uniform_expected": {
+            "distinct": 2.986163294392646,
+            "fraction": 0.5972326588785293,
+            "known": 1.5144032921810697,
+            "idle": 1.646090534979424,
+            "duplicate": 1.8533428784468602,
+            "wasted": 5.013836705607353
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 3.0
+          },
+          "view_unweighted": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 0.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 3.0
+          },
+          "pooled_weighted": {
+            "distinct": 5.0,
+            "fraction": 1.0,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 2.0,
+            "wasted": 3.0
+          },
+          "farthest": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 3.0,
+            "idle": 0.0,
+            "duplicate": 1.0,
+            "wasted": 4.0
+          },
+          "novelty": {
+            "distinct": 2.0,
+            "fraction": 0.4,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 5.0,
+            "wasted": 6.0
+          },
+          "uniform": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 4.0,
+            "wasted": 5.0
+          },
+          "filtered": {
+            "distinct": 4.0,
+            "fraction": 0.8,
+            "known": 1.0,
+            "idle": 0.0,
+            "duplicate": 3.0,
+            "wasted": 4.0
+          },
+          "uniform_expected": {
+            "distinct": 3.7800420203600202,
+            "fraction": 0.7560084040720041,
+            "known": 0.20960698689956292,
+            "idle": 0.0,
+            "duplicate": 4.010350992740417,
+            "wasted": 4.21995797963998
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 1.0,
+            "fraction": 0.2,
+            "known": 4.0,
+            "idle": 3.0,
+            "duplicate": 0.0,
+            "wasted": 7.0
+          },
+          "view_unweighted": {
+            "distinct": 2.0,
+            "fraction": 0.4,
+            "known": 4.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 6.0
+          },
+          "pooled_weighted": {
+            "distinct": 2.0,
+            "fraction": 0.4,
+            "known": 3.0,
+            "idle": 2.0,
+            "duplicate": 1.0,
+            "wasted": 6.0
+          },
+          "farthest": {
+            "distinct": 3.0,
+            "fraction": 0.6,
+            "known": 3.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 5.0
+          },
+          "novelty": {
+            "distinct": 0.0,
+            "fraction": 0.0,
+            "known": 1.0,
+            "idle": 7.0,
+            "duplicate": 0.0,
+            "wasted": 8.0
+          },
+          "uniform": {
+            "distinct": 1.0,
+            "fraction": 0.2,
+            "known": 1.0,
+            "idle": 6.0,
+            "duplicate": 0.0,
+            "wasted": 7.0
+          },
+          "filtered": {
+            "distinct": 2.0,
+            "fraction": 0.4,
+            "known": 2.0,
+            "idle": 3.0,
+            "duplicate": 1.0,
+            "wasted": 6.0
+          },
+          "uniform_expected": {
+            "distinct": 1.8928783913928795,
+            "fraction": 0.3785756782785759,
+            "known": 1.703422053231939,
+            "idle": 3.041825095057034,
+            "duplicate": 1.361874460318147,
+            "wasted": 6.1071216086071205
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 0.0,
+            "fraction": null,
+            "known": 8.0,
+            "idle": 0.0,
+            "duplicate": 0.0,
+            "wasted": 8.0
+          },
+          "view_unweighted": {
+            "distinct": 0.0,
+            "fraction": null,
+            "known": 8.0,
+            "idle": 0.0,
+            "duplicate": 0.0,
+            "wasted": 8.0
+          },
+          "pooled_weighted": {
+            "distinct": 0.0,
+            "fraction": null,
+            "known": 8.0,
+            "idle": 0.0,
+            "duplicate": 0.0,
+            "wasted": 8.0
+          },
+          "farthest": {
+            "distinct": 0.0,
+            "fraction": null,
+            "known": 8.0,
+            "idle": 0.0,
+            "duplicate": 0.0,
+            "wasted": 8.0
+          },
+          "novelty": {
+            "distinct": 0.0,
+            "fraction": null,
+            "known": 8.0,
+            "idle": 0.0,
+            "duplicate": 0.0,
+            "wasted": 8.0
+          },
+          "uniform": {
+            "distinct": 0.0,
+            "fraction": null,
+            "known": 8.0,
+            "idle": 0.0,
+            "duplicate": 0.0,
+            "wasted": 8.0
+          },
+          "filtered": {
+            "distinct": 0.0,
+            "fraction": null,
+            "known": 8.0,
+            "idle": 0.0,
+            "duplicate": 0.0,
+            "wasted": 8.0
+          },
+          "uniform_expected": {
+            "distinct": 0.0,
+            "fraction": null,
+            "known": 8.0,
+            "idle": 0.0,
+            "duplicate": 0.0,
+            "wasted": 8.0
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 1.0,
+            "fraction": 0.3333333333333333,
+            "known": 4.0,
+            "idle": 3.0,
+            "duplicate": 0.0,
+            "wasted": 7.0
+          },
+          "view_unweighted": {
+            "distinct": 1.0,
+            "fraction": 0.3333333333333333,
+            "known": 3.0,
+            "idle": 3.0,
+            "duplicate": 1.0,
+            "wasted": 7.0
+          },
+          "pooled_weighted": {
+            "distinct": 1.0,
+            "fraction": 0.3333333333333333,
+            "known": 5.0,
+            "idle": 2.0,
+            "duplicate": 0.0,
+            "wasted": 7.0
+          },
+          "farthest": {
+            "distinct": 3.0,
+            "fraction": 1.0,
+            "known": 3.0,
+            "idle": 1.0,
+            "duplicate": 1.0,
+            "wasted": 5.0
+          },
+          "novelty": {
+            "distinct": 0.0,
+            "fraction": 0.0,
+            "known": 8.0,
+            "idle": 0.0,
+            "duplicate": 0.0,
+            "wasted": 8.0
+          },
+          "uniform": {
+            "distinct": 1.0,
+            "fraction": 0.3333333333333333,
+            "known": 4.0,
+            "idle": 3.0,
+            "duplicate": 0.0,
+            "wasted": 7.0
+          },
+          "filtered": {
+            "distinct": 1.0,
+            "fraction": 0.3333333333333333,
+            "known": 5.0,
+            "idle": 2.0,
+            "duplicate": 0.0,
+            "wasted": 7.0
+          },
+          "uniform_expected": {
+            "distinct": 0.5572511851250741,
+            "fraction": 0.18575039504169136,
+            "known": 2.3888888888888884,
+            "idle": 4.944444444444445,
+            "duplicate": 0.10941548154159253,
+            "wasted": 7.442748814874926
+          }
+        },
+        {
+          "view_weighted": {
+            "distinct": 2.0,
+            "fraction": 0.5,
+            "known": 3.0,
+            "idle": 2.0,
+            "duplicate": 1.0,
+            "wasted": 6.0
+          },
+          "view_unweighted": {
+            "distinct": 3.0,
+            "fraction": 0.75,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 5.0
+          },
+          "pooled_weighted": {
+            "distinct": 3.0,
+            "fraction": 0.75,
+            "known": 4.0,
+            "idle": 1.0,
+            "duplicate": 0.0,
+            "wasted": 5.0
+          },
+          "farthest": {
+            "distinct": 3.0,
+            "fraction": 0.75,
+            "known": 4.0,
+            "idle": 0.0,
+            "duplicate": 1.0,
+            "wasted": 5.0
+          },
+          "novelty": {
+            "distinct": 3.0,
+            "fraction": 0.75,
+            "known": 2.0,
+            "idle": 1.0,
+            "duplicate": 2.0,
+            "wasted": 5.0
+          },
+          "uniform": {
+            "distinct": 1.0,
+            "fraction": 0.25,
+            "known": 4.0,
+            "idle": 2.0,
+            "duplicate": 1.0,
+            "wasted": 7.0
+          },
+          "filtered": {
+            "distinct": 3.0,
+            "fraction": 0.75,
+            "known": 4.0,
+            "idle": 1.0,
+            "duplicate": 0.0,
+            "wasted": 5.0
+          },
+          "uniform_expected": {
+            "distinct": 2.244785602702803,
+            "fraction": 0.5611964006757008,
+            "known": 3.083798882681564,
+            "idle": 1.4748603351955307,
+            "duplicate": 1.196555179420102,
+            "wasted": 5.7552143972971965
+          }
+        }
+      ],
+      "means": {
+        "view_weighted": {
+          "distinct": 2.1666666666666665,
+          "fraction": 0.5666666666666667,
+          "known": 3.3333333333333335,
+          "idle": 1.6666666666666667,
+          "duplicate": 0.8333333333333334,
+          "wasted": 5.833333333333333
+        },
+        "view_unweighted": {
+          "distinct": 2.3333333333333335,
+          "fraction": 0.6166666666666667,
+          "known": 3.0,
+          "idle": 1.0,
+          "duplicate": 1.6666666666666667,
+          "wasted": 5.666666666666667
+        },
+        "pooled_weighted": {
+          "distinct": 2.3333333333333335,
+          "fraction": 0.6166666666666667,
+          "known": 3.8333333333333335,
+          "idle": 1.0,
+          "duplicate": 0.8333333333333334,
+          "wasted": 5.666666666666667
+        },
+        "farthest": {
+          "distinct": 2.8333333333333335,
+          "fraction": 0.79,
+          "known": 4.0,
+          "idle": 0.5,
+          "duplicate": 0.6666666666666666,
+          "wasted": 5.166666666666667
+        },
+        "novelty": {
+          "distinct": 1.0,
+          "fraction": 0.27,
+          "known": 3.3333333333333335,
+          "idle": 2.5,
+          "duplicate": 1.1666666666666667,
+          "wasted": 7.0
+        },
+        "uniform": {
+          "distinct": 1.5,
+          "fraction": 0.3966666666666666,
+          "known": 3.1666666666666665,
+          "idle": 2.0,
+          "duplicate": 1.3333333333333333,
+          "wasted": 6.5
+        },
+        "filtered": {
+          "distinct": 2.1666666666666665,
+          "fraction": 0.5766666666666667,
+          "known": 3.8333333333333335,
+          "idle": 1.1666666666666667,
+          "duplicate": 0.8333333333333334,
+          "wasted": 5.833333333333333
+        },
+        "uniform_expected": {
+          "distinct": 1.9101867489955702,
+          "fraction": 0.4957527073893003,
+          "known": 2.8166866839805036,
+          "idle": 1.8512034016127392,
+          "duplicate": 1.4219231654111864,
+          "wasted": 6.089813251004429
+        }
+      },
+      "paired": {
+        "view_weighted": {
+          "mean": 0.0,
+          "wins": 0,
+          "minimum": 0.0,
+          "per_person": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "view_unweighted": {
+          "mean": -0.16666666666666666,
+          "wins": 1,
+          "minimum": -1.0,
+          "per_person": [
+            1.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "pooled_weighted": {
+          "mean": -0.16666666666666666,
+          "wins": 1,
+          "minimum": -1.0,
+          "per_person": [
+            1.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "farthest": {
+          "mean": -0.6666666666666666,
+          "wins": 1,
+          "minimum": -2.0,
+          "per_person": [
+            0.0,
+            1.0,
+            -2.0,
+            0.0,
+            -2.0,
+            -1.0
+          ]
+        },
+        "novelty": {
+          "mean": 1.1666666666666667,
+          "wins": 4,
+          "minimum": -1.0,
+          "per_person": [
+            3.0,
+            3.0,
+            1.0,
+            0.0,
+            1.0,
+            -1.0
+          ]
+        },
+        "uniform": {
+          "mean": 0.6666666666666666,
+          "wins": 3,
+          "minimum": 0.0,
+          "per_person": [
+            1.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "filtered": {
+          "mean": 0.0,
+          "wins": 2,
+          "minimum": -1.0,
+          "per_person": [
+            1.0,
+            1.0,
+            -1.0,
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "uniform_expected": {
+          "mean": 0.2564799176710962,
+          "wins": 3,
+          "minimum": -0.8928783913928795,
+          "per_person": [
+            1.0138367056073538,
+            1.2199579796399798,
+            -0.8928783913928795,
+            0.0,
+            0.4427488148749259,
+            -0.24478560270280303
+          ]
+        }
+      },
+      "practical": false,
+      "incremental": false
+    }
+  },
+  "cells": {
+    "case2_held1": {
+      "pool": 796,
+      "discoverable": 6,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "pool_support": [
+        100,
+        60,
+        83,
+        97,
+        15,
+        17,
+        100,
+        20,
+        97,
+        97,
+        10,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "view_unweighted": {
+          "distinct": 6,
+          "fraction": 1.0,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 0,
+          "wasted": 2
+        },
+        "pooled_weighted": {
+          "distinct": 6,
+          "fraction": 1.0,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 2
+        },
+        "farthest": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 0,
+          "wasted": 3
+        },
+        "novelty": {
+          "distinct": 2,
+          "fraction": 0.3333333333333333,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 6,
+          "wasted": 6
+        },
+        "uniform": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "filtered": {
+          "distinct": 6,
+          "fraction": 1.0,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 2
+        },
+        "uniform_expected": {
+          "distinct": 3.8518981592921517,
+          "fraction": 0.641983026548692,
+          "known": 1.226130653266332,
+          "idle": 1.0050251256281406,
+          "duplicate": 1.9169460618133756,
+          "wasted": 4.148101840707849
+        }
+      },
+      "encoder_cost": [
+        11.958597421878949,
+        11.91074846
+      ],
+      "selection_cost": [
+        0.17031727195717394,
+        0.17169141200000126
+      ]
+    },
+    "case2_held2": {
+      "pool": 393,
+      "discoverable": 6,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "pool_support": [
+        98,
+        0,
+        20,
+        88,
+        3,
+        0,
+        81,
+        0,
+        51,
+        52,
+        0,
+        0
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 3
+        },
+        "view_unweighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 4,
+          "wasted": 4
+        },
+        "pooled_weighted": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 3
+        },
+        "farthest": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "novelty": {
+          "distinct": 1,
+          "fraction": 0.16666666666666666,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 7,
+          "wasted": 7
+        },
+        "uniform": {
+          "distinct": 6,
+          "fraction": 1.0,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 2
+        },
+        "filtered": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 3
+        },
+        "uniform_expected": {
+          "distinct": 4.318787041778125,
+          "fraction": 0.7197978402963542,
+          "known": 0.06106870229007644,
+          "idle": 0.0,
+          "duplicate": 3.6201442559317982,
+          "wasted": 3.6812129582218747
+        }
+      },
+      "encoder_cost": [
+        5.124245575862005,
+        5.083806092
+      ],
+      "selection_cost": [
+        0.03985318914055824,
+        0.04000524900000002
+      ]
+    },
+    "case2_held3": {
+      "pool": 364,
+      "discoverable": 6,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "pool_support": [
+        88,
+        0,
+        65,
+        32,
+        0,
+        3,
+        1,
+        3,
+        31,
+        41,
+        0,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "view_unweighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 0,
+          "idle": 2,
+          "duplicate": 2,
+          "wasted": 4
+        },
+        "pooled_weighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "farthest": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 3
+        },
+        "novelty": {
+          "distinct": 2,
+          "fraction": 0.3333333333333333,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 6,
+          "wasted": 6
+        },
+        "uniform": {
+          "distinct": 3,
+          "fraction": 0.5,
+          "known": 0,
+          "idle": 4,
+          "duplicate": 1,
+          "wasted": 5
+        },
+        "filtered": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 3
+        },
+        "uniform_expected": {
+          "distinct": 3.3685552029562777,
+          "fraction": 0.5614258671593796,
+          "known": 0.1318681318681314,
+          "idle": 2.197802197802198,
+          "duplicate": 2.301774467373393,
+          "wasted": 4.631444797043722
+        }
+      },
+      "encoder_cost": [
+        4.8226443289313465,
+        4.815009816
+      ],
+      "selection_cost": [
+        0.033352237893268466,
+        0.03199522099999896
+      ]
+    },
+    "case2_held4": {
+      "pool": 449,
+      "discoverable": 6,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "pool_support": [
+        85,
+        0,
+        42,
+        77,
+        4,
+        0,
+        5,
+        3,
+        56,
+        63,
+        14,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "view_unweighted": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 2,
+          "duplicate": 1,
+          "wasted": 3
+        },
+        "pooled_weighted": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "farthest": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "novelty": {
+          "distinct": 3,
+          "fraction": 0.5,
+          "known": 5,
+          "idle": 0,
+          "duplicate": 0,
+          "wasted": 5
+        },
+        "uniform": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 1,
+          "idle": 2,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "filtered": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 3
+        },
+        "uniform_expected": {
+          "distinct": 3.593828265648882,
+          "fraction": 0.598971377608147,
+          "known": 0.37416481069042296,
+          "idle": 1.78173719376392,
+          "duplicate": 2.2502697298967753,
+          "wasted": 4.406171734351118
+        }
+      },
+      "encoder_cost": [
+        4.809546185890213,
+        4.799101702999998
+      ],
+      "selection_cost": [
+        0.05217096791602671,
+        0.051853614000002324
+      ]
+    },
+    "case2_held5": {
+      "pool": 332,
+      "discoverable": 5,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "pool_support": [
+        7,
+        0,
+        46,
+        38,
+        0,
+        36,
+        0,
+        1,
+        41,
+        56,
+        7,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "view_unweighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "pooled_weighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 4
+        },
+        "farthest": {
+          "distinct": 2,
+          "fraction": 0.4,
+          "known": 3,
+          "idle": 2,
+          "duplicate": 1,
+          "wasted": 6
+        },
+        "novelty": {
+          "distinct": 1,
+          "fraction": 0.2,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 7,
+          "wasted": 7
+        },
+        "uniform": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 1,
+          "idle": 2,
+          "duplicate": 2,
+          "wasted": 5
+        },
+        "filtered": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "uniform_expected": {
+          "distinct": 2.9168139910928845,
+          "fraction": 0.583362798218577,
+          "known": 1.060240963855421,
+          "idle": 2.4096385542168677,
+          "duplicate": 1.6133064908348267,
+          "wasted": 5.0831860089071155
+        }
+      },
+      "encoder_cost": [
+        3.507519731996581,
+        3.5008818730000044
+      ],
+      "selection_cost": [
+        0.026993446052074432,
+        0.028000710000000595
+      ]
+    },
+    "case2_held6": {
+      "pool": 595,
+      "discoverable": 5,
+      "base": [
+        1,
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "pool_support": [
+        100,
+        0,
+        54,
+        0,
+        24,
+        14,
+        84,
+        19,
+        89,
+        99,
+        12,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "view_unweighted": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 3
+        },
+        "pooled_weighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "farthest": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 3,
+          "idle": 1,
+          "duplicate": 0,
+          "wasted": 4
+        },
+        "novelty": {
+          "distinct": 1,
+          "fraction": 0.2,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 7,
+          "wasted": 7
+        },
+        "uniform": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 4
+        },
+        "filtered": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "uniform_expected": {
+          "distinct": 3.5118599779972084,
+          "fraction": 0.7023719955994416,
+          "known": 0.9277310924369746,
+          "idle": 1.3445378151260505,
+          "duplicate": 2.2158711144397665,
+          "wasted": 4.488140022002792
+        }
+      },
+      "encoder_cost": [
+        6.33813463896513,
+        6.133193128999999
+      ],
+      "selection_cost": [
+        0.1068499879911542,
+        0.10804567000000276
+      ]
+    },
+    "case3_held1": {
+      "pool": 459,
+      "discoverable": 6,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "pool_support": [
+        65,
+        89,
+        11,
+        45,
+        20,
+        3,
+        5,
+        3,
+        34,
+        9,
+        75,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "view_unweighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "pooled_weighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "farthest": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 3
+        },
+        "novelty": {
+          "distinct": 2,
+          "fraction": 0.3333333333333333,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 6,
+          "wasted": 6
+        },
+        "uniform": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 1,
+          "idle": 3,
+          "duplicate": 0,
+          "wasted": 4
+        },
+        "filtered": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 3
+        },
+        "uniform_expected": {
+          "distinct": 3.6245522840871827,
+          "fraction": 0.6040920473478638,
+          "known": 0.5403050108932457,
+          "idle": 1.7429193899782136,
+          "duplicate": 2.092223315041358,
+          "wasted": 4.375447715912817
+        }
+      },
+      "encoder_cost": [
+        4.882006690138951,
+        4.745800932000002
+      ],
+      "selection_cost": [
+        0.06336298794485629,
+        0.06017501200000197
+      ]
+    },
+    "case3_held2": {
+      "pool": 183,
+      "discoverable": 5,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "pool_support": [
+        93,
+        68,
+        2,
+        1,
+        16,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 5,
+          "wasted": 5
+        },
+        "view_unweighted": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 5,
+          "wasted": 5
+        },
+        "pooled_weighted": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 5,
+          "wasted": 5
+        },
+        "farthest": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 3,
+          "idle": 0,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "novelty": {
+          "distinct": 2,
+          "fraction": 0.4,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 6,
+          "wasted": 6
+        },
+        "uniform": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 5,
+          "wasted": 5
+        },
+        "filtered": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 5,
+          "wasted": 5
+        },
+        "uniform_expected": {
+          "distinct": 2.5886162169958493,
+          "fraction": 0.5177232433991699,
+          "known": 0.17486338797814227,
+          "idle": 0.0,
+          "duplicate": 5.236520395026009,
+          "wasted": 5.411383783004151
+        }
+      },
+      "encoder_cost": [
+        1.8815659121610224,
+        1.8602413959999993
+      ],
+      "selection_cost": [
+        0.00845832098275423,
+        0.007994666000001871
+      ]
+    },
+    "case3_held3": {
+      "pool": 718,
+      "discoverable": 6,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "pool_support": [
+        85,
+        100,
+        32,
+        51,
+        23,
+        4,
+        3,
+        65,
+        70,
+        91,
+        94,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 3,
+          "fraction": 0.5,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 5
+        },
+        "view_unweighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 3,
+          "idle": 1,
+          "duplicate": 0,
+          "wasted": 4
+        },
+        "pooled_weighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "farthest": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 4
+        },
+        "novelty": {
+          "distinct": 2,
+          "fraction": 0.3333333333333333,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 6,
+          "wasted": 6
+        },
+        "uniform": {
+          "distinct": 3,
+          "fraction": 0.5,
+          "known": 2,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 5
+        },
+        "filtered": {
+          "distinct": 3,
+          "fraction": 0.5,
+          "known": 2,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 5
+        },
+        "uniform_expected": {
+          "distinct": 3.253151259315461,
+          "fraction": 0.5421918765525768,
+          "known": 2.1727019498607243,
+          "idle": 1.1142061281337048,
+          "duplicate": 1.45994066269011,
+          "wasted": 4.746848740684539
+        }
+      },
+      "encoder_cost": [
+        8.039296465925872,
+        8.026430978999997
+      ],
+      "selection_cost": [
+        0.1618522780481726,
+        0.15303419600000012
+      ]
+    },
+    "case3_held4": {
+      "pool": 231,
+      "discoverable": 5,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "pool_support": [
+        78,
+        27,
+        3,
+        10,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        3,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 0,
+          "idle": 2,
+          "duplicate": 2,
+          "wasted": 4
+        },
+        "view_unweighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 0,
+          "idle": 3,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "pooled_weighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "farthest": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 4
+        },
+        "novelty": {
+          "distinct": 2,
+          "fraction": 0.4,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 6,
+          "wasted": 6
+        },
+        "uniform": {
+          "distinct": 2,
+          "fraction": 0.4,
+          "known": 0,
+          "idle": 2,
+          "duplicate": 4,
+          "wasted": 6
+        },
+        "filtered": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 4,
+          "wasted": 4
+        },
+        "uniform_expected": {
+          "distinct": 2.3062361655433663,
+          "fraction": 0.46124723310867327,
+          "known": 0.10389610389610393,
+          "idle": 3.463203463203463,
+          "duplicate": 2.1266642673570666,
+          "wasted": 5.693763834456634
+        }
+      },
+      "encoder_cost": [
+        2.975468755932525,
+        2.964917421999999
+      ],
+      "selection_cost": [
+        0.019180718110874295,
+        0.020002153000000078
+      ]
+    },
+    "case3_held5": {
+      "pool": 261,
+      "discoverable": 6,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "pool_support": [
+        48,
+        66,
+        1,
+        4,
+        3,
+        1,
+        4,
+        1,
+        15,
+        10,
+        8,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "view_unweighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 1,
+          "idle": 2,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "pooled_weighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "farthest": {
+          "distinct": 3,
+          "fraction": 0.5,
+          "known": 2,
+          "idle": 2,
+          "duplicate": 1,
+          "wasted": 5
+        },
+        "novelty": {
+          "distinct": 3,
+          "fraction": 0.5,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 4,
+          "wasted": 5
+        },
+        "uniform": {
+          "distinct": 2,
+          "fraction": 0.3333333333333333,
+          "known": 0,
+          "idle": 5,
+          "duplicate": 1,
+          "wasted": 6
+        },
+        "filtered": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 2,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 4
+        },
+        "uniform_expected": {
+          "distinct": 2.526214229578361,
+          "fraction": 0.42103570492972686,
+          "known": 0.5210727969348659,
+          "idle": 3.0651340996168583,
+          "duplicate": 1.8875788738699146,
+          "wasted": 5.473785770421639
+        }
+      },
+      "encoder_cost": [
+        2.803081857971847,
+        2.7699167320000058
+      ],
+      "selection_cost": [
+        0.016693565994501114,
+        0.015871077999989325
+      ]
+    },
+    "case3_held6": {
+      "pool": 777,
+      "discoverable": 5,
+      "base": [
+        2,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "pool_support": [
+        100,
+        100,
+        30,
+        0,
+        97,
+        32,
+        34,
+        14,
+        85,
+        94,
+        91,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "view_unweighted": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 3
+        },
+        "pooled_weighted": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "farthest": {
+          "distinct": 1,
+          "fraction": 0.2,
+          "known": 6,
+          "idle": 1,
+          "duplicate": 0,
+          "wasted": 7
+        },
+        "novelty": {
+          "distinct": 2,
+          "fraction": 0.4,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 6,
+          "wasted": 6
+        },
+        "uniform": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 2,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "filtered": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "uniform_expected": {
+          "distinct": 3.235462265747893,
+          "fraction": 0.6470924531495786,
+          "known": 2.1003861003861006,
+          "idle": 1.0296010296010296,
+          "duplicate": 1.6345506042649767,
+          "wasted": 4.764537734252107
+        }
+      },
+      "encoder_cost": [
+        8.085239144042134,
+        8.072365423999997
+      ],
+      "selection_cost": [
+        0.15218618395738304,
+        0.1519629369999933
+      ]
+    },
+    "case4_held1": {
+      "pool": 760,
+      "discoverable": 6,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "pool_support": [
+        18,
+        29,
+        100,
+        90,
+        100,
+        95,
+        100,
+        9,
+        19,
+        100,
+        0,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "view_unweighted": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 3
+        },
+        "pooled_weighted": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "farthest": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 3,
+          "idle": 1,
+          "duplicate": 0,
+          "wasted": 4
+        },
+        "novelty": {
+          "distinct": 3,
+          "fraction": 0.5,
+          "known": 2,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 5
+        },
+        "uniform": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "filtered": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 4,
+          "wasted": 4
+        },
+        "uniform_expected": {
+          "distinct": 4.008539923458723,
+          "fraction": 0.6680899872431204,
+          "known": 0.7894736842105263,
+          "idle": 1.0526315789473684,
+          "duplicate": 2.1493548133833826,
+          "wasted": 3.9914600765412773
+        }
+      },
+      "encoder_cost": [
+        7.9437444258946925,
+        7.860922930000001
+      ],
+      "selection_cost": [
+        0.1555663081817329,
+        0.15596940799999004
+      ]
+    },
+    "case4_held2": {
+      "pool": 147,
+      "discoverable": 5,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "pool_support": [
+        3,
+        15,
+        12,
+        28,
+        6,
+        0,
+        68,
+        0,
+        3,
+        12,
+        0,
+        0
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "view_unweighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "pooled_weighted": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "farthest": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "novelty": {
+          "distinct": 1,
+          "fraction": 0.2,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 7,
+          "wasted": 7
+        },
+        "uniform": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "filtered": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "uniform_expected": {
+          "distinct": 3.11326107690905,
+          "fraction": 0.6226522153818099,
+          "known": 1.1428571428571432,
+          "idle": 0.0,
+          "duplicate": 3.743881780233807,
+          "wasted": 4.886738923090951
+        }
+      },
+      "encoder_cost": [
+        1.7508273739367723,
+        1.6915568219999955
+      ],
+      "selection_cost": [
+        0.006357908947393298,
+        0.004001126000005684
+      ]
+    },
+    "case4_held3": {
+      "pool": 232,
+      "discoverable": 5,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "pool_support": [
+        0,
+        3,
+        26,
+        46,
+        10,
+        27,
+        11,
+        8,
+        1,
+        0,
+        1,
+        99
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "view_unweighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 2,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "pooled_weighted": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "farthest": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 5
+        },
+        "novelty": {
+          "distinct": 1,
+          "fraction": 0.2,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 7,
+          "wasted": 7
+        },
+        "uniform": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 0,
+          "idle": 4,
+          "duplicate": 1,
+          "wasted": 5
+        },
+        "filtered": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 2,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 4
+        },
+        "uniform_expected": {
+          "distinct": 2.715489720134352,
+          "fraction": 0.5430979440268704,
+          "known": 0.4482758620689653,
+          "idle": 3.413793103448276,
+          "duplicate": 1.422441314348407,
+          "wasted": 5.284510279865648
+        }
+      },
+      "encoder_cost": [
+        2.5832720508333296,
+        2.571051681
+      ],
+      "selection_cost": [
+        0.013762322952970862,
+        0.012003549000013436
+      ]
+    },
+    "case4_held4": {
+      "pool": 625,
+      "discoverable": 6,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "pool_support": [
+        1,
+        1,
+        89,
+        83,
+        24,
+        85,
+        27,
+        10,
+        85,
+        86,
+        34,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "view_unweighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "pooled_weighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "farthest": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 3,
+          "idle": 1,
+          "duplicate": 0,
+          "wasted": 4
+        },
+        "novelty": {
+          "distinct": 3,
+          "fraction": 0.5,
+          "known": 3,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 5
+        },
+        "uniform": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 3
+        },
+        "filtered": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 3,
+          "idle": 0,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "uniform_expected": {
+          "distinct": 3.3491444740644236,
+          "fraction": 0.5581907456774039,
+          "known": 1.6768000000000003,
+          "idle": 1.28,
+          "duplicate": 1.694055525935576,
+          "wasted": 4.650855525935576
+        }
+      },
+      "encoder_cost": [
+        6.445843678899109,
+        6.421351862999998
+      ],
+      "selection_cost": [
+        0.1036043269559741,
+        0.10400547600001175
+      ]
+    },
+    "case4_held5": {
+      "pool": 275,
+      "discoverable": 6,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "pool_support": [
+        1,
+        1,
+        37,
+        31,
+        3,
+        42,
+        32,
+        2,
+        8,
+        19,
+        0,
+        99
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "view_unweighted": {
+          "distinct": 6,
+          "fraction": 1.0,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 2
+        },
+        "pooled_weighted": {
+          "distinct": 5,
+          "fraction": 0.8333333333333334,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "farthest": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 3,
+          "idle": 1,
+          "duplicate": 0,
+          "wasted": 4
+        },
+        "novelty": {
+          "distinct": 2,
+          "fraction": 0.3333333333333333,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 6,
+          "wasted": 6
+        },
+        "uniform": {
+          "distinct": 3,
+          "fraction": 0.5,
+          "known": 1,
+          "idle": 2,
+          "duplicate": 2,
+          "wasted": 5
+        },
+        "filtered": {
+          "distinct": 4,
+          "fraction": 0.6666666666666666,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "uniform_expected": {
+          "distinct": 3.2093397004259105,
+          "fraction": 0.534889950070985,
+          "known": 0.34909090909090956,
+          "idle": 2.88,
+          "duplicate": 1.56156939048318,
+          "wasted": 4.790660299574089
+        }
+      },
+      "encoder_cost": [
+        2.9165002470836043,
+        2.8103983370000094
+      ],
+      "selection_cost": [
+        0.018614321015775204,
+        0.020009573999999475
+      ]
+    },
+    "case4_held6": {
+      "pool": 584,
+      "discoverable": 5,
+      "base": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        11
+      ],
+      "pool_support": [
+        8,
+        0,
+        59,
+        0,
+        83,
+        38,
+        87,
+        21,
+        79,
+        94,
+        15,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "view_unweighted": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 0,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "pooled_weighted": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 3
+        },
+        "farthest": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 4
+        },
+        "novelty": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "uniform": {
+          "distinct": 1,
+          "fraction": 0.2,
+          "known": 5,
+          "idle": 2,
+          "duplicate": 0,
+          "wasted": 7
+        },
+        "filtered": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "uniform_expected": {
+          "distinct": 3.186775101470381,
+          "fraction": 0.6373550202940762,
+          "known": 1.6849315068493154,
+          "idle": 1.36986301369863,
+          "duplicate": 1.7584303779816737,
+          "wasted": 4.813224898529619
+        }
+      },
+      "encoder_cost": [
+        5.901508587878197,
+        5.886374344999993
+      ],
+      "selection_cost": [
+        0.08301871200092137,
+        0.08399341300000174
+      ]
+    },
+    "case5_held1": {
+      "pool": 486,
+      "discoverable": 5,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "pool_support": [
+        98,
+        50,
+        13,
+        43,
+        16,
+        52,
+        85,
+        10,
+        3,
+        15,
+        1,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 2,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "view_unweighted": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 3,
+          "wasted": 5
+        },
+        "pooled_weighted": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 5
+        },
+        "farthest": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 3,
+          "idle": 1,
+          "duplicate": 0,
+          "wasted": 4
+        },
+        "novelty": {
+          "distinct": 1,
+          "fraction": 0.2,
+          "known": 0,
+          "idle": 7,
+          "duplicate": 0,
+          "wasted": 7
+        },
+        "uniform": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 1,
+          "idle": 1,
+          "duplicate": 3,
+          "wasted": 5
+        },
+        "filtered": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 3,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 5
+        },
+        "uniform_expected": {
+          "distinct": 2.986163294392646,
+          "fraction": 0.5972326588785293,
+          "known": 1.5144032921810697,
+          "idle": 1.646090534979424,
+          "duplicate": 1.8533428784468602,
+          "wasted": 5.013836705607353
+        }
+      },
+      "encoder_cost": [
+        5.210350496927276,
+        5.079705414000003
+      ],
+      "selection_cost": [
+        0.061524328077211976,
+        0.06400447099998985
+      ]
+    },
+    "case5_held2": {
+      "pool": 229,
+      "discoverable": 5,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "pool_support": [
+        38,
+        0,
+        1,
+        21,
+        30,
+        41,
+        93,
+        0,
+        3,
+        2,
+        0,
+        0
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 3
+        },
+        "view_unweighted": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 0,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 3
+        },
+        "pooled_weighted": {
+          "distinct": 5,
+          "fraction": 1.0,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 2,
+          "wasted": 3
+        },
+        "farthest": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 3,
+          "idle": 0,
+          "duplicate": 1,
+          "wasted": 4
+        },
+        "novelty": {
+          "distinct": 2,
+          "fraction": 0.4,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 5,
+          "wasted": 6
+        },
+        "uniform": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 4,
+          "wasted": 5
+        },
+        "filtered": {
+          "distinct": 4,
+          "fraction": 0.8,
+          "known": 1,
+          "idle": 0,
+          "duplicate": 3,
+          "wasted": 4
+        },
+        "uniform_expected": {
+          "distinct": 3.7800420203600202,
+          "fraction": 0.7560084040720041,
+          "known": 0.20960698689956292,
+          "idle": 0.0,
+          "duplicate": 4.010350992740417,
+          "wasted": 4.21995797963998
+        }
+      },
+      "encoder_cost": [
+        2.491554724983871,
+        2.4830491000000023
+      ],
+      "selection_cost": [
+        0.016968330135568976,
+        0.01600394000000449
+      ]
+    },
+    "case5_held3": {
+      "pool": 263,
+      "discoverable": 5,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "pool_support": [
+        63,
+        22,
+        11,
+        4,
+        3,
+        32,
+        5,
+        14,
+        0,
+        6,
+        3,
+        100
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 1,
+          "fraction": 0.2,
+          "known": 4,
+          "idle": 3,
+          "duplicate": 0,
+          "wasted": 7
+        },
+        "view_unweighted": {
+          "distinct": 2,
+          "fraction": 0.4,
+          "known": 4,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 6
+        },
+        "pooled_weighted": {
+          "distinct": 2,
+          "fraction": 0.4,
+          "known": 3,
+          "idle": 2,
+          "duplicate": 1,
+          "wasted": 6
+        },
+        "farthest": {
+          "distinct": 3,
+          "fraction": 0.6,
+          "known": 3,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 5
+        },
+        "novelty": {
+          "distinct": 0,
+          "fraction": 0.0,
+          "known": 1,
+          "idle": 7,
+          "duplicate": 0,
+          "wasted": 8
+        },
+        "uniform": {
+          "distinct": 1,
+          "fraction": 0.2,
+          "known": 1,
+          "idle": 6,
+          "duplicate": 0,
+          "wasted": 7
+        },
+        "filtered": {
+          "distinct": 2,
+          "fraction": 0.4,
+          "known": 2,
+          "idle": 3,
+          "duplicate": 1,
+          "wasted": 6
+        },
+        "uniform_expected": {
+          "distinct": 1.8928783913928795,
+          "fraction": 0.3785756782785759,
+          "known": 1.703422053231939,
+          "idle": 3.041825095057034,
+          "duplicate": 1.361874460318147,
+          "wasted": 6.1071216086071205
+        }
+      },
+      "encoder_cost": [
+        2.688456399133429,
+        2.6825451099999924
+      ],
+      "selection_cost": [
+        0.017770889913663268,
+        0.01599938600000428
+      ]
+    },
+    "case5_held4": {
+      "pool": 18,
+      "discoverable": 0,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "pool_support": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        7,
+        0
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 0,
+          "fraction": null,
+          "known": 8,
+          "idle": 0,
+          "duplicate": 0,
+          "wasted": 8
+        },
+        "view_unweighted": {
+          "distinct": 0,
+          "fraction": null,
+          "known": 8,
+          "idle": 0,
+          "duplicate": 0,
+          "wasted": 8
+        },
+        "pooled_weighted": {
+          "distinct": 0,
+          "fraction": null,
+          "known": 8,
+          "idle": 0,
+          "duplicate": 0,
+          "wasted": 8
+        },
+        "farthest": {
+          "distinct": 0,
+          "fraction": null,
+          "known": 8,
+          "idle": 0,
+          "duplicate": 0,
+          "wasted": 8
+        },
+        "novelty": {
+          "distinct": 0,
+          "fraction": null,
+          "known": 8,
+          "idle": 0,
+          "duplicate": 0,
+          "wasted": 8
+        },
+        "uniform": {
+          "distinct": 0,
+          "fraction": null,
+          "known": 8,
+          "idle": 0,
+          "duplicate": 0,
+          "wasted": 8
+        },
+        "filtered": {
+          "distinct": 0,
+          "fraction": null,
+          "known": 8,
+          "idle": 0,
+          "duplicate": 0,
+          "wasted": 8
+        },
+        "uniform_expected": {
+          "distinct": 0,
+          "fraction": null,
+          "known": 8.0,
+          "idle": 0.0,
+          "duplicate": 0.0,
+          "wasted": 8
+        }
+      },
+      "encoder_cost": [
+        0.17934962292201817,
+        0.1709204219999947
+      ],
+      "selection_cost": [
+        0.0013103170786052942,
+        0.003995153000005303
+      ]
+    },
+    "case5_held5": {
+      "pool": 144,
+      "discoverable": 3,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "pool_support": [
+        10,
+        0,
+        5,
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        36,
+        0,
+        89
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 1,
+          "fraction": 0.3333333333333333,
+          "known": 4,
+          "idle": 3,
+          "duplicate": 0,
+          "wasted": 7
+        },
+        "view_unweighted": {
+          "distinct": 1,
+          "fraction": 0.3333333333333333,
+          "known": 3,
+          "idle": 3,
+          "duplicate": 1,
+          "wasted": 7
+        },
+        "pooled_weighted": {
+          "distinct": 1,
+          "fraction": 0.3333333333333333,
+          "known": 5,
+          "idle": 2,
+          "duplicate": 0,
+          "wasted": 7
+        },
+        "farthest": {
+          "distinct": 3,
+          "fraction": 1.0,
+          "known": 3,
+          "idle": 1,
+          "duplicate": 1,
+          "wasted": 5
+        },
+        "novelty": {
+          "distinct": 0,
+          "fraction": 0.0,
+          "known": 8,
+          "idle": 0,
+          "duplicate": 0,
+          "wasted": 8
+        },
+        "uniform": {
+          "distinct": 1,
+          "fraction": 0.3333333333333333,
+          "known": 4,
+          "idle": 3,
+          "duplicate": 0,
+          "wasted": 7
+        },
+        "filtered": {
+          "distinct": 1,
+          "fraction": 0.3333333333333333,
+          "known": 5,
+          "idle": 2,
+          "duplicate": 0,
+          "wasted": 7
+        },
+        "uniform_expected": {
+          "distinct": 0.5572511851250741,
+          "fraction": 0.18575039504169136,
+          "known": 2.3888888888888884,
+          "idle": 4.944444444444445,
+          "duplicate": 0.10941548154159253,
+          "wasted": 7.442748814874926
+        }
+      },
+      "encoder_cost": [
+        2.4677921801339835,
+        2.4417646880000063
+      ],
+      "selection_cost": [
+        0.0069025419652462006,
+        0.00800080499999467
+      ]
+    },
+    "case5_held6": {
+      "pool": 537,
+      "discoverable": 4,
+      "base": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "pool_support": [
+        88,
+        2,
+        22,
+        0,
+        58,
+        15,
+        70,
+        13,
+        73,
+        95,
+        2,
+        99
+      ],
+      "stats": {
+        "view_weighted": {
+          "distinct": 2,
+          "fraction": 0.5,
+          "known": 3,
+          "idle": 2,
+          "duplicate": 1,
+          "wasted": 6
+        },
+        "view_unweighted": {
+          "distinct": 3,
+          "fraction": 0.75,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 5
+        },
+        "pooled_weighted": {
+          "distinct": 3,
+          "fraction": 0.75,
+          "known": 4,
+          "idle": 1,
+          "duplicate": 0,
+          "wasted": 5
+        },
+        "farthest": {
+          "distinct": 3,
+          "fraction": 0.75,
+          "known": 4,
+          "idle": 0,
+          "duplicate": 1,
+          "wasted": 5
+        },
+        "novelty": {
+          "distinct": 3,
+          "fraction": 0.75,
+          "known": 2,
+          "idle": 1,
+          "duplicate": 2,
+          "wasted": 5
+        },
+        "uniform": {
+          "distinct": 1,
+          "fraction": 0.25,
+          "known": 4,
+          "idle": 2,
+          "duplicate": 1,
+          "wasted": 7
+        },
+        "filtered": {
+          "distinct": 3,
+          "fraction": 0.75,
+          "known": 4,
+          "idle": 1,
+          "duplicate": 0,
+          "wasted": 5
+        },
+        "uniform_expected": {
+          "distinct": 2.244785602702803,
+          "fraction": 0.5611964006757008,
+          "known": 3.083798882681564,
+          "idle": 1.4748603351955307,
+          "duplicate": 1.196555179420102,
+          "wasted": 5.7552143972971965
+        }
+      },
+      "encoder_cost": [
+        5.545262889005244,
+        5.527648075000002
+      ],
+      "selection_cost": [
+        0.07599298097193241,
+        0.0759973159999987
+      ]
+    }
+  },
+  "audit_wall_cpu": [
+    118.74430375988595,
+    118.404232195
+  ],
+  "score_wall_cpu": [
+    0.02926648803986609,
+    0.027998276999994687
+  ]
+}

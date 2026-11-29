@@ -1,3 +1,7 @@
+## 2026-11-29 — Unknown gesture discovery at a fixed review budget
+
+Eight reviews of silent recordings yielded 3.67 distinct unknown active gestures on average with weighted per-view coverage, versus 2.92 in exact uniform expectation, 1.79 for lowest knownness and 3.62 for farthest-first selection. The comparison to uniform passed; the joint incremental test failed. Screen cross-person query-by-example search for one specified novel gesture among silent events. Freeze source examples and target-absent evaluations; compare ordinary nearest neighbors with density correction and per-view ablations at fixed review cost. [Report](../results/cloud_20261129_unknown_discovery/RUN_REPORT.md)
+
 ## 2026-11-29 — Detecting a mispaired radar recording
 
 The integrity filter reduced releases on synthetically mispaired recordings from 41.11% to 35.85%, improving on all six people. It flagged 19.27% of correctly paired recordings. At equal flag counts, aligned timing improved fault recall by 0.27 pp over activity and semantic agreement alone. Both prespecified gates failed. Screen a fixed-budget module that selects silent events to discover distinct unknown gestures. Include uniform, confidence-only and ordinary farthest-first controls; report wasted reviews and class discovery at equal budget. [Report](../results/cloud_20261129_trial_pairing/RUN_REPORT.md)
