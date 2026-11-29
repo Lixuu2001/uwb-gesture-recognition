@@ -16,16 +16,14 @@ def replay(feat,f,c,h):
     wt=np.array([(np.sum(novelty<z)+(np.sum(novelty==z)+1)/2)/n for z in novelty])
     np.testing.assert_equal(wt,f['weights'])
     # Euclidean distance of normalized features, converted to cosine distance.
-    distances=[]
-    for features in feat.transpose(1,0,2).astype(float):
-        norm=features/np.maximum(np.linalg.norm(features,axis=1)[:,None],1e-12)
-        d=np.clip(1-(norm@norm.T),0,2)
-        check=cdist(norm,norm,'sqeuclidean')*.5
-        if np.all(np.linalg.norm(norm,axis=1)>0.99999):
+    norm=feat.transpose(1,0,2).astype(float)
+    norm/=np.maximum(np.linalg.norm(norm,axis=2,keepdims=True),1e-12)
+    distances=np.clip(1-norm@norm.swapaxes(1,2),0,2)
+    for values,d in zip(norm,distances):
+        check=cdist(values,values,'sqeuclidean')*.5
+        if np.all(np.linalg.norm(values,axis=1)>0.99999):
             np.testing.assert_allclose(d,check,rtol=1e-8,atol=1e-12)
         np.fill_diagonal(d,0)
-        distances.append(d)
-    distances=np.array(distances)
     tri=distances[:,np.triu_indices(n,1)[0],np.triu_indices(n,1)[1]]
     bw=np.array([np.median(v[v>0]) if np.any(v>0) else 1. for v in tri])
     np.testing.assert_allclose(bw,f['bandwidth'])
@@ -33,8 +31,12 @@ def replay(feat,f,c,h):
     def greedy(matrix,w,rows):
         selected=[]; best=np.zeros(matrix.shape[:2])
         for _ in range(BUDGET):
-            # Recompute the whole covered mass, instead of marginal gain.
-            value=np.einsum('vij,i->j',np.maximum(matrix,best[:,:,None]),w)
+            # Check absolute mass independently; rank by the frozen marginal
+            # objective to avoid losing last-bit differences to a common offset.
+            absolute=np.einsum('vij,i->j',np.maximum(matrix,best[:,:,None]),w)
+            increment=np.clip(matrix-best[:,:,None],0,None).sum(0)
+            value=np.sum(increment*w[:,None],axis=0)
+            np.testing.assert_allclose(absolute,value+(best*w).sum(),atol=1e-10,rtol=1e-12)
             value[selected]=-np.inf
             j=int(value.argmax());selected.append(j)
             best=matrix[:,:,selected].max(2)
