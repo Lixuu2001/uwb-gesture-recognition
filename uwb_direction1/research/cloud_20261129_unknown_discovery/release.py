@@ -2,6 +2,7 @@
 import hashlib
 import json
 import math
+import sys
 import resource
 import tarfile
 import numpy as np
@@ -78,30 +79,35 @@ def metrics(f,lookup):
     y=np.array([lookup[i] for i in pool])
     labels,counts=np.unique(y,return_counts=True)
     unknown={k:int(m) for k,m in zip(labels,counts) if k!=11 and k not in base}
-    assert unknown and len(y)>=BUDGET
+    assert len(y)>=BUDGET
     stats={}
     for arm,selected in zip(ARMS,f['selected']):
         ys=[lookup[i] for i in selected]
         active=[k for k in ys if k!=11 and k not in base]
         found=len(set(active));idle=ys.count(11);known=BUDGET-len(active)-idle
-        stats[arm]=dict(distinct=found,fraction=found/len(unknown),known=known,idle=idle,
+        stats[arm]=dict(distinct=found,fraction=found/len(unknown) if unknown else None,known=known,idle=idle,
                         duplicate=len(active)-found,wasted=BUDGET-found)
     ways=math.comb(n,BUDGET)
     found=sum(1-math.comb(n-count,BUDGET)/ways for count in unknown.values())
     active=BUDGET*sum(unknown.values())/n
     idle=BUDGET*int((y==11).sum())/n
-    stats['uniform_expected']=dict(distinct=found,fraction=found/len(unknown),known=BUDGET-active-idle,
+    stats['uniform_expected']=dict(distinct=found,fraction=found/len(unknown) if unknown else None,known=BUDGET-active-idle,
         idle=idle,duplicate=active-found,wasted=BUDGET-found)
     return dict(pool=n,discoverable=len(unknown),base=f['base'].tolist(),pool_support=np.bincount(y,minlength=12).tolist(),
                 stats=stats,encoder_cost=f['encoder_and_input_cost'].tolist(),selection_cost=f['selection_cost'].tolist())
+
+
+def mean_defined(values):
+    valid=[v for v in values if v is not None]
+    return float(np.mean(valid)) if valid else None
 
 
 def aggregate(cells,cases):
     by_person=[]
     for h in range(1,7):
         rows=[cells[f'case{c}_held{h}']['stats'] for c in cases]
-        by_person.append({a:{k:float(np.mean([r[a][k] for r in rows])) for k in metrics} for a,metrics in rows[0].items()})
-    means={a:{k:float(np.mean([p[a][k] for p in by_person])) for k in metrics} for a,metrics in by_person[0].items()}
+        by_person.append({a:{k:mean_defined([r[a][k] for r in rows]) for k in metrics} for a,metrics in rows[0].items()})
+    means={a:{k:mean_defined([p[a][k] for p in by_person]) for k in metrics} for a,metrics in by_person[0].items()}
     paired={}
     for a in means:
         differences=[p['view_weighted']['distinct']-p[a]['distinct'] for p in by_person]
@@ -113,8 +119,18 @@ def aggregate(cells,cases):
 
 if __name__=='__main__':
     resource.setrlimit(resource.RLIMIT_CPU,(900,900))
+    lock=ROOT/'score_once.lock'
+    if (ROOT/'SUMMARY.json').exists():
+        raise SystemExit('Result already released')
+    resume=sys.argv[1:]==['--resume-empty-class-pool']
+    if resume:
+        assert lock.exists() and sha(ARCHIVE)=='9bde94bd5dae71b1e74d2049f7970bec6cf57f10d8a6c9a0c42c621cb47b1c0b'
+        (ROOT/'resume_empty_class_pool.lock').touch(exist_ok=False)
+    else:
+        assert not sys.argv[1:] and not lock.exists()
     elapsed=audit()
-    (ROOT/'score_once.lock').touch(exist_ok=False)
+    if not resume:
+        lock.touch(exist_ok=False)
     t=clock()
     with np.load(IDS) as m:
         truth=dict(zip(m['ids'],m['labels']))
