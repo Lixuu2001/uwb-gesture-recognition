@@ -3,7 +3,7 @@
   "timezone_client": "Asia/Shanghai",
   "repository": "Lixuu2001/uwb-gesture-recognition",
   "branch": "codex/uwb-direction1-cloud-20260930",
-  "state": "causal_view_schedule_six_folds_scored",
+  "state": "family_feedback_six_people_four_vocabularies_scored",
   "original_source_remote_commit": "c735e9454ba3d5168d931eb0158f2bb0fcf12808",
   "original_source_manifest_file_count": 789,
   "original_source_accessible_on_github": true,
@@ -58,7 +58,9 @@
   "coarse_erasure_practical_gate_passed": false,
   "one_view_per_frame_practical_gate": false,
   "one_view_per_frame_adaptive_increment": false,
-  "latest_report": "results/cloud_20261129_view_schedule/RUN_REPORT.md",
+  "online_family_hint_practical_gate": false,
+  "matched_family_evidence_increment": false,
+  "latest_report": "results/cloud_20261129_family_feedback/RUN_REPORT.md",
   "latest_test_joint_kernel": [
     0.9380795454545455,
     0.9377121212121213
@@ -161,7 +163,7 @@
   "moment_guided_private_backup_sha256": "e6e05f1c00051533cfc87d52d721adfb9d96201affdc9b5a4de32556c083814d",
   "five_shot_route_20261128": {"preregistration": "357da1c", "utility_delta_pp": 3.071296296296294, "strict_wins": 4, "gate_passed": true},
   "registration_transport_20261128": {"utility_delta_pp": -3.62256944444444, "people_wins": 2, "vocab_wins": 1, "passed": false},
-  "next_candidate": "Screen an optional non-actuating gesture-family output on uncertain open-set recognitions, using documented swipe/rotation families. Compare exact, family-only and silent outputs at matched specificity and coverage against hierarchical posterior aggregation. Track unsupported and idle gestures explicitly; check the prior factorized-label proposal to avoid duplication.",
+  "next_candidate": "Screen cross-person nuisance gesture enrollment as a veto after native command issuance. Compare equal-budget negative exemplar and nonselective suppression controls. Use source-only enrollment, fixed validation limits and one held release.",
   "last_completed_update_utc": "2026-11-09T03:01:22.887556+00:00",
   "latest_environment_preflight": {
     "observed_at_utc": "2026-11-02T11:06:42.648917+00:00",
