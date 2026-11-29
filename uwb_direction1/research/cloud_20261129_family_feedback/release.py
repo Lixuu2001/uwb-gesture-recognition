@@ -87,6 +87,8 @@ def outcomes(f,y):
             assert not np.any(hint & (native>=0))
             count = dict(total=len(y),quiet=int((native<0).sum()),hints=int(hint.sum()),correct=int(correct.sum()),
                 wrong=int((hint & ~correct).sum()),wrong_family=int((hint & ~correct & (target>=0)).sum()))
+            count['by_true_and_output'] = [[int(((y==label) & (pred==output)).sum()) for output in (-1,0,1)]
+                                         for label in range(12)]
             rate = dict(load=hint.mean().item(),yield_correct=correct.mean().item(),
                         precision=frac(correct.sum(),hint.sum()),wrong_per_clip=float((hint & ~correct).mean()))
             for name,mask in dict(known=known, novel=novel, supported_withheld=novel & (target>=0),
