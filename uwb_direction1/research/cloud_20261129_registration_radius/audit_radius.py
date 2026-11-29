@@ -4,7 +4,7 @@ import itertools
 import resource
 import subprocess
 import time
-from experiment import OUT,HERE,prior,FROZEN,np
+from radius_campaign import OUT,HERE,prior,FROZEN,np
 
 
 def source_ratios(x,floor):
@@ -70,7 +70,7 @@ def main():
         checks={f"case{k}_held{h}":verify(f"case{k}_held{h}",h,raw,m) for k in range(2,5) for h in range(1,7)}
     prior.write(OUT/"replay.json",dict(checks=checks,cpu_s=time.process_time()-c,wall_s=time.monotonic()-t))
     files=[n+".npz" for n in checks]+["pilot.json","pilot.npz","production.json","replay.json"]
-    code=["PROTOCOL.md","experiment.py","radius.py","audit_radius.py","score_radius.py"]
+    code=["PROTOCOL.md","radius_campaign.py","radius.py","audit_radius.py","score_radius.py"]
     prior.write(OUT/"FREEZE.json",dict(files={n:prior.sha(OUT/n) for n in files},code={n:prior.sha(HERE/n) for n in code},
               pins=FROZEN["pins"],prior_freeze=prior.sha(prior.RESULTS/"cloud_20261129_support_quality/FREEZE.json"),
               implementation=subprocess.check_output(["git","rev-parse","HEAD"],cwd=HERE,text=True).strip()))

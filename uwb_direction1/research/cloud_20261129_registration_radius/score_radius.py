@@ -3,7 +3,7 @@ import hashlib
 import importlib.util
 import tarfile
 import time
-from experiment import np, OUT,HERE,prior
+from radius_campaign import np, OUT,HERE,prior
 from radius import ARMS
 
 path=HERE.parent/"cloud_20261129_support_quality"/"score.py"
