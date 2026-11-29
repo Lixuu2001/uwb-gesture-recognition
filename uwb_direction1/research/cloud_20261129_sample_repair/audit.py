@@ -4,6 +4,7 @@ import subprocess
 import time
 
 from campaign import np, old, HERE, OUT, ARMS, prior
+from repair import restore
 
 
 def reference(view, arm, levels):
@@ -24,6 +25,23 @@ def reference(view, arm, levels):
             x[pos] = np.clip(approx[pos],peak,4*peak)
             x[neg] = np.clip(approx[neg],-4*peak,-peak)
     return np.column_stack([np.roll(v,-k) for v,k in zip(x.T,shifts)]).astype(view.dtype)
+
+
+def source_cost(raw):
+    """Single-event CPU cost of detection and optional repair, without disk or model I/O."""
+    with np.load(OUT/"pilot.npz") as f:
+        x, rails, views, levels = raw[f["ids"]].copy(), f["rails"], f["affected"], f["levels"]
+    for row, v in enumerate(views):
+        x[row,v] = np.clip(x[row,v],-rails[v],rails[v])
+    times = {}
+    for arm in ARMS:
+        start = time.process_time_ns()
+        for event in x:
+            flag = int(old.detect(event[None])[0][0])
+            if flag >= 0 and arm != "retain":
+                restore(event[flag],arm,levels[flag])
+        times[arm] = (time.process_time_ns()-start)/len(x)/1e6
+    return times
 
 
 def main():
@@ -65,7 +83,7 @@ def main():
             np.testing.assert_allclose(m[:,1:],f["margin"][subset],rtol=1e-4,atol=1e-4)
             folds[h] = dict(ids=ids[subset].tolist(), decisions=int(actions.size),
                             max_abs_margin_error=float(abs(m[:,1:]-f["margin"][subset]).max()))
-    old.write(OUT/"replay.json",dict(folds=folds,wall_s=time.monotonic()-t,cpu_s=time.process_time()-c))
+    old.write(OUT/"replay.json",dict(folds=folds,source_ms_per_clip=source_cost(raw),wall_s=time.monotonic()-t,cpu_s=time.process_time()-c))
     members = ["pilot.npz","pilot.json","production.json","replay.json"]+[f"held{h}.npz" for h in range(1,7)]
     code = ["PROTOCOL.md","campaign.py","repair.py","audit.py","score.py"]
     old.write(OUT/"FREEZE.json",dict(files={n:old.sha(OUT/n) for n in members}, code={n:old.sha(HERE/n) for n in code},
