@@ -12,11 +12,12 @@ RATES = ("oscr", "unknown_far", "correct_known", "known_coverage", "macro_correc
 
 
 def freeze():
-    names = ["pilot.json", "production.json", "replay.json"] + [f"held{h}.npz" for h in range(1, 7)]
+    names = ["pilot.json", "production.json", "replay.json", "audit.json"] + [f"held{h}.npz" for h in range(1, 7)]
     assert not FREEZE.exists() and not ARCHIVE.exists()
     for stage in ("production", "replay"):
         times = host.read(OUT / (stage + ".json"))
         assert set(times) == set(map(str, range(1, 7))) and sum(t["total"][1] for t in times.values()) < 720
+    assert host.read(OUT / "audit.json")["decision_checks"] == 288
     sources = {}
     for h in range(1, 7):
         path = host.DET / f"held{h}/production.npz"
@@ -32,7 +33,7 @@ def freeze():
                 assert sorted(col)[index] == f["cuts"][i + 2]
             assert np.all(np.isfinite(f["scores"])) and f["accepted"].shape == (len(f["ids"]), len(ARMS))
     host.write(FREEZE, dict(files={n: host.sha(OUT / n) for n in names}, inputs=sources,
-               code={n: host.sha(HERE / n) for n in ("PROTOCOL.md", "experiment_vos.py", "release_vos.py")},
+               code={n: host.sha(HERE / n) for n in ("PROTOCOL.md", "experiment_vos.py", "release_vos.py", "audit_distance.py")},
                ids_sha=host.sha(host.IDS), raw_sha=host.sha(host.RAW)))
     with tarfile.open(ARCHIVE, "x:gz") as archive:
         for n in names + [FREEZE.name]:
