@@ -29,6 +29,21 @@ def audit():
                     assert hashlib.sha256((folder/kind/(n+'.bin')).read_bytes()).digest()==bytes(obj['digests'][0,j])
 
 
+def ablations(data,routes,h):
+    ref=routes['reference']
+    v=data['values']
+    proportions=np.stack([np.searchsorted(col,x,side='right')/len(col) for col,x in zip(ref.T,v.T)])
+    n=int(routes['requests'][:,0].sum())
+    keys=[hashlib.sha256(f'20261129/{h}/{i}'.encode()).digest() for i in data['ids']]
+    out={}
+    for arm,score in [('absolute_margin',v[:,0]),('logit_gap',v[:,1]),('unconditional_min',proportions.min(0))]:
+        selected=sorted(range(len(keys)),key=lambda j:(score[j],keys[j]))[:n]
+        decision=data['base'].copy()
+        decision[selected]=data['four'][selected]
+        out[arm]=dict(agreement=float(np.mean(decision==data['raw'])),requests=n)
+    return out
+
+
 def evaluate(h,labels):
     folder=ROOT/f'held{h}'
     with np.load(folder/'test/outputs.npz') as f, np.load(folder/'decisions.npz') as frozen, np.load(old.TRAINED/f'case2_held{h}/routing.npz') as r:
@@ -36,6 +51,7 @@ def evaluate(h,labels):
         y=np.array([labels[i] for i in f['ids']])
         known=np.isin(y,r['classes'])&(y!=11); unknown=~np.isin(y,r['classes'])&(y!=11);idle=y==11
         result=metrics(data,req)
+        result['ablations']=ablations(data,frozen,h)
         result.update(h=h,known=int(known.sum()),unknown=int(unknown.sum()),idle=int(idle.sum()),
                       class_support=np.bincount(y,minlength=12).tolist(),cuts=frozen['cuts'].tolist())
         for j,a in enumerate(ARMS):
@@ -69,7 +85,12 @@ def main():
     added=dict(random_gain=float(np.mean(vs_random)),paired=vs_random,wins=sum(x>1e-12 for x in vs_random),
                mixed_gain=selected['agreement']-mixed['agreement'],mixed_extra_bytes=selected['bytes_per_clip']/mixed['bytes_per_clip']-1)
     added['pass_gate']=bool(added['random_gain']>=.005 and added['wins']>=4 and added['mixed_gain']>0 and added['mixed_extra_bytes']<=.02)
-    write(ROOT/'SUMMARY.json',dict(rows=rows,user_equal=means,practical=practical,added=added,
+    diff={k:[r['arms']['select']['agreement']-r['ablations'][k]['agreement'] for r in rows]
+          for k in rows[0]['ablations']}
+    wins=sum(min(d[i] for d in diff.values())>1e-12 for i in range(6))
+    mechanism=dict(mean={k:float(np.mean(v)) for k,v in diff.items()},paired=diff,wins_all=wins,
+                   pass_gate=bool(wins>=4 and min(np.mean(v) for v in diff.values())>=.0025))
+    write(ROOT/'SUMMARY.json',dict(mechanism=mechanism,rows=rows,user_equal=means,practical=practical,added=added,
             random_expected_agreement=float(np.mean([r['random_expected_agreement'] for r in rows])),
             audit_release_wall_cpu=(clock()-start).tolist()))
 
