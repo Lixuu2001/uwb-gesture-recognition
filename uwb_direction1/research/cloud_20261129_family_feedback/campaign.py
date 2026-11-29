@@ -3,7 +3,7 @@ import resource
 import sys
 import tarfile
 import numpy as np
-from feedback import attach, proposals, temperature, thresholds
+from family_hint import attach, proposals, temperature, thresholds
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent/'cloud_20261128_command_alternative'))
@@ -73,7 +73,7 @@ def run():
     files = sorted(ROOT.glob('case*.npz')) + [ROOT/'pilot.json']
     assert len(files) == 25
     write(ROOT/'FREEZE.json', dict(files={f.name:sha(f) for f in files}, ids=sha(IDS),
-        code={n:sha(HERE/n) for n in ['PROTOCOL.md','campaign.py','feedback.py']}, wall_cpu=(clock()-start).tolist()))
+        code={n:sha(HERE/n) for n in ['PROTOCOL.md','campaign.py','family_hint.py']}, wall_cpu=(clock()-start).tolist()))
     with tarfile.open(ARCHIVE, 'x:gz') as tar:
         for f in files+[ROOT/'FREEZE.json']:
             tar.add(f, arcname=f.name)
