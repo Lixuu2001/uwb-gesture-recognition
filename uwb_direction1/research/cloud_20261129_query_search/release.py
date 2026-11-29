@@ -29,13 +29,13 @@ def audit():
                     if k not in ('selection_cost','total'):np.testing.assert_equal(v,f[k])
                 sim=f['cosines']; avg_sim=sum(sim)/3.
                 independent=[avg_sim,2*avg_sim-f['pooled_bias'],2*avg_sim-f['view_bias'],*sim]
+                order=f['order']; cuts=f['cuts']; pool=f['pool']
                 for arm,(scores,val) in enumerate(zip(independent,f['val_scores'])):
                     cut=sorted(val.max(1),reverse=True)[len(val)//20] if val.shape[1] else np.inf
-                    np.testing.assert_equal(cut,f['cuts'][arm])
-                    pool=f['pool']
+                    np.testing.assert_equal(cut,cuts[arm])
                     for q,row in enumerate(scores):
                         ranking=np.lexsort((pool,-row))
-                        np.testing.assert_equal(ranking,f['order'][arm,q])
+                        np.testing.assert_equal(ranking,order[arm,q])
     return (clock()-t).tolist()
 
 
@@ -60,12 +60,13 @@ def evaluate(f,truth):
     pool_n=len(y)
     cos=f['cosines']; mean_cos=cos.mean(0)
     score=[mean_cos,2*mean_cos-f['pooled_bias'],2*mean_cos-f['view_bias'],*cos]
+    order=f['order'];cuts=f['cuts']; query_ids=f['query']
     stats={};queries=[]
     for j,target in enumerate(query_y):
         relevant=y==target
-        queries.append(dict(query=int(f['query'][j]),target=int(target),support=int(relevant.sum()),
+        queries.append(dict(query=int(query_ids[j]),target=int(target),support=int(relevant.sum()),
             uniform_p8=float(relevant.mean()),
-            arms={a:outcome(score[i][j],f['order'][i,j],f['cuts'][i],relevant) for i,a in enumerate(ARMS)}))
+            arms={a:outcome(score[i][j],order[i,j],cuts[i],relevant) for i,a in enumerate(ARMS)}))
     for arm in ARMS:
         stats[arm]={}
         for metric in queries[0]['arms'][arm]:
