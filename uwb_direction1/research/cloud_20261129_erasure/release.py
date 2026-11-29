@@ -3,7 +3,15 @@ import hashlib
 import json
 import tarfile
 import numpy as np
-from experiment import ARCHIVE,HERE,ROOT,Host,old,clock,sha,read,write,roles
+from pathlib import Path
+from importlib.util import module_from_spec, spec_from_file_location
+
+spec=spec_from_file_location('erasure_campaign',Path(__file__).with_name('experiment.py'))
+campaign=module_from_spec(spec)
+spec.loader.exec_module(campaign)
+ARCHIVE,HERE,ROOT=campaign.ARCHIVE,campaign.HERE,campaign.ROOT
+Host,old,roles=campaign.Host,campaign.old,campaign.roles
+clock,sha,read,write=campaign.clock,campaign.sha,campaign.read,campaign.write
 from wire import MODES,REGIMES,recipes,encode,decode,apply_link
 from codec import quantize,TABLES
 
