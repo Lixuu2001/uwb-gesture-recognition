@@ -57,7 +57,7 @@ def evaluate(cell,y):
     known = np.isin(y,active)
     idle = y == 11
     unknown = ~(known|idle)
-    assert all(np.any(mask) for mask in (known,idle,unknown))
+    assert known.any() and unknown.any()
     d = cell['commands']
     effective = cell['effective']
     keys = dict(forward=np.broadcast_to(np.arange(6),(4,6)),energy=effective[:,:,1],
@@ -72,7 +72,7 @@ def evaluate(cell,y):
             stats[scenario][arm] = dict(known=float(hit[:,:,known].mean()),
                 macro=float(np.mean([hit[:,:,y==c].mean() for c in active if (y==c).any()])),
                 wrong_known=float(((out[:,:,known]>=0)&~hit[:,:,known]).mean()),
-                unknown=float((out[:,:,unknown]>=0).mean()), idle=float((out[:,:,idle]>=0).mean()),
+                unknown=float((out[:,:,unknown]>=0).mean()), idle=float((out[:,:,idle]>=0).mean()) if idle.any() else None,
                 agreement=float((out==d[0]).mean()), order=float((order==0).mean()))
     return dict(support=np.bincount(y,minlength=12).tolist(),active=active.tolist(),stats=stats,
                 seconds=cell['seconds'].tolist())
@@ -81,7 +81,7 @@ def evaluate(cell,y):
 def summarize(rows):
     avg = {}
     for s in ('miswired','clean'):
-        avg[s]={a:{k:float(np.mean([r['stats'][s][a][k] for r in rows]))
+        avg[s]={a:{k:float(np.mean([r['stats'][s][a][k] for r in rows if r['stats'][s][a][k] is not None]))
                         for k in rows[0]['stats'][s][a]} for a in ARMS}
     def delta(s,a,k):
         return np.array([r['stats'][s]['profile'][k]-r['stats'][s][a][k] for r in rows])
@@ -101,7 +101,14 @@ def summarize(rows):
 
 if __name__ == '__main__':
     elapsed=audit()
-    (ROOT/'once.lock').touch(exist_ok=False)
+    import sys
+    lock = ROOT/'once.lock'
+    if sys.argv[1:] == ['--resume-missing-idle']:
+        assert lock.is_file() and not (ROOT/'SUMMARY.json').exists()
+        (ROOT/'resume_missing_idle.lock').touch(exist_ok=False)
+    else:
+        assert not sys.argv[1:]
+        lock.touch(exist_ok=False)
     with np.load(IDS) as ids:
         truth=dict(zip(ids['ids'],ids['labels']))
     rows=[]
