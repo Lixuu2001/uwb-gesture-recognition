@@ -3,9 +3,9 @@ import hashlib
 import json
 import tarfile
 import numpy as np
-from codec import quantize,TABLES
 from experiment import ARCHIVE,HERE,ROOT,Host,old,clock,sha,read,write,roles
 from wire import MODES,REGIMES,recipes,encode,decode,apply_link
+from codec import quantize,TABLES
 
 
 def independent(clip,mode,keep):
