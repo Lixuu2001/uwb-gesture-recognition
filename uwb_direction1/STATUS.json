@@ -3,7 +3,7 @@
   "timezone_client": "Asia/Shanghai",
   "repository": "Lixuu2001/uwb-gesture-recognition",
   "branch": "codex/uwb-direction1-cloud-20260930",
-  "state": "hard_prompt_quota_closed",
+  "state": "single_view_clipping_mask_closed",
   "original_source_remote_commit": "c735e9454ba3d5168d931eb0158f2bb0fcf12808",
   "original_source_manifest_file_count": 789,
   "original_source_accessible_on_github": true,
@@ -79,7 +79,10 @@
   "external_confirmation_centroid_specific_passed": false,
   "hard_prompt_quota_practical_passed": false,
   "hard_prompt_quota_incremental_passed": false,
-  "latest_report": "results/cloud_20261129_prompt_quota/RUN_REPORT.md",
+  "single_view_clipping_localization_gate_passed": true,
+  "single_view_clipping_practical_repair_gate_passed": false,
+  "single_view_clipping_targeting_gate_passed": false,
+  "latest_report": "results/cloud_20261129_clipped_view/RUN_REPORT.md",
   "latest_test_joint_kernel": [
     0.9380795454545455,
     0.9377121212121213
@@ -182,7 +185,7 @@
   "moment_guided_private_backup_sha256": "e6e05f1c00051533cfc87d52d721adfb9d96201affdc9b5a4de32556c083814d",
   "five_shot_route_20261128": {"preregistration": "357da1c", "utility_delta_pp": 3.071296296296294, "strict_wins": 4, "gate_passed": true},
   "registration_transport_20261128": {"utility_delta_pp": -3.62256944444444, "people_wins": 2, "vocab_wins": 1, "passed": false},
-  "next_candidate": "Screen single-view amplitude clipping in the restored X4 range–time arrays. On source clips, verify the simulated rail occupancy and clean false alarms. Freeze a label-blind per-channel fault decision and compare retaining versus masking the flagged channel, clean operation and matched non-targeted masking; measure both intended releases and unknown triggers under full six-person LOSO.",
+  "next_candidate": "Screen constrained reconstruction of the clipped samples while retaining every unsaturated sample. Compare against passing the damaged view through on source-only paired original and clipped echoes first. Proceed to a newly frozen six-person open-set study only if the source reconstruction improves over leaving rail values in place. Keep severity, seed and detector fixed. Close whole-view masking.",
   "last_completed_update_utc": "2026-11-09T03:01:22.887556+00:00",
   "latest_environment_preflight": {
     "observed_at_utc": "2026-11-02T11:06:42.648917+00:00",
