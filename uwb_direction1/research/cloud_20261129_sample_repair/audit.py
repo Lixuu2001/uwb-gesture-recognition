@@ -4,7 +4,7 @@ import subprocess
 import time
 
 from campaign import np, old, HERE, OUT, ARMS, prior
-from repair import restore
+from repair import repair_recording
 
 
 def reference(view, arm, levels):
@@ -37,9 +37,7 @@ def source_cost(raw):
     for arm in ARMS:
         start = time.process_time_ns()
         for event in x:
-            flag = int(old.detect(event[None])[0][0])
-            if flag >= 0 and arm != "retain":
-                restore(event[flag],arm,levels[flag])
+            repair_recording(event,arm,levels)
         times[arm] = (time.process_time_ns()-start)/len(x)/1e6
     return times
 
@@ -69,6 +67,9 @@ def main():
                     fixed = x.copy()
                     if flag>=0:
                         fixed[flag] = reference(x[flag],arm,f["levels"][flag])
+                    observed, detected = repair_recording(x,arm,f["levels"])
+                    assert detected == flag
+                    np.testing.assert_allclose(observed, fixed, rtol=1e-5, atol=1e-12)
                     inputs.append(fixed)
                     errors.append(np.sum((fixed.astype(float)-raw[ids[j]])**2))
             errors = np.array(errors).reshape(-1,4)

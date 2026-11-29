@@ -43,3 +43,29 @@ def restore(view, arm, levels):
     undo = (np.arange(rows)[:, None] + shifts) % rows
     repaired[changed] = (x[undo, columns][changed] * rail).astype(view.dtype)
     return repaired
+
+
+def repair_recording(event, arm="aligned", levels=None):
+    """Return (native-layout recording, flagged radar or -1) from one observed input.
+
+    The caller can pass the recording directly to its frozen recognizer. The bypass
+    returns the input array by reference. Only the supervised scalar arm needs levels.
+    """
+    event = np.asarray(event)
+    if event.shape != (3, 90, 189) or not np.issubdtype(event.dtype, np.floating):
+        raise ValueError("expected one floating-point 3 x 90 x 189 recording")
+    if arm not in ARMS or not np.isfinite(event).all():
+        raise ValueError("unknown repair policy or nonfinite input")
+    peaks = np.abs(event)
+    maximum = peaks.max(axis=(1, 2), keepdims=True)
+    occupancy = ((peaks == maximum) & (maximum > 0)).mean(axis=(1, 2))
+    flagged = int(np.argmax(occupancy))
+    if occupancy[flagged] < .005:
+        return event, -1
+    if arm == "retain":
+        return event, flagged
+    if arm == "scalar" and (levels is None or np.shape(levels) != (3, 2)):
+        raise ValueError("the scalar control requires three pairs of source levels")
+    out = event.copy()
+    out[flagged] = restore(event[flagged], arm, levels[flagged] if arm=="scalar" else None)
+    return out, flagged
