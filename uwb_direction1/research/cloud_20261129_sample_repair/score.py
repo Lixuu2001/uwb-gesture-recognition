@@ -1,9 +1,13 @@
 """Simultaneous scoring of archived, independently replayed predictions."""
 import hashlib
+import importlib.util
 import tarfile
 import time
 from campaign import np, old, HERE, OUT, ARMS, PINS
-from release import metrics
+metric_path = HERE.parent / "cloud_20261129_clipped_view" / "release.py"
+spec = importlib.util.spec_from_file_location("clipped_view_metrics", metric_path)
+clipped_metrics = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(clipped_metrics)
 
 
 def main():
@@ -30,7 +34,7 @@ def main():
             total_errors = f["errors"].sum(axis=0)
             folds[h] = dict(n=len(y),support=np.bincount(y,minlength=12).tolist(),
                             sse=total_errors.tolist(), relative_sse=(total_errors/total_errors[0]).tolist(),
-                            outputs={arm:metrics(y,decisions[:,j],f["base"]) for j,arm in enumerate(arms)})
+                            outputs={arm:clipped_metrics.metrics(y,decisions[:,j],f["base"]) for j,arm in enumerate(arms)})
     fields = ("utility","correct_known","macro_known","false_unknown","wrong_known","false_idle")
     means = {arm:{k:float(np.mean([f["outputs"][arm][k] for f in folds.values() if f["outputs"][arm][k] is not None]))
                   for k in fields} for arm in arms}
