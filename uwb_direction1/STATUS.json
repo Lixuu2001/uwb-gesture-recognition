@@ -3,7 +3,7 @@
   "timezone_client": "Asia/Shanghai",
   "repository": "Lixuu2001/uwb-gesture-recognition",
   "branch": "codex/uwb-direction1-cloud-20260930",
-  "state": "range_offsets_source_closed",
+  "state": "shared_hull_sixfold_closed",
   "original_source_remote_commit": "c735e9454ba3d5168d931eb0158f2bb0fcf12808",
   "original_source_manifest_file_count": 789,
   "original_source_accessible_on_github": true,
@@ -102,7 +102,9 @@
   "ordered_range_subspace_practical_passed": false,
   "ordered_range_subspace_specificity_passed": false,
   "range_offsets_source_gate_passed": false,
-  "latest_report": "results/cloud_20261130_range_offsets/RUN_REPORT.md",
+  "shared_hull_accuracy_gate_passed": false,
+  "shared_hull_mechanism_gate_passed": false,
+  "latest_report": "results/cloud_20261130_shared_hull/RUN_REPORT.md",
   "latest_test_joint_kernel": [
     0.9380795454545455,
     0.9377121212121213
@@ -205,7 +207,7 @@
   "moment_guided_private_backup_sha256": "e6e05f1c00051533cfc87d52d721adfb9d96201affdc9b5a4de32556c083814d",
   "five_shot_route_20261128": {"preregistration": "357da1c", "utility_delta_pp": 3.071296296296294, "strict_wins": 4, "gate_passed": true},
   "registration_transport_20261128": {"utility_delta_pp": -3.62256944444444, "people_wins": 2, "vocab_wins": 1, "passed": false},
-  "next_candidate": "Check nearest-convex-hull and multi-view representation precedents for a class-conditional fit of source-person gesture profiles. Test whether sharing mixture weights across three radars adds value over independent weights, class means and a single nearest donor, with no held-person calibration.",
+  "next_candidate": "Check whether the documented eight directional swipe labels can support compositional recognition of an omitted diagonal from its two component directions. Review prior attribute-based zero-shot gesture recognition and previous label-map/reversal work. If identifiable, preregister held-direction training exclusions, source-only calibration, matched permuted direction codes and a supervised seen-class reference before evaluating.",
   "last_completed_update_utc": "2026-11-09T03:01:22.887556+00:00",
   "latest_environment_preflight": {
     "observed_at_utc": "2026-11-02T11:06:42.648917+00:00",
