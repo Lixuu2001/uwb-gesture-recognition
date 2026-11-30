@@ -144,7 +144,7 @@ def summarize():
                      offsets=f["lags"][take].tolist()))
         boundary=int(np.sum(abs(f["lags"])==12))
     avg={k:float(np.mean([r[k] for r in pairs])) for k in ("recovery","sign_gain","eval_shared_ceiling","eval_gesture_ceiling")}
-    wins=sum(r["recovery"]>0 for r in pairs)
+    wins=int(sum(r["recovery"]>0 for r in pairs))
     passed=avg["recovery"]>=.10 and wins>=4 and avg["sign_gain"]>=.05
     save(OUT/"SUMMARY.json",dict(pairs=pairs,mean=avg,wins=wins,boundary_of_72=boundary,passed=bool(passed)))
 
