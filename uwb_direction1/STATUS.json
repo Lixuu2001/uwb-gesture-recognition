@@ -3,7 +3,7 @@
   "timezone_client": "Asia/Shanghai",
   "repository": "Lixuu2001/uwb-gesture-recognition",
   "branch": "codex/uwb-direction1-cloud-20260930",
-  "state": "swipe_recombination_sixfold_closed",
+  "state": "right_only_phase_progress_closed",
   "original_source_remote_commit": "c735e9454ba3d5168d931eb0158f2bb0fcf12808",
   "original_source_manifest_file_count": 789,
   "original_source_accessible_on_github": true,
@@ -15,7 +15,7 @@
   "paper_fulltext_review_complete": false,
   "background_training_running": false,
   "next_required_input": null,
-  "remaining_user_goal": "Find reproducible gains on a well-motivated endpoint, including open-set rejection and cross-person utility; native closed-set accuracy gain is optional. Distinguish practical evidence from originality.",
+  "remaining_user_goal": "One defensible master’s thesis contribution in Right-only 12-class segmented cross-person recognition. The fixed phase-progress candidate failed the preregistered contrasts and is closed; retain the September positive matched evidence for amplitude plus signed phase motion.",
   "original_source_files_in_cloud": 789,
   "original_source_complete_snapshot_in_cloud": true,
   "data_restore_sha256_verified": true,
@@ -105,7 +105,8 @@
   "shared_hull_accuracy_gate_passed": false,
   "shared_hull_mechanism_gate_passed": false,
   "swipe_recombination_joint_gate_passed": false,
-  "latest_report": "results/cloud_20261130_swipe_recombination/RUN_REPORT.md",
+  "right_only_phase_progress_gate_passed": false,
+  "latest_report": "results/cloud_20261130_right_progress/RUN_REPORT.md",
   "latest_test_joint_kernel": [
     0.9380795454545455,
     0.9377121212121213
@@ -208,7 +209,7 @@
   "moment_guided_private_backup_sha256": "e6e05f1c00051533cfc87d52d721adfb9d96201affdc9b5a4de32556c083814d",
   "five_shot_route_20261128": {"preregistration": "357da1c", "utility_delta_pp": 3.071296296296294, "strict_wins": 4, "gate_passed": true},
   "registration_transport_20261128": {"utility_delta_pp": -3.62256944444444, "people_wins": 2, "vocab_wins": 1, "passed": false},
-  "next_candidate": "Check the separate limited-label question raised by the 88.46% family-conditional result. With a fixed small number of genuine labeled source diagonals, compare spending them only on distinguishing single-axis from diagonal gestures versus updating all eight class scores, with identical support IDs and a simple supervised baseline. Check existing few-shot registration and generalized zero-shot calibration work before committing any run; make no zero-shot claim for this regime.",
+  "next_candidate": "This fixed candidate is closed. Retain the negative result for the thesis. No new candidate or additional held-user scoring is authorized by the current direction. Do not resume the historical three-radar, diagonal, rejection or distillation branches. Keep the existing automation configuration.",
   "last_completed_update_utc": "2026-11-09T03:01:22.887556+00:00",
   "latest_environment_preflight": {
     "observed_at_utc": "2026-11-02T11:06:42.648917+00:00",
